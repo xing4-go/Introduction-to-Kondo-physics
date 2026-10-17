@@ -1,0 +1,38 @@
+.s
+  U=0      n_up: closed form 0.5000000000  oracle 0.5000000000  chain(h=0.1562) 0.49968229 +- 2.1e-03  pull -0.15
+
+  U=0     D_occ: closed form 0.2500000000  oracle 0.2500000000  chain(h=0.1562) 0.24914453 +- 1.7e-03  pull -0.51
+
+  U=0   M_loc^2: closed form 0.5000000000  oracle 0.5000000000  chain(h=0.1562) 0.50226823 +- 1.5e-03  pull +1.50
+.
+  U=0      n_up: ED 0.5000000000  extrap 0.49905208 +- 2.4e-03  pull -0.40
+
+  U=0     D_occ: ED 0.2500000000  extrap 0.24938194 +- 1.9e-03  pull -0.33
+
+  U=0   M_loc^2: ED 0.5000000000  extrap 0.50219792 +- 1.7e-03  pull +1.30
+
+  U=0   chi_loc: ED 0.2594273773  extrap 0.26278049 +- 4.0e-03  pull +0.85
+
+  U=0: worst |pull| vs finite-bath ED: 1.30
+..
+  U=2     D_occ: gaps vs ED in h = 0.6250: 2.464e-02, 0.3125: 8.780e-03, 0.1562: 1.519e-03
+
+  U=2   M_loc^2: gaps vs ED in h = 0.6250: 4.952e-02, 0.3125: 1.868e-02, 0.1562: 6.062e-03
+
+  U=2   chi_loc: gaps vs ED in h = 0.6250: 9.120e-02, 0.3125: 3.459e-02, 0.1562: 1.785e-02
+.s
+  U=2      n_up: ED 0.5000000000  extrap 0.50040365 +- 5.3e-03  pull +0.08
+
+  U=2     D_occ: ED 0.1379566820  extrap 0.14369792 +- 3.4e-03  pull +1.71
+
+  U=2   M_loc^2: ED 0.7240866360  extrap 0.71753125 +- 7.1e-03  pull -0.93
+
+  U=2   chi_loc: ED 0.5670284105  extrap 0.56814738 +- 1.9e-02  pull +0.06
+
+  U=2: worst |pull| vs finite-bath ED: 1.71
+.
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_p4_finite_bath_ed.py:186: the O(h) dependence at this U is below the statistical floor (see CASES)
+SKIPPED [1] tests\test_p4_finite_bath_ed.py:209: the closed forms are the U = 0 ones
+6 passed, 2 skipped in 439.00s (0:07:18)
+EXIT=0

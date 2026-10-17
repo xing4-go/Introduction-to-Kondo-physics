@@ -1,0 +1,64 @@
+====================================================================================================
+F8-C part 1 -- exact lattice stationarity: chain frequencies vs exhaustive enumeration
+====================================================================================================
+  beta = 2.0   eps_d = -0.5   U = 1.2   eps_k = [-0.7, 0.6]   V_k = [0.4, 0.3]
+  n_tau = 10   (h = 0.2000)   1024 x 1024 = 1048576 configuration pairs
+
+  exhaustive enumeration: 36 occupied sectors, sum_C w(C) = 9.176529619752e+02   [544.6 s]
+
+  cell-volume-weighted lattice measure: tot_pi = sum_k h^(2k) S_k = 9.913555774783e+00
+    (this is the lattice approximation to Z/Z_bath = 10.4680959082 from the F8-E oracle,
+     with the expected O(h) deficit; reported for orientation only, NOT a pass criterion)
+
+     sector       h^(2k)         sum_C w(C)        P_exact (B)      P/P_ref
+     (0, 0)    1.000e+00 7.106883702954e+00 7.168854308594e-01     5.798714
+     (0, 1)    4.000e-02 3.063991474965e+01 1.236283547326e-01     1.000000
+     (1, 0)    4.000e-02 3.063991474965e+01 1.236283547326e-01     1.000000
+     (1, 1)    1.600e-03 1.467583896794e+02 2.368609496144e-02     0.191591
+     (2, 0)    1.600e-03 3.116972415252e+01 5.030642866901e-03     0.040692
+     (0, 2)    1.600e-03 3.116972415252e+01 5.030642866901e-03     0.040692
+     (2, 1)    6.400e-05 1.514560236654e+02 9.777708155174e-04     0.007909
+     (1, 2)    6.400e-05 1.514560236654e+02 9.777708155175e-04     0.007909
+
+  chain: 8 seeds x 30000 measurements (therm 2000); tau_int = 1.38, chi2_red(seed) = 1.00, <sign> = 1.00000
+
+  The exact side has NO error bar: it is a complete enumeration, not a sample.  So every
+  pull below is 'chain value vs an exactly known number', and the only uncertainty is
+  the chain's own.
+
+     sector            P_chain          +-            P_exact     pull  P_chain/P_exact
+     (0, 0) 7.186125000000e-01   1.865e-03 7.168854308594e-01     0.93         1.002409
+     (0, 1) 1.226666666667e-01   1.106e-03 1.236283547326e-01    -0.87         0.992221
+     (1, 0) 1.231000000000e-01   1.013e-03 1.236283547326e-01    -0.52         0.995726
+     (1, 1) 2.353333333333e-02   3.387e-04 2.368609496144e-02    -0.45         0.993551
+     (2, 0) 4.654166666667e-03   2.111e-04 5.030642866901e-03    -1.78         0.925163
+     (0, 2) 5.204166666667e-03   2.725e-04 5.030642866901e-03     0.64         1.034493
+     (2, 1) 1.020833333333e-03   7.658e-05 9.777708155174e-04     0.56         1.044042
+     (1, 2) 1.045833333333e-03   8.490e-05 9.777708155175e-04     0.80         1.069610
+
+  Candidate C, evaluated exactly rather than asserted.  Under ``rho = w/(k_up! k_dn!)``
+  the sector sum is ``sum_{C in sector} w/k_up!k_dn!`` (taken over all pairs in the same
+  pass as the B sums) and the cell volume is unchanged -- it comes from the proposals, not
+  from the weight.  Rows with ``k_up <= 1`` and ``k_dn <= 1`` have all factorials equal to
+  1 and cannot discriminate; the power is in (2,0), (0,2), (2,1), (1,2).
+     sector            P_chain          +-        P_B (exact)   pull_B        P_C (exact)   pull_C  closer
+     (0, 0) 7.186125000000e-01   1.865e-03 7.168854308594e-01     0.93 7.213101088642e-01    -1.45       B
+     (0, 1) 1.226666666667e-01   1.106e-03 1.236283547326e-01    -0.87 1.243913994792e-01    -1.56       B
+     (1, 0) 1.231000000000e-01   1.013e-03 1.236283547326e-01    -0.52 1.243913994792e-01    -1.27       B
+     (1, 1) 2.353333333333e-02   3.387e-04 2.368609496144e-02    -0.45 2.383228755915e-02    -0.88       B
+     (2, 0) 4.654166666667e-03   2.111e-04 5.030642866901e-03    -1.78 2.530846211808e-03    10.06       B
+     (0, 2) 5.204166666667e-03   2.725e-04 5.030642866901e-03     0.64 2.530846211808e-03     9.81       B
+     (2, 1) 1.020833333333e-03   7.658e-05 9.777708155174e-04     0.56 4.919028501804e-04     6.91       B
+     (1, 2) 1.045833333333e-03   8.490e-05 9.777708155175e-04     0.80 4.919028501805e-04     6.52       B
+
+  worst |pull| vs the exact cell-volume-weighted lattice measure (candidate B) = 1.78
+  => F8-C part 1 PASS: the chain is stationary at ``h^(2k) w`` itself, on a lattice
+     where that exact measure is known by complete enumeration.  No extrapolation,
+     no discretisation error, no estimated normalisation, no fitted tolerance.
+
+  Scope of this result.  It shows the chain's target IS the production weight w times the
+  lattice cell volume h^(2k) -- i.e. the chain samples the discretised *physical measure*
+  w(C) ds dl, which is the thing the physics asks for.  It does NOT by itself show w is
+  the Hamiltonian (that is F8-B and leg 2), and the C columns here test the sampler's own
+  target, not w's correctness.  The three legs together close the loop; each is reported
+  with this scope attached rather than being allowed to overclaim.

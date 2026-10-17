@@ -1,0 +1,205 @@
+{
+  "arm_comparison": {
+    "D_occ": {
+      "A": {
+        "error": 0.015916398536455538,
+        "pull_vs_ed": -3.81172898139145,
+        "value": 0.63715869140625
+      },
+      "C": {
+        "error": 0.009684397620065406,
+        "pull_vs_ed": 0.4825584160013414,
+        "value": 0.7025009765625
+      },
+      "ed": 0.6978276889870341
+    },
+    "M_loc^2": {
+      "A": {
+        "error": 0.016262484765190505,
+        "pull_vs_ed": 3.90203816226428,
+        "value": 0.357087890625
+      },
+      "C": {
+        "error": 0.009573304485562917,
+        "pull_vs_ed": -0.22224682108918523,
+        "value": 0.29150341796875
+      },
+      "ed": 0.2936310544579852
+    },
+    "chi_loc": {
+      "A": {
+        "error": 0.059720849219307565,
+        "pull_vs_ed": 4.180754083316463,
+        "value": 0.4583707809448242
+      },
+      "C": {
+        "error": 0.03572315371289189,
+        "pull_vs_ed": 0.7193436389555373,
+        "value": 0.23438982009887696
+      },
+      "ed": 0.2086925967120773
+    },
+    "n_dn": {
+      "A": {
+        "error": 0.013935456297854946,
+        "pull_vs_ed": 4.830714411237771,
+        "value": 0.91196142578125
+      },
+      "C": {
+        "error": 0.014575994686954164,
+        "pull_vs_ed": 0.48900812814521555,
+        "value": 0.85177099609375
+      },
+      "ed": 0.8446432162160279
+    },
+    "n_up": {
+      "A": {
+        "error": 0.022523921125160162,
+        "pull_vs_ed": -5.558506792137658,
+        "value": 0.71944384765625
+      },
+      "C": {
+        "error": 0.011518917024427151,
+        "pull_vs_ed": 0.007913832852606986,
+        "value": 0.844734375
+      },
+      "ed": 0.8446432162160257
+    }
+  },
+  "arm_hashes": {
+    "A": {
+      "json_sha256": "26fe9b0dc7ea888feea28357c7a7baf0c012c9afaf435b4092996ad933010e2d"
+    },
+    "C": {
+      "json_sha256": "1c0e8abfa155b30524d2e0afc3aef94090d04b435706206f9eed37395a027de4"
+    }
+  },
+  "caveat": "The chain samples an O(h) lattice measure; the oracle is the continuum.  At h = 0.15625 the measured gap is a few percent at the P4 point.  The oracle therefore discriminates differences far larger than a few percent and cannot resolve smaller ones.",
+  "check": "exact-diagonalisation oracle at (1, 6) -- arbitrates arm A vs arm C",
+  "created_utc": "2026-10-12T08:19:58.928138+00:00",
+  "ed_bath": {
+    "V_k": [
+      1.0522624965481902,
+      1.4407784354980044,
+      1.4407784354980044,
+      1.0522624965481902
+    ],
+    "discretisation": "small_bath_ed.flat_band_discretisation(D, gamma, n_bath)",
+    "eps_k": [
+      -8.611363115940526,
+      -3.3998104358485626,
+      3.3998104358485626,
+      8.611363115940526
+    ]
+  },
+  "ed_observables": {
+    "D_occ": 0.6978276889870341,
+    "M_loc^2": 0.2936310544579852,
+    "beta_times_sz2": 0.734077636144963,
+    "chi_loc": 0.2086925967120773,
+    "four_sz2": 0.2936310544579852,
+    "half_filling_identity": -0.39565537797406813,
+    "n_dn": 0.8446432162160279,
+    "n_up": 0.8446432162160257,
+    "sz2": 0.0734077636144963
+  },
+  "ed_point": {
+    "D": 10.0,
+    "U": 6.0,
+    "beta": 10.0,
+    "eps_d": -6.0,
+    "gamma": 1.0,
+    "n_bath": 4,
+    "n_tau": 64,
+    "x": 1.0,
+    "y": 6.0
+  },
+  "ed_source_sha256": "e23287408431930855bb21f563426437f78729e14636bdd32dad70daa3e76f4f",
+  "experiment": "P6-C/E2",
+  "observable_correspondence": {
+    "D_occ": "double_occupancy()",
+    "M_loc^2": "local_moment_squared()",
+    "chi_loc": "chi_loc()",
+    "n_dn": "occupations()[1]",
+    "n_up": "occupations()[0]"
+  },
+  "p4_driver_validation": {
+    "all_reproduced": true,
+    "lattice_minus_oracle_over_oracle_at_h_0p15625": {
+      "D_occ": -0.026707021092741264,
+      "M_loc^2": 0.011910596888011686,
+      "chi_loc": 0.038495424721551846,
+      "n_up": 0.0017453199999979373
+    },
+    "note": "The O(h) gap at h = 0.15625 is a few percent at the P4 point.  It is quoted as the *scale* of the lattice-versus-continuum difference at production's h; it is not a correction at (1, 6), where U, beta and D differ.",
+    "observable_correspondence": {
+      "D_occ": {
+        "chain_error": 0.0019,
+        "chain_extrapolated": 0.14195547,
+        "documented_pull": 2.12,
+        "ed_method": "double_occupancy()",
+        "ed_value": 0.13795668201649924,
+        "pull": 2.1046252544740827
+      },
+      "M_loc^2": {
+        "chain_error": 0.0039,
+        "chain_extrapolated": 0.71910156,
+        "documented_pull": -1.27,
+        "ed_method": "local_moment_squared()",
+        "ed_value": 0.7240866359670006,
+        "pull": -1.27822460692323
+      },
+      "chi_loc": {
+        "chain_error": 0.011,
+        "chain_extrapolated": 0.56371393,
+        "documented_pull": -0.31,
+        "ed_method": "chi_loc()",
+        "ed_value": 0.5670284105082967,
+        "pull": -0.3013164098451487
+      },
+      "n_up": {
+        "chain_error": 0.0029,
+        "chain_extrapolated": 0.50295078,
+        "documented_pull": 1.01,
+        "ed_method": "occupations()[0]",
+        "ed_value": 0.500000000000001,
+        "pull": 1.017510344827256
+      }
+    },
+    "oracle_reproduced": {
+      "D_occ": {
+        "abs_diff": 1.6499246413559376e-11,
+        "agrees": true,
+        "documented": 0.137956682,
+        "recomputed": 0.13795668201649924
+      },
+      "M_loc^2": {
+        "abs_diff": 3.299938100553845e-11,
+        "agrees": true,
+        "documented": 0.724086636,
+        "recomputed": 0.7240866359670006
+      },
+      "chi_loc": {
+        "abs_diff": 8.296696663023795e-12,
+        "agrees": true,
+        "documented": 0.5670284105,
+        "recomputed": 0.5670284105082967
+      },
+      "n_up": {
+        "abs_diff": 9.992007221626409e-16,
+        "agrees": true,
+        "documented": 0.5,
+        "recomputed": 0.500000000000001
+      }
+    },
+    "point": {
+      "D": 2.0,
+      "U": 2.0,
+      "beta": 5.0,
+      "eps_d": -1.0,
+      "gamma": 1.0,
+      "n_bath": 2
+    }
+  },
+  "status": "diagnostic; no new sampling, no new parameter point"
+}

@@ -1,0 +1,638 @@
+{
+  "covariance": {
+    "A": {
+      "npz_sha256": "3a19ce12ea68e9479bd7e45763f1560fe80577894156d1968b409b10444f6c40",
+      "per_chain": [
+        {
+          "chain": 0,
+          "components": {
+            "D_occ": 0.01741902977891932,
+            "n_dn": 0.016524850156090832,
+            "n_up": 0.022896835236328482
+          },
+          "covariance_effect_on_error_pct": -60.68392779572926,
+          "err_independence_assumed": 0.04484446599388091,
+          "meas_direct": [
+            0.3741123046875,
+            0.0176310826297742
+          ],
+          "meas_propagated": [
+            0.3741123046875,
+            0.01763108262977385
+          ],
+          "sigma_direct_vs_propagated": 0.0,
+          "value_difference": 0.0
+        },
+        {
+          "chain": 1,
+          "components": {
+            "D_occ": 0.016840023728328348,
+            "n_dn": 0.013409902073899803,
+            "n_up": 0.024884969488519107
+          },
+          "covariance_effect_on_error_pct": -61.02249830195963,
+          "err_independence_assumed": 0.04397081733102941,
+          "meas_direct": [
+            0.3400634765625,
+            0.01713872607184444
+          ],
+          "meas_propagated": [
+            0.3400634765625,
+            0.017138726071844218
+          ],
+          "sigma_direct_vs_propagated": 0.0,
+          "value_difference": 0.0
+        }
+      ],
+      "pooled_direct": [
+        0.357087890625,
+        0.016262484765190502
+      ],
+      "pooled_propagated": [
+        0.357087890625,
+        0.016262484765190315
+      ],
+      "pooled_value_difference": 0.0,
+      "status": "ok"
+    },
+    "C": {
+      "npz_sha256": "b3e908dc17bd019185e1f76575f20fd210d5f3213516c1904c19b408bcaacca0",
+      "per_chain": [
+        {
+          "chain": 0,
+          "components": {
+            "D_occ": 0.012181043606252847,
+            "n_dn": 0.014890208731854166,
+            "n_up": 0.0148479660953267
+          },
+          "covariance_effect_on_error_pct": -63.134884696971284,
+          "err_independence_assumed": 0.032182164417513794,
+          "meas_direct": [
+            0.2807783203125,
+            0.01186399201952677
+          ],
+          "meas_propagated": [
+            0.28077832031249983,
+            0.011863992019526742
+          ],
+          "sigma_direct_vs_propagated": 1.4036881803332178e-14,
+          "value_difference": 1.6653345369377348e-16
+        },
+        {
+          "chain": 1,
+          "components": {
+            "D_occ": 0.011719670986942494,
+            "n_dn": 0.01716264727416147,
+            "n_up": 0.012259045855321976
+          },
+          "covariance_effect_on_error_pct": -63.36000770169126,
+          "err_independence_assumed": 0.031531625694037654,
+          "meas_direct": [
+            0.302228515625,
+            0.011553185225826886
+          ],
+          "meas_propagated": [
+            0.30222851562500014,
+            0.011553185225826938
+          ],
+          "sigma_direct_vs_propagated": 9.609670432213603e-15,
+          "value_difference": -1.1102230246251565e-16
+        }
+      ],
+      "pooled_direct": [
+        0.29150341796875,
+        0.009573304485562924
+      ],
+      "pooled_propagated": [
+        0.29150341796875007,
+        0.009573304485563172
+      ],
+      "pooled_value_difference": -5.551115123125783e-17,
+      "status": "ok"
+    },
+    "D": {
+      "npz_sha256": "c43c21a38c9627e6d9fcae948b47ee9b76a238c4b64367c0e6f645240830fb9e",
+      "per_chain": [
+        {
+          "chain": 0,
+          "components": {
+            "D_occ": 0.0066474891513435864,
+            "n_dn": 0.011157441198767604,
+            "n_up": 0.010261842537367161
+          },
+          "covariance_effect_on_error_pct": -67.938928710697,
+          "err_independence_assumed": 0.02016309387059926,
+          "meas_direct": [
+            0.30563281249999996,
+            0.006464503899982019
+          ],
+          "meas_propagated": [
+            0.3056328125,
+            0.006464503899981912
+          ],
+          "sigma_direct_vs_propagated": 8.587070576508156e-15,
+          "value_difference": -5.551115123125783e-17
+        },
+        {
+          "chain": 1,
+          "components": {
+            "D_occ": 0.006967044364997109,
+            "n_dn": 0.010604987992520703,
+            "n_up": 0.01116900499594955
+          },
+          "covariance_effect_on_error_pct": -67.36585366470896,
+          "err_independence_assumed": 0.020769479330411875,
+          "meas_direct": [
+            0.3079384765625,
+            0.006777942277764739
+          ],
+          "meas_propagated": [
+            0.3079384765624999,
+            0.006777942277764636
+          ],
+          "sigma_direct_vs_propagated": 1.6379942158363896e-14,
+          "value_difference": 1.1102230246251565e-16
+        }
+      ],
+      "pooled_direct": [
+        0.30678564453125,
+        0.004456844289999356
+      ],
+      "pooled_propagated": [
+        0.3067856445312497,
+        0.004456844289999521
+      ],
+      "pooled_value_difference": 3.3306690738754696e-16,
+      "status": "ok"
+    }
+  },
+  "created_utc": "2026-10-12T08:25:41.302422+00:00",
+  "definitions": {
+    "double_occupation_length_source": "    def double_occupation_length(self) -> float:\n        \"\"\"``l_{up dn} = int_0^beta dtau n_up(tau) n_dn(tau)``.\"\"\"\n        return self._up.overlap(self._dn)\n",
+    "entries": {
+      "D_occ": {
+        "channels_read": [
+          "l_up",
+          "l_up_dn"
+        ],
+        "source": "\"D_occ\": lambda ch: ch.l_up_dn / ch.beta,"
+      },
+      "M_loc^2": {
+        "channels_read": [
+          "l_single"
+        ],
+        "source": "\"M_loc^2\": lambda ch: ch.l_single / ch.beta,"
+      },
+      "n_dn": {
+        "channels_read": [
+          "l_dn"
+        ],
+        "source": "\"n_dn\": lambda ch: ch.l_dn / ch.beta,"
+      },
+      "n_up": {
+        "channels_read": [
+          "l_up"
+        ],
+        "source": "\"n_up\": lambda ch: ch.l_up / ch.beta,"
+      }
+    },
+    "note": "`M_loc^2` is `l_single/beta`.  `l_single` is the single-occupancy *time*, taken from the configuration by cutting the circle at every segment end of either spin and summing the widths of the intervals on which exactly one spin is occupied -- a sum of positive widths, so no O(beta) cancellation occurs.  The algebraically equal `(l_up + l_dn - 2 l_up_dn)/beta` is documented in the same module as numerically catastrophic at this beta.",
+    "single_occupation_length_source": "    def single_occupation_length(self) -> float:\n        \"\"\"``l_single = int_0^beta dtau [n_up(tau) XOR n_dn(tau)]`` -- the local-moment time.\n\n        This is what ``M_loc^2 = <l_single>/beta`` is measured from, and it is computed the\n        *well-conditioned* way: the circle is cut at every segment end of either spin, so on each\n        resulting interval both occupations are constant and the integral is a sum of **positive**\n        interval widths.  No quantity of order ``beta`` is ever subtracted from another, so the\n        result keeps full relative precision however small it is.\n\n        The algebraically equal alternative, ``l_up + l_dn - 2 l_{up dn}``, is what ``M_loc^2``\n        used to be measured as.  It is a difference of ``O(beta)`` terms, so once the true value\n        drops below the round-off floor of those terms it returns ``0.0`` outright -- measured in\n        ``tests/test_p4_observables.py`` at ``beta * eps_d = 40``, where the difference form gives\n        exactly ``0.0`` and the true ``l_single/beta`` is ``8.5e-18``.  Hence this method, and\n        hence AGENTS.md's rule that moments are taken from the better-conditioned form.\n        \"\"\"\n        up, dn = self._up, self._dn\n        if up.k == 0 and dn.k == 0:\n            # Both sectors are uniformly empty or uniformly full, so exactly one of them is\n            # occupied either everywhere or nowhere -- and there is no interior cut to make.\n            return self._beta if up.is_full != dn.is_full else 0.0\n        cuts = [0.0]\n        for spin in (up, dn):\n            if spin.k:\n                cuts.extend(np.mod(spin.starts, self._beta).tolist())\n                cuts.extend(np.mod(spin.unwrapped_ends(), self._beta).tolist())\n        edges = np.unique(np.mod(np.asarray(cuts, dtype=float), self._beta))\n        total = 0.0\n        n = edges.size\n        for i in range(n):\n            lo = float(edges[i])\n            hi = float(edges[(i + 1) % n]) + (self._beta if i == n - 1 else 0.0)\n            if hi <= lo:\n                continue\n            if bool(up.occupation(0.5 * (lo + hi))) != bool(dn.occupation(0.5 * (lo + hi))):\n                total += hi - lo\n        return total\n"
+  },
+  "experiment": "P6-G",
+  "identity_configurations": {
+    "by_sector": {
+      "empty/empty": {
+        "n": 24,
+        "worst": 0.0
+      },
+      "empty/full": {
+        "n": 22,
+        "worst": 0.0
+      },
+      "empty/k>0": {
+        "n": 76,
+        "worst": 0.0
+      },
+      "full/empty": {
+        "n": 25,
+        "worst": 0.0
+      },
+      "full/full": {
+        "n": 19,
+        "worst": 0.0
+      },
+      "full/k>0": {
+        "n": 80,
+        "worst": 0.0
+      },
+      "k>0/empty": {
+        "n": 68,
+        "worst": 0.0
+      },
+      "k>0/full": {
+        "n": 82,
+        "worst": 0.0
+      },
+      "k>0/k>0": {
+        "n": 282,
+        "worst": 0.0
+      }
+    },
+    "exact": true,
+    "lattice": {
+      "beta": 10.0,
+      "h": 0.15625,
+      "n_tau": 64
+    },
+    "n_both_degenerate": 90,
+    "n_skipped_invalid": 5322,
+    "n_tested": 678,
+    "note": "the residual is required to be *exactly* zero, not merely small: both sides are sums of the same interval widths, and any non-zero residual would mean the two routines disagree about the partition.  A tolerance would hide that.",
+    "tolerance": 0.0,
+    "worst_residual": 0.0
+  },
+  "identity_stored": {
+    "A": {
+      "identity_max_abs_difference": 0.0,
+      "json_sha256": "26fe9b0dc7ea888feea28357c7a7baf0c012c9afaf435b4092996ad933010e2d",
+      "n_chains": 2,
+      "n_meas": 16000,
+      "normalisation_max_abs_difference": 0.0,
+      "npz_sha256": "3a19ce12ea68e9479bd7e45763f1560fe80577894156d1968b409b10444f6c40",
+      "per_chain": {
+        "chain0": {
+          "identity_max_abs_difference": 0.0,
+          "l_single_range": [
+            0.0,
+            10.0
+          ],
+          "worst_relative_residual": 0.0
+        },
+        "chain1": {
+          "identity_max_abs_difference": 0.0,
+          "l_single_range": [
+            0.0,
+            10.0
+          ],
+          "worst_relative_residual": 0.0
+        }
+      },
+      "status": "ok",
+      "worst_relative_residual": 0.0
+    },
+    "C": {
+      "identity_max_abs_difference": 0.0,
+      "json_sha256": "1c0e8abfa155b30524d2e0afc3aef94090d04b435706206f9eed37395a027de4",
+      "n_chains": 2,
+      "n_meas": 16000,
+      "normalisation_max_abs_difference": 0.0,
+      "npz_sha256": "b3e908dc17bd019185e1f76575f20fd210d5f3213516c1904c19b408bcaacca0",
+      "per_chain": {
+        "chain0": {
+          "identity_max_abs_difference": 0.0,
+          "l_single_range": [
+            0.0,
+            10.0
+          ],
+          "worst_relative_residual": 0.0
+        },
+        "chain1": {
+          "identity_max_abs_difference": 0.0,
+          "l_single_range": [
+            0.15625,
+            9.84375
+          ],
+          "worst_relative_residual": 0.0
+        }
+      },
+      "status": "ok",
+      "worst_relative_residual": 0.0
+    },
+    "D": {
+      "identity_max_abs_difference": 0.0,
+      "json_sha256": "5788858c9558bb681fc758dd4ce39e0376de3b361efb7435ce7c719ef3d9a744",
+      "n_chains": 2,
+      "n_meas": 16000,
+      "normalisation_max_abs_difference": 0.0,
+      "npz_sha256": "c43c21a38c9627e6d9fcae948b47ee9b76a238c4b64367c0e6f645240830fb9e",
+      "per_chain": {
+        "chain0": {
+          "identity_max_abs_difference": 0.0,
+          "l_single_range": [
+            0.0,
+            10.0
+          ],
+          "worst_relative_residual": 0.0
+        },
+        "chain1": {
+          "identity_max_abs_difference": 0.0,
+          "l_single_range": [
+            0.0,
+            10.0
+          ],
+          "worst_relative_residual": 0.0
+        }
+      },
+      "status": "ok",
+      "worst_relative_residual": 0.0
+    }
+  },
+  "model_equivalence": {
+    "V_k": [
+      1.0522624965481902,
+      1.4407784354980044,
+      1.4407784354980044,
+      1.0522624965481902
+    ],
+    "V_k_equal": true,
+    "bath_quality_on_an_observable": {
+      "ladder": {
+        "128": {
+          "n_d_u0": 1.9175072609581463,
+          "rel_error_vs_continuum": 0.0002284860419483109
+        },
+        "16": {
+          "n_d_u0": 1.9175125103089374,
+          "rel_error_vs_continuum": 0.0002312242585389069
+        },
+        "256": {
+          "n_d_u0": 1.9175072609581474,
+          "rel_error_vs_continuum": 0.00022848604194889002
+        },
+        "32": {
+          "n_d_u0": 1.9175072612235393,
+          "rel_error_vs_continuum": 0.0002284861803851684
+        },
+        "4": {
+          "n_d_u0": 1.9257277660314327,
+          "rel_error_vs_continuum": 0.004516544560091729
+        },
+        "512": {
+          "n_d_u0": 1.9175072609581458,
+          "rel_error_vs_continuum": 0.00022848604194807925
+        },
+        "64": {
+          "n_d_u0": 1.9175072609581452,
+          "rel_error_vs_continuum": 0.00022848604194773177
+        },
+        "8": {
+          "n_d_u0": 1.9182397236177964,
+          "rel_error_vs_continuum": 0.000610560223392608
+        }
+      },
+      "note": "the truncated bath is *shared* by the sampler and the ED, so this number cannot appear in the sampler-versus-oracle comparison -- it is the distance of both from the continuum Anderson model.  It is reported because gate G2's 'same model' is only meaningful if the model is named.",
+      "production_n_bath": 4,
+      "production_rel_error": 0.004516544560091729,
+      "u0_continuum_n_d": 1.9170692373959528,
+      "u0_quad_abs_error": 1.310819119915152e-08
+    },
+    "bath_truncation_vs_continuum": {
+      "matsubara_abs": {
+        "abs_continuum": [
+          0.9800065758426485,
+          0.9401767120289604,
+          0.9008105014560007,
+          0.8621935436319844
+        ],
+        "abs_discrete": [
+          0.12125440202887211,
+          0.3421753238680958,
+          0.5103490075267872,
+          0.6185369240382257
+        ],
+        "n": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "omega_n": [
+          0.3141592653589793,
+          0.9424777960769379,
+          1.5707963267948966,
+          2.199114857512855
+        ],
+        "rel_error": [
+          0.8762718485591663,
+          0.6360521171284279,
+          0.43345575267839526,
+          0.2826008399081219
+        ]
+      },
+      "max_abs_Delta_continuum": 3.183098861837907,
+      "max_abs_gap_over_max_abs_Delta": 0.08303133032896097,
+      "note": "the relative gap in Delta(tau) is NOT reported: both kernels pass through zero at tau = beta/2, so the ratio is 100% where the absolute gap is smallest, which says nothing about the size of the truncation.  The absolute gap is scaled by max|Delta| instead.  The Matsubara table shows the low-frequency behaviour, where the n_bath-node Gauss-Legendre rule converges slowly because its nodes cluster at the band edges +/-D and not at epsilon = 0.",
+      "rms_abs_gap_over_max_abs_Delta": 0.05135159248620681,
+      "tau_of_max_abs_gap": 0.78125
+    },
+    "eps_k": [
+      -8.611363115940526,
+      -3.3998104358485626,
+      3.3998104358485626,
+      8.611363115940526
+    ],
+    "eps_k_equal": true,
+    "model_kernel_equals_discrete_bath_sum_on_lattice": true,
+    "n_lattice_separations_compared": 129,
+    "oracle_bath": "small_bath_ed.flat_band_discretisation(D, gamma, n_bath), same arrays",
+    "point": {
+      "D": 10.0,
+      "U": 6.0,
+      "beta": 10.0,
+      "eps_d": -6.0,
+      "gamma": 1.0,
+      "n_bath": 4,
+      "n_tau": 64,
+      "x": 1.0,
+      "y": 6.0
+    },
+    "solver_kernel": "Hybridization.tau_discrete(eps_k, V_k, t) = sum_k |V_k|^2 G_k(t)",
+    "verdict": "same Hamiltonian, same bath, same beta, same normalisation.  The comparison is a lattice-versus-continuum comparison in imaginary time only, and the oracle is the h -> 0 limit of exactly the model being sampled.",
+    "where_h_enters": "not in the kernel: sampler.lattice_kernel tabulates the *exact* Delta on the 2*n_tau lattice separations and refuses to evaluate off the lattice, so no kernel value is interpolated or approximated.  h enters through the *measure* -- `UniformLength(beta, n_tau)` quantises every segment endpoint to the lattice, so the sampler sums over a subset of configuration space whose spacing is h.  Every observable, M_loc^2 included, inherits the O(h) of that restriction and nothing else."
+  },
+  "sectors": {
+    "A": {
+      "direct_M": 0.357087890625,
+      "marginal_full_dn": 0.22643749999999999,
+      "marginal_full_up": 0.0248125,
+      "n_meas": 32000,
+      "npz_sha256": "3a19ce12ea68e9479bd7e45763f1560fe80577894156d1968b409b10444f6c40",
+      "reconstructed_M": 0.357087890625,
+      "reconstruction_error": 0.0,
+      "sectors": {
+        "up=empty/dn=full": {
+          "E_M_given_sector": 1.0,
+          "P": 0.00053125,
+          "n": 17,
+          "sum_m": 17.0
+        },
+        "up=empty/dn=k>0": {
+          "E_M_given_sector": 0.9694293478260869,
+          "P": 0.00071875,
+          "n": 23,
+          "sum_m": 22.296875
+        },
+        "up=full/dn=empty": {
+          "E_M_given_sector": 1.0,
+          "P": 0.00040625,
+          "n": 13,
+          "sum_m": 13.0
+        },
+        "up=full/dn=full": {
+          "E_M_given_sector": 0.0,
+          "P": 0.0004375,
+          "n": 14,
+          "sum_m": 0.0
+        },
+        "up=full/dn=k>0": {
+          "E_M_given_sector": 0.5211660691003911,
+          "P": 0.02396875,
+          "n": 767,
+          "sum_m": 399.734375
+        },
+        "up=k>0/dn=empty": {
+          "E_M_given_sector": 0.9722521551724138,
+          "P": 0.0018125,
+          "n": 58,
+          "sum_m": 56.390625
+        },
+        "up=k>0/dn=full": {
+          "E_M_given_sector": 0.49561460498960497,
+          "P": 0.22546875,
+          "n": 7215,
+          "sum_m": 3575.859375
+        },
+        "up=k>0/dn=k>0": {
+          "E_M_given_sector": 0.3073088875402838,
+          "P": 0.74665625,
+          "n": 23893,
+          "sum_m": 7342.53125
+        }
+      },
+      "status": "ok"
+    },
+    "C": {
+      "direct_M": 0.29150341796875,
+      "marginal_full_dn": 0.010812500000000001,
+      "marginal_full_up": 0.02709375,
+      "n_meas": 32000,
+      "npz_sha256": "b3e908dc17bd019185e1f76575f20fd210d5f3213516c1904c19b408bcaacca0",
+      "reconstructed_M": 0.29150341796874996,
+      "reconstruction_error": 5.551115123125783e-17,
+      "sectors": {
+        "up=empty/dn=full": {
+          "E_M_given_sector": 1.0,
+          "P": 0.00021875,
+          "n": 7,
+          "sum_m": 7.0
+        },
+        "up=empty/dn=k>0": {
+          "E_M_given_sector": 0.9444444444444444,
+          "P": 0.00028125,
+          "n": 9,
+          "sum_m": 8.5
+        },
+        "up=full/dn=empty": {
+          "E_M_given_sector": 1.0,
+          "P": 0.00025,
+          "n": 8,
+          "sum_m": 8.0
+        },
+        "up=full/dn=full": {
+          "E_M_given_sector": 0.0,
+          "P": 9.375e-05,
+          "n": 3,
+          "sum_m": 0.0
+        },
+        "up=full/dn=k>0": {
+          "E_M_given_sector": 0.5200423481308412,
+          "P": 0.02675,
+          "n": 856,
+          "sum_m": 445.15625
+        },
+        "up=k>0/dn=empty": {
+          "E_M_given_sector": 0.96875,
+          "P": 0.000375,
+          "n": 12,
+          "sum_m": 11.625
+        },
+        "up=k>0/dn=full": {
+          "E_M_given_sector": 0.4895833333333333,
+          "P": 0.0105,
+          "n": 336,
+          "sum_m": 164.5
+        },
+        "up=k>0/dn=k>0": {
+          "E_M_given_sector": 0.2822102806396048,
+          "P": 0.96153125,
+          "n": 30769,
+          "sum_m": 8683.328125
+        }
+      },
+      "status": "ok"
+    },
+    "D": {
+      "direct_M": 0.30678564453125,
+      "marginal_full_dn": 0.04121875,
+      "marginal_full_up": 0.0270625,
+      "n_meas": 32000,
+      "npz_sha256": "c43c21a38c9627e6d9fcae948b47ee9b76a238c4b64367c0e6f645240830fb9e",
+      "reconstructed_M": 0.30678564453125,
+      "reconstruction_error": 0.0,
+      "sectors": {
+        "up=empty/dn=full": {
+          "E_M_given_sector": 1.0,
+          "P": 0.00021875,
+          "n": 7,
+          "sum_m": 7.0
+        },
+        "up=empty/dn=k>0": {
+          "E_M_given_sector": 0.9638671875,
+          "P": 0.0005,
+          "n": 16,
+          "sum_m": 15.421875
+        },
+        "up=full/dn=empty": {
+          "E_M_given_sector": 1.0,
+          "P": 0.00028125,
+          "n": 9,
+          "sum_m": 9.0
+        },
+        "up=full/dn=full": {
+          "E_M_given_sector": 0.0,
+          "P": 0.000375,
+          "n": 12,
+          "sum_m": 0.0
+        },
+        "up=full/dn=k>0": {
+          "E_M_given_sector": 0.5165310650887573,
+          "P": 0.02640625,
+          "n": 845,
+          "sum_m": 436.46875
+        },
+        "up=k>0/dn=empty": {
+          "E_M_given_sector": 0.966796875,
+          "P": 0.0005,
+          "n": 16,
+          "sum_m": 15.46875
+        },
+        "up=k>0/dn=full": {
+          "E_M_given_sector": 0.4963341346153846,
+          "P": 0.040625,
+          "n": 1300,
+          "sum_m": 645.234375
+        },
+        "up=k>0/dn=k>0": {
+          "E_M_given_sector": 0.2916109036751133,
+          "P": 0.93109375,
+          "n": 29795,
+          "sum_m": 8688.546875
+        }
+      },
+      "status": "ok"
+    }
+  },
+  "status": "no new sampling; reads frozen src/ and accepted E1/E2/E2-F artifacts",
+  "task": "section 2 (pre-sampling verification)"
+}

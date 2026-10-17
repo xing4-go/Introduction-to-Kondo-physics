@@ -1,0 +1,11 @@
+........................................................................ [ 21%]
+........................................................................ [ 42%]
+.................s...................................................... [ 63%]
+............................................................s....s...... [ 84%]
+......................................................                   [100%]
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_f2_endpoint.py:244: this case is not particle-hole symmetric
+SKIPPED [1] tests\test_p4_finite_bath_ed.py:186: the O(h) dependence at this U is below the statistical floor (see CASES)
+SKIPPED [1] tests\test_p4_finite_bath_ed.py:209: the closed forms are the U = 0 ones
+339 passed, 3 skipped in 2019.03s (0:33:39)
+EXIT=0

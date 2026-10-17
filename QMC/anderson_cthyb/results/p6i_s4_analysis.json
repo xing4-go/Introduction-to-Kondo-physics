@@ -1,0 +1,285 @@
+{
+ "S1_S2_per_chain_per_spin": {
+  "ch0": {
+   "dn": {
+    "empty_count": 0,
+    "full_count": 167,
+    "k0_count": 167,
+    "k12_count": 0,
+    "max_order": 11,
+    "n": 16000
+   },
+   "up": {
+    "empty_count": 0,
+    "full_count": 45,
+    "k0_count": 45,
+    "k12_count": 3,
+    "max_order": 12,
+    "n": 16000
+   }
+  },
+  "ch1": {
+   "dn": {
+    "empty_count": 0,
+    "full_count": 167,
+    "k0_count": 167,
+    "k12_count": 0,
+    "max_order": 10,
+    "n": 16000
+   },
+   "up": {
+    "empty_count": 3,
+    "full_count": 178,
+    "k0_count": 181,
+    "k12_count": 0,
+    "max_order": 10,
+    "n": 16000
+   }
+  }
+ },
+ "S3": {
+  "joint_rate": {
+   "4_measured_not_above_prediction": true,
+   "P_observe_zero_under_prediction": 0.9967342129468083,
+   "S3_4": "PASS",
+   "logZ1_eps_d_plus_U": 11.129791139283043,
+   "measured_P_up_full": 0.00696875,
+   "n_measurements": 32000,
+   "observed_count": 0,
+   "poisson_upper_95_on_rate_given_zero": 9.361225164826434e-05,
+   "predicted_count": 0.003271131374512456,
+   "prediction": 1.0222285545351424e-07
+  },
+  "normalisation_all_pass": true,
+  "normalisation_failures": [],
+  "per_config": {
+   "EE": "PASS",
+   "EF": "PASS",
+   "FE": "PASS",
+   "FF": "PASS"
+  },
+  "verdict": "PASS"
+ },
+ "S4": {
+  "fail_conditions": {
+   "fewer_than_half_part_c_and_below_bound": false,
+   "part_a_no_exit_within_2000": false,
+   "residence_equals_whole_window": false
+  },
+  "mean_window_pass": true,
+  "pass": true
+ },
+ "S5_order_coverage": {
+  "candidate_arm": "E",
+  "failing_spins": [
+   "dn"
+  ],
+  "note": "S5 is retained verbatim from C2.A5 and is applied as written.  The P6-H record says A5 'was never the failing part'; that is wrong -- C2.A5 failed on dn for both Arm E chains.  The deciding quantity is the count in the top order bin (k = 12), which R3 of the same document excludes from the statistical tier when the expected count is below 5.",
+  "pass": false,
+  "per_spin": {
+   "dn": {
+    "arm_d_pooled_range": [
+     0,
+     12
+    ],
+    "arm_e_pooled_range": [
+     0,
+     11
+    ],
+    "pass": false
+   },
+   "up": {
+    "arm_d_pooled_range": [
+     0,
+     11
+    ],
+    "arm_e_pooled_range": [
+     0,
+     12
+    ],
+    "pass": true
+   }
+  },
+  "reference_arm": "D",
+  "reference_recorded_in_P6_H": {
+   "dn": {
+    "arm_d": [
+     0,
+     12
+    ],
+    "arm_e": [
+     0,
+     11
+    ],
+    "pass": false
+   },
+   "up": {
+    "arm_d": [
+     0,
+     11
+    ],
+    "arm_e": [
+     0,
+     12
+    ],
+    "pass": true
+   }
+  }
+ },
+ "S6": {
+  "chain_agreement_C3_arm_e_failing": [],
+  "chain_agreement_max_jackknife_pull": 0.7844555304136256,
+  "pass": true,
+  "sign_pooled_mean": 1.0,
+  "sign_pooled_n_negative": 0
+ },
+ "S_criteria": {
+  "S1": "PASS",
+  "S2": "PASS",
+  "S3": "PASS",
+  "S4": "PASS",
+  "S5": "FAIL",
+  "S6": "PASS"
+ },
+ "created_utc": "2026-10-12T14:14:21.747514+00:00",
+ "criteria_applied": "docs/P6_I_revised_criteria.md, as frozen, S5 verbatim from C2.A5",
+ "decision": {
+  "failing": [
+   "S5"
+  ],
+  "first_failing": "S5",
+  "rule": "PASS iff S1 and S2 and S3 and S4 and S5 and S6",
+  "verdict": "FAIL"
+ },
+ "experiment": "P6-I",
+ "inputs": [
+  "results\\p6i_return_time.json",
+  "results\\p6i_return_time_ntau128.npz",
+  "results\\p6i_s3_structural.json",
+  "results\\p6h_arm_e_ntau128.npz",
+  "results\\p6g_ladder_armD_ntau128.npz",
+  "results\\p6h_comparison.json"
+ ],
+ "part_a": {
+  "first_exit_sweep": 1,
+  "interpretation": "Every joint k = 0 sweep lies at or before the end of a single opening excursion; after it the chain records no joint k = 0 state at all.  The two 're-entries' are therefore returns *inside* one correlated excursion, not equilibrium returns, and the 1989+ clean sweeps that follow are consistent with the section-3 equilibrium prediction of ~2e-4 expected joint-full sweeps in that window.",
+  "joint_full_after_the_opening_excursion": 0,
+  "joint_full_residence_runs": [
+   1,
+   1,
+   1
+  ],
+  "joint_full_sweeps": [
+   0,
+   3,
+   7
+  ],
+  "last_sweep_in_any_joint_k0_state": 9,
+  "last_sweep_with_either_spin_k0": 403,
+  "n_sweeps": 2000,
+  "sector_counts": {
+   "EF": 4,
+   "FE": 3,
+   "FF": 3,
+   "FM": 33,
+   "MM": 1957
+  },
+  "sweeps_after_the_last_joint_k0_state": 1990
+ },
+ "part_b": {
+  "P_exit_on_sweep_1_pull_vs_corrected": 0.6655389759900077,
+  "P_exit_on_sweep_1_pull_vs_frozen": 2.474873734152917,
+  "corrected_law_from_S3_enumeration": {
+   "chi2": 1.6623210918336109,
+   "chi2_sf": 0.7975501183491454,
+   "dof": 4,
+   "expected_counts": {
+    "1": 49.78698408123569,
+    "2": 11.056612457716692,
+    "3": 2.455434513580237,
+    "4": 0.5452989035781126,
+    "tail": 0.15567004388927191
+   },
+   "observed_counts": {
+    "1": 52,
+    "2": 11,
+    "3": 1,
+    "4": 0,
+    "tail": 0
+   },
+   "p": 0.7779216262693076
+  },
+  "frozen_law": {
+   "chi2": 8.093750000000004,
+   "chi2_sf": 0.08820375350428163,
+   "dof": 4,
+   "expected_counts": {
+    "1": 42.666666666666664,
+    "2": 14.222222222222223,
+    "3": 4.740740740740741,
+    "4": 1.5802469135802473,
+    "tail": 0.7901234567901239
+   },
+   "hypothesis": "exit time ~ Geometric(p = 2/3), mean 1.5",
+   "kmax": 4,
+   "mean_in_predeclared_window": true,
+   "observed_counts": {
+    "1": 52,
+    "2": 11,
+    "3": 1,
+    "4": 0,
+    "tail": 0
+   },
+   "observed_mean_exit": 1.203125,
+   "p": 0.6666666666666666,
+   "predeclared_mean_window": [
+    1.2,
+    2.0
+   ]
+  },
+  "mean_in_predeclared_window": true,
+  "n_exited": 64,
+  "n_reenetered_after_exit": 31,
+  "observed_P_exit_on_sweep_1": 0.8125,
+  "observed_histogram": {
+   "1": 52,
+   "2": 11,
+   "3": 1
+  },
+  "observed_mean_exit": 1.203125,
+  "predeclared_mean_window": [
+   1.2,
+   2.0
+  ],
+  "predeclared_window_margin_sweeps": 0.0031250000000000444,
+  "reentry_censored": 33
+ },
+ "part_c": {
+  "bar_met": true,
+  "histogram": {
+   "1": 13,
+   "10": 1,
+   "2": 10,
+   "22": 1,
+   "3": 7,
+   "4": 4,
+   "5": 2,
+   "7": 1,
+   "8": 2,
+   "9": 3
+  },
+  "median_first_hit": 2.0,
+  "n_observed": 44,
+  "n_rep": 64,
+  "predeclared_bar": 0.25,
+  "rate": 0.6875,
+  "s4_half_bar": 0.5,
+  "s4_half_bar_met": true,
+  "wilson_95": [
+   0.5660766429725185,
+   0.7876893346051795
+  ]
+ },
+ "sampling_performed": false,
+ "section": "analysis of sections 4 and 5 against the frozen S1-S6"
+}

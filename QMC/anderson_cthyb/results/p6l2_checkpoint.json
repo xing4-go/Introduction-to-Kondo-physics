@@ -1,0 +1,23 @@
+{
+  "stage": "P6-L2",
+  "created_utc": "2026-10-13T06:20:37.296401+00:00",
+  "manifest": "checkpoints\\P6_L2_manifest\\p6l2_artifacts_sha256_v1.txt",
+  "n_files": 481,
+  "n_in_p5_baseline": 133,
+  "n_previously_uncovered": 348,
+  "checkpoint_v1": {
+    "self_check": {
+      "recorded": 481,
+      "ok": 481,
+      "changed": [],
+      "missing": [],
+      "clean": true
+    }
+  },
+  "deliverables": {
+    "docs/P6_L2_M1_analysis.md": "v1",
+    "docs/P6_L2_M2_analysis.md": "v1",
+    "docs/P6_L2_revised_criteria.md": "v1",
+    "docs/P6_L2_decision_report.md": "v1"
+  }
+}

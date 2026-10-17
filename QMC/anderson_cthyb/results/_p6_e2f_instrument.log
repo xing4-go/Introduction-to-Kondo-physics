@@ -1,0 +1,32 @@
+point (x, y) = (1, 6); n_therm=3000 n_meas=16000 seeds=[101, 102] amplitude=2.0 p_complement=1.0
+
+[1/2] bitwise verification of the recording subclass against the E1 capture ...
+  ch0/k_up               bitwise
+  ch0/k_dn               bitwise
+  ch0/l_up               bitwise
+  ch0/l_dn               bitwise
+  ch0/l_up_dn            bitwise
+  ch0/l_single           bitwise
+  ch0/sign               bitwise
+  ch1/k_up               bitwise
+  ch1/k_dn               bitwise
+  ch1/l_up               bitwise
+  ch1/l_dn               bitwise
+  ch1/l_up_dn            bitwise
+  ch1/l_single           bitwise
+  ch1/sign               bitwise
+  all bitwise: True
+
+[2/2] accounting for both protocols ...
+
+wrote results/p6_e2f_instrument.json
+Traceback (most recent call last):
+  File "E:\physics notes\condensed matter physics\Kondo effect\QMC\anderson_cthyb\tools\p6_e2f_instrument.py", line 416, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "E:\physics notes\condensed matter physics\Kondo effect\QMC\anderson_cthyb\tools\p6_e2f_instrument.py", line 407, in main
+    lines = report(tables, float(point.beta))
+  File "E:\physics notes\condensed matter physics\Kondo effect\QMC\anderson_cthyb\tools\p6_e2f_instrument.py", line 316, in report
+    _, move, spin, kb = key.split("/")
+    ^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)

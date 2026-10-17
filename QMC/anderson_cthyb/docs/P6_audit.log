@@ -1,0 +1,85 @@
+scan            : E:\physics notes\condensed matter physics\Kondo effect\QMC\anderson_cthyb\results\p5_coarse.jsonl
+points          : 25   (pooled samples per point: 32000)
+rows written    : 175  -> docs/P6_point_diagnostics.csv
+constants       : SOKAL_C=6.0  WINDOW_FRACTION=0.1  AGREEMENT_TOL=0.2  (agree with src/statistics.py)
+
+--- flag census ---
+flagged (point, observable) pairs : 120 of 175
+  n_up       14/25 points
+  n_dn       15/25 points
+  D_occ       9/25 points
+  M_loc^2    14/25 points
+  chi_loc    18/25 points
+  order_up   25/25 points
+  order_dn   25/25 points
+points with >=1 flagged physics observable : 23/25
+points with >=1 flagged observable at all  : 25/25
+
+--- which branch of the flag fired ---
+window branch needs tau_int > 533.33; flagged pairs below it: 114/120
+  => for 114 pairs the flag is the estimator-disagreement branch, necessarily
+  possibly the window branch: x=1.000000,y=3.000000 order_up (tau_int=768)
+  possibly the window branch: x=1.000000,y=3.000000 order_dn (tau_int=661)
+  possibly the window branch: x=1.000000,y=4.000000 order_up (tau_int=1280)
+  possibly the window branch: x=1.000000,y=4.000000 order_dn (tau_int=924)
+  possibly the window branch: x=1.000000,y=6.000000 order_up (tau_int=588)
+  possibly the window branch: x=1.000000,y=6.000000 order_dn (tau_int=1664)
+
+--- is error == max(err_tau, err_bin)? ---
+pairs with error < binning_error : 13/175  (the claim is falsified if this is non-zero)
+error/binning_error: min 0.916  median 1.307  max 1.915
+
+--- cross-chain chi2 (dof=1), 100 tests ---
+  p < 0.05 : observed  4, expected under the null 5.0
+  p < 0.01 : observed  3, expected under the null 1.0
+  p < 0.001: observed  1, expected under the null 0.1
+  most discrepant:
+    x=1.000000,y=3.000000  chi_loc   chi2=  15.278 p=9.279e-05
+    x=1.000000,y=3.000000  M_loc^2   chi2=   7.672 p=5.607e-03
+    x=1.000000,y=3.000000  D_occ     chi2=   7.017 p=8.074e-03
+    x=1.000000,y=6.000000  chi_loc   chi2=   5.149 p=2.326e-02
+    x=0.250000,y=3.000000  n_up      chi2=   3.502 p=6.129e-02
+  observables with a chain check   : ['D_occ', 'M_loc^2', 'chi_loc', 'n_up']
+  observables with NO chain check  : ['n_dn', 'order_up', 'order_dn']  <- the two flagged at 25/25
+
+--- order histogram is chain 0 only (src/phase_scan.py:340) ---
+  histogram sample counts: [16000] (pooled is 32000)
+  implied relative chain gap in <k>: median 7.6%, max 98.1% at x=1.000000,y=6.000000 order_dn
+  pairs with a gap above 20%: 9/50
+
+--- observables stored without an uncertainty or a flag ---
+  C_eff    : bare float -- no error, no tau_int, no status
+  n_d      : value + error only, error = hypot(err_n_up, err_n_dn) (zero covariance assumed), no tau_int / n_eff / status
+
+--- ranked statistical bottlenecks ---
+  observable  flagged      tau_int range        N_eff range chain check
+  order_dn    25/25      92.9 -  1663.8       9.6 -    172.2            NO
+  order_up    25/25     101.2 -  1280.3      12.5 -    158.2            NO
+  n_dn        15/25       0.9 -   213.8      74.8 -  18213.9            NO
+  chi_loc     18/25       2.1 -   186.6      85.7 -   7721.7           yes
+  M_loc^2     14/25       1.1 -   152.8     104.7 -  14419.9           yes
+  n_up        14/25       0.9 -   141.0     113.5 -  18302.8           yes
+  D_occ        9/25       1.1 -    44.2     361.7 -  14500.3           yes
+
+--- what the artifact cannot answer ---
+  autocorrelation function rho(t)
+      absent because: not serialised
+      matters because: tau_int and its window are summaries of it; a multi-exponential or very slow tail is invisible, and that is exactly the regime the flags point at
+  Sokal window W
+      absent because: omitted by _estimate_dict (src/phase_scan.py)
+      matters because: decides which branch of the INSUFFICIENT flag fired; can be bounded but not read
+  binning plateau (b_lo, b_hi)
+      absent because: omitted by _estimate_dict
+      matters because: says whether the blocking curve actually flattened, or whether err_bin is just its last unconverged point
+  err_tau
+      absent because: not serialised (only its max with err_bin, and that only in estimate())
+      matters because: needed to see the sign and size of the tau_int-vs-binning disagreement
+  per-chain means and errors
+      absent because: computed by observables.py, dropped by the phase_scan serialiser
+      matters because: turns the chain-disagreement analysis from an inference into a read; four floats per observable per point
+  covariance of n_up and n_dn
+      absent because: not serialised
+      matters because: the stored n_d error is hypot(...), which assumes zero covariance
+  the measurement series l_up, l_dn, l_up_dn, l_single, k_up, k_dn
+      absent because: not serialised
+      matters because: blocks any independent recomputation of the error bars or the equilibration check

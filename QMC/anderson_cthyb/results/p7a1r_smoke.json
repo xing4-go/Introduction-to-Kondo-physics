@@ -1,0 +1,1019 @@
+{
+  "record": "p7a1r_smoke",
+  "stage": "P7-A1R",
+  "purpose": "section 6 -- ONE bounded smoke test against the frozen revised criteria. Runs and is internally consistent; NOT production certification.",
+  "config_file": "config\\p7a1r_smoke.json",
+  "sampler_config_file": "config\\p7a1_smoke.json",
+  "resolved_config": {
+    "point": {
+      "X": 0.0,
+      "Y": 0.16666666666666666,
+      "eps_d": 0.0,
+      "U": 6.0,
+      "gamma": 1.0,
+      "D": 10.0,
+      "beta": 10.0,
+      "note": "X = eps_d/U = 0 and Y = Gamma/U = 1/6, i.e. the P5/P6 production cell y = U/Gamma = 6 at x = 0. Chosen because it is a production-relevant point, not because it is easy: X = 0 keeps eps_d away from the U = 0 slice, which is a separate calculation."
+    },
+    "bath_type": "continuous_flat",
+    "time_domain": "continuous",
+    "tau_prop": 1.25,
+    "cache_nodes": 4096,
+    "shift_amplitude": 1.25,
+    "p_complement": 0.25,
+    "protocol": {
+      "n_therm": 3000,
+      "n_meas_per_chain": 4000,
+      "measure_every": 2,
+      "seeds": [
+        20261017,
+        20261018,
+        20261019,
+        20261020
+      ],
+      "workers": 2,
+      "wall_clock_cap_seconds": 900
+    },
+    "provenance": {
+      "point_and_sampler_settings_from": "config\\p7a1_smoke.json",
+      "exposure_from": "config\\p7a1r_smoke.json",
+      "inherited_keys": [
+        "point",
+        "bath_type",
+        "time_domain",
+        "tau_prop",
+        "cache_nodes",
+        "shift_amplitude",
+        "p_complement"
+      ]
+    }
+  },
+  "point": {
+    "X": 0.0,
+    "Y": 0.16666666666666666,
+    "eps_d": 0.0,
+    "U": 6.0,
+    "gamma": 1.0,
+    "D": 10.0,
+    "beta": 10.0,
+    "note": "X = eps_d/U = 0 and Y = Gamma/U = 1/6, i.e. the P5/P6 production cell y = U/Gamma = 6 at x = 0. Chosen because it is a production-relevant point, not because it is easy: X = 0 keeps eps_d away from the U = 0 slice, which is a separate calculation."
+  },
+  "protocol": {
+    "n_therm": 3000,
+    "n_meas_per_chain": 4000,
+    "measure_every": 2,
+    "seeds": [
+      20261017,
+      20261018,
+      20261019,
+      20261020
+    ],
+    "workers": 2,
+    "wall_clock_cap_seconds": 900
+  },
+  "seeds": [
+    20261017,
+    20261018,
+    20261019,
+    20261020
+  ],
+  "sweeps": {
+    "n_therm": 3000,
+    "n_meas": 4000,
+    "measure_every": 2
+  },
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "machine": "AMD64"
+  },
+  "tool_hashes": {
+    "tools\\p7a1r_chain_worker.py": "8346585d7be4d953494edc79c7692986fc3aa4a044eeea7fdcd0d38ea9e06090",
+    "tools\\p7a1r_smoke.py": "963bc8ad2e33c69e204ec1857e195273180f6454840abc29b91ad3064101420f",
+    "config\\p7a1r_smoke.json": "eb5b99ce3365173c5de065e80d6e1b115a59e9b40e687ea4a8d0df36c41157dd",
+    "config\\p7a1_smoke.json": "35e76f1a42f637d32ba43f367d7ae2c8e3e61ca74b5cf16abc0aad22bf6041bc",
+    "results\\p7a1r_sector_audit.json": "35f9a97360922404ae9c20b7bb3a0f23c6e5d9eac47d4e7c48a63f1cdc73e78c",
+    "results\\p7a1r_spin_offset.json": "ee1952c0db876caf6276680d0bb06ec9f8207f315e7c889daf74ffd608ab7a26",
+    "legacy\\p7a1\\original_results\\p7a1_smoke_chains.npz": "f0463a55a6d482b15efa370b196f0961c6d3d6ff1e20386c65c8344cf616ca99"
+  },
+  "freeze_gates": [
+    {
+      "gate": "the criteria are unchanged since they were frozen",
+      "pass": true,
+      "anchors": {
+        "criteria": "results\\p7a1r_sector_audit.json::revised_criteria",
+        "g7f": "results\\p7a1r_spin_offset.json::criterion_for_section_6",
+        "protocol": "results\\p7a1r_sector_audit.json::revised_criteria::protocol"
+      },
+      "audit_created_utc": "2026-10-13T14:44:54.850615+00:00",
+      "criteria_identical_to_audit": [
+        "G7d1_structural_accessibility",
+        "G7d2_k0_count_consistency",
+        "G7e1_transitions_with_support",
+        "G7e2_transitions_without_support",
+        "G7a_G7b_G7c_G7g_G7h_G7i"
+      ],
+      "criteria_superseded_by_section_4": [
+        {
+          "criterion": "G7f_spin_symmetry_paired",
+          "checked_against": "results\\p7a1r_spin_offset.json::criterion_for_section_6",
+          "audit_version": "|<n_up> - <n_dn>| < 4 sigma_paired, with sigma_paired the binned standard error of the per-measurement difference d_i = n_up,i - n_dn,i (so the covariance is inside the error), plus a chi2/ndf consistency across independent chains",
+          "live_version": "|<n_up> - <n_dn>| < 4 sigma_paired, with sigma_paired the blocking-plateau standard error of the per-measurement difference d_i = n_up,i - n_dn,i (so the covariance is inside the error); the tau_int route must also be below the threshold; and the four chain means must be consistent with each other (chi2 p > 0.05)",
+          "required_clauses_present": true,
+          "required_clauses_absent": [],
+          "why": "the audit assigns G7f to section 4 ('kind: statistical -- owned by section 4'), and section 4's record is the freeze that governs it",
+          "frozen_criterion_string": "|<n_up> - <n_dn>| < 4 * sigma_paired, with sigma_paired the blocking-plateau standard error of the per-measurement difference d_i = n_up,i - n_dn,i; and the four chain means consistent with each other (chi2 p > 0.05).  The tau_int route is reported alongside and must also be below the threshold."
+        }
+      ],
+      "criteria_altered": [],
+      "criteria_missing_from_config": [],
+      "criteria_not_frozen_by_any_record": [],
+      "protocol_identical": [
+        "arms",
+        "measure_every",
+        "n_therm",
+        "point",
+        "seeds",
+        "wall_clock_cap_seconds",
+        "workers"
+      ],
+      "protocol_reductions_after_the_freeze": {
+        "n_meas_per_chain": {
+          "frozen": 8000,
+          "live": 4000,
+          "direction": "reduced",
+          "reason_recorded": true
+        }
+      },
+      "protocol_annotations_rewritten": {
+        "note": {
+          "frozen": "seeds are new so the run is an independent chain set rather than the same chains re-read; the protocol is otherwise byte-identical to P7-A1's, so a difference in any criterion is a difference in the criteria and not in the sampling",
+          "live": "seeds are new so the run is an independent chain set rather than the same chains re-read; the protocol is otherwise identical to P7-A1's apart from the exposure, which is reduced and not increased (see sizing below)"
+        },
+        "why_the_exposure_is_reduced": {
+          "frozen": "<absent-from-this-record>",
+          "live": {
+            "authorization_cap": "section 6: maximum additional sampler wall-clock time 15 minutes, maximum two workers",
+            "p7a1_measured": "1513.84 s aggregate over 4 chains x (3000 + 7999*2) = 18998 sweeps, i.e. 0.019918 s per sweep",
+            "aggregate_reading": "at n_meas = 8000 the aggregate sampler time would be 1513.84 s = 25.2 min, which exceeds the 15-minute cap if the cap is read as sampler time rather than wall time",
+            "at_n_meas_4000": "4 chains x (3000 + 3999*2) = 10998 sweeps each, aggregate 876 s = 14.6 min, wall 438 s at two workers",
+            "rule_followed": "the cap is respected under the stricter of its two readings; the budget is reduced, never raised, and no criterion was relaxed to make anything pass"
+          }
+        }
+      },
+      "protocol_differences": {},
+      "detail": "every criterion and load-bearing protocol key matches the record that froze it"
+    },
+    {
+      "gate": "inherited sampler settings come from the frozen P7-A1 config",
+      "pass": true,
+      "file": "config\\p7a1_smoke.json",
+      "sha256": "35e76f1a42f637d32ba43f367d7ae2c8e3e61ca74b5cf16abc0aad22bf6041bc",
+      "frozen_sha256": "35e76f1a42f637d32ba43f367d7ae2c8e3e61ca74b5cf16abc0aad22bf6041bc"
+    },
+    {
+      "gate": "the frozen protocol fits the section 6 cap before it is run",
+      "pass": true,
+      "n_chains": 4,
+      "sweeps_per_chain": 10998,
+      "assumed_seconds_per_sweep": 0.019918,
+      "projected_aggregate_seconds": 876.2,
+      "projected_elapsed_seconds": 438.1,
+      "workers": 2,
+      "worker_cap": 2,
+      "elapsed_cap_seconds": 900.0,
+      "note": "the projection only refuses an over-budget design; the run reports the measured wall clock regardless (G7i)"
+    }
+  ],
+  "preconditions": {
+    "gate": "the corrected sampler-validation modules pass before sampling",
+    "pass": true,
+    "command": "D:\\anaconda\\python.exe -m pytest tests/test_p7a1_kernel.py tests/test_p7a1_proposals.py tests/test_p7a1_balance.py tests/test_p7a1_geometry.py tests/test_p7a1r_reference.py tests/test_lattice_measure_convention.py -p no:cacheprovider -o addopts= -ra",
+    "returncode": 0,
+    "summary_line": "189 passed in 968.06s (0:16:08)",
+    "counts": {
+      "passed": 189
+    },
+    "deferred": 0,
+    "parse_error": null,
+    "wall_seconds": 969.12,
+    "tests": [
+      "tests/test_p7a1_kernel.py",
+      "tests/test_p7a1_proposals.py",
+      "tests/test_p7a1_balance.py",
+      "tests/test_p7a1_geometry.py",
+      "tests/test_p7a1r_reference.py",
+      "tests/test_lattice_measure_convention.py"
+    ],
+    "note": "parsed by tools/p7a1r_regression.py::parse_summary, so stderr ordering cannot hide the summary (the defect section 5 repairs)"
+  },
+  "chains": {
+    "20261017": {
+      "seed": 20261017,
+      "wall_seconds": 78.03797139998642,
+      "n_measurements": 4000,
+      "mean_sign": 1.0,
+      "n_negative_sign": 0,
+      "sweeps_after_thermalisation": 7998,
+      "raw_sha256": "4674de4d9ddf7de13b38f083712d4531d328911fecd55578cf54b47420d60935",
+      "pid": 47844
+    },
+    "20261018": {
+      "seed": 20261018,
+      "wall_seconds": 79.18891630000144,
+      "n_measurements": 4000,
+      "mean_sign": 1.0,
+      "n_negative_sign": 0,
+      "sweeps_after_thermalisation": 7998,
+      "raw_sha256": "f07648a8468aa32d508d7dc525c1ea93e1d16ddee25e3abd53b2c9d558e6dd57",
+      "pid": 41256
+    },
+    "20261019": {
+      "seed": 20261019,
+      "wall_seconds": 34.44877080000879,
+      "n_measurements": 4000,
+      "mean_sign": 1.0,
+      "n_negative_sign": 0,
+      "sweeps_after_thermalisation": 7998,
+      "raw_sha256": "1fd0f00aae673194dc0e8200e49bc351ae1fa3e4439aa4adf911161b7f3fdcae",
+      "pid": 39532
+    },
+    "20261020": {
+      "seed": 20261020,
+      "wall_seconds": 34.35450600000331,
+      "n_measurements": 4000,
+      "mean_sign": 1.0,
+      "n_negative_sign": 0,
+      "sweeps_after_thermalisation": 7998,
+      "raw_sha256": "60ece7db74cb951651d9c237300a38fdb50ce0b0d26f89082f03ef7bc6562aea",
+      "pid": 30000
+    }
+  },
+  "sampling_wall_seconds": 115.75172620000376,
+  "aggregate_sampler_wall_seconds": 226.03016449999996,
+  "concurrent_workers": 2,
+  "manifests": {
+    "20261017": {
+      "bath_type": "continuous_flat",
+      "time_domain": "continuous",
+      "beta": 10.0,
+      "gamma": 1.0,
+      "D": 10.0,
+      "U": 6.0,
+      "eps_d": 0.0,
+      "n_bath": null,
+      "n_tau": null,
+      "h": null,
+      "tau_prop": 1.25,
+      "cache_nodes": 4096,
+      "model_key": [
+        "continuous_flat",
+        "continuous",
+        10.0,
+        1.0,
+        10.0,
+        6.0,
+        0.0,
+        null,
+        null
+      ],
+      "kernel": "TauCache(Hybridization(beta=10, Gamma=1, D=10).tau, n_tau=4096)",
+      "bath": "continuous flat band, rho(eps) = rho_0 on |eps| <= D, Gamma = pi rho_0 |V|^2 = 1, D = 10; NO finite orbital set is used",
+      "record": "manifest",
+      "units": "all energies in units of Gamma; beta and tau in 1/Gamma",
+      "convention": "Continuous-bath, continuous-time CT-HYB for the single-orbital Anderson impurity model. The conduction band is a CONTINUOUS flat band, |eps| <= D, rho(eps) = rho_0, Gamma = pi rho_0 |V|^2; no finite set of bath orbitals is used anywhere in the production path. Segment endpoints are real numbers on the imaginary-time circle; nothing is rounded to a hidden time grid. M_loc^2 = <(n_up - n_dn)^2> = l_single / beta is measured from the cancellation-free single-occupancy time, never from l_up + l_dn - 2 l_up_dn and never from a product of impurity Green's functions. <S_z> = 0 identically (h = 0) and is never an order parameter. Any boundary in the (X, Y) plane is a crossover.",
+      "stage": "P7-A1R",
+      "tool": "tools/p7a1r_chain_worker.py",
+      "config_file": "config/p7a1r_smoke.json"
+    },
+    "20261018": {
+      "bath_type": "continuous_flat",
+      "time_domain": "continuous",
+      "beta": 10.0,
+      "gamma": 1.0,
+      "D": 10.0,
+      "U": 6.0,
+      "eps_d": 0.0,
+      "n_bath": null,
+      "n_tau": null,
+      "h": null,
+      "tau_prop": 1.25,
+      "cache_nodes": 4096,
+      "model_key": [
+        "continuous_flat",
+        "continuous",
+        10.0,
+        1.0,
+        10.0,
+        6.0,
+        0.0,
+        null,
+        null
+      ],
+      "kernel": "TauCache(Hybridization(beta=10, Gamma=1, D=10).tau, n_tau=4096)",
+      "bath": "continuous flat band, rho(eps) = rho_0 on |eps| <= D, Gamma = pi rho_0 |V|^2 = 1, D = 10; NO finite orbital set is used",
+      "record": "manifest",
+      "units": "all energies in units of Gamma; beta and tau in 1/Gamma",
+      "convention": "Continuous-bath, continuous-time CT-HYB for the single-orbital Anderson impurity model. The conduction band is a CONTINUOUS flat band, |eps| <= D, rho(eps) = rho_0, Gamma = pi rho_0 |V|^2; no finite set of bath orbitals is used anywhere in the production path. Segment endpoints are real numbers on the imaginary-time circle; nothing is rounded to a hidden time grid. M_loc^2 = <(n_up - n_dn)^2> = l_single / beta is measured from the cancellation-free single-occupancy time, never from l_up + l_dn - 2 l_up_dn and never from a product of impurity Green's functions. <S_z> = 0 identically (h = 0) and is never an order parameter. Any boundary in the (X, Y) plane is a crossover.",
+      "stage": "P7-A1R",
+      "tool": "tools/p7a1r_chain_worker.py",
+      "config_file": "config/p7a1r_smoke.json"
+    },
+    "20261019": {
+      "bath_type": "continuous_flat",
+      "time_domain": "continuous",
+      "beta": 10.0,
+      "gamma": 1.0,
+      "D": 10.0,
+      "U": 6.0,
+      "eps_d": 0.0,
+      "n_bath": null,
+      "n_tau": null,
+      "h": null,
+      "tau_prop": 1.25,
+      "cache_nodes": 4096,
+      "model_key": [
+        "continuous_flat",
+        "continuous",
+        10.0,
+        1.0,
+        10.0,
+        6.0,
+        0.0,
+        null,
+        null
+      ],
+      "kernel": "TauCache(Hybridization(beta=10, Gamma=1, D=10).tau, n_tau=4096)",
+      "bath": "continuous flat band, rho(eps) = rho_0 on |eps| <= D, Gamma = pi rho_0 |V|^2 = 1, D = 10; NO finite orbital set is used",
+      "record": "manifest",
+      "units": "all energies in units of Gamma; beta and tau in 1/Gamma",
+      "convention": "Continuous-bath, continuous-time CT-HYB for the single-orbital Anderson impurity model. The conduction band is a CONTINUOUS flat band, |eps| <= D, rho(eps) = rho_0, Gamma = pi rho_0 |V|^2; no finite set of bath orbitals is used anywhere in the production path. Segment endpoints are real numbers on the imaginary-time circle; nothing is rounded to a hidden time grid. M_loc^2 = <(n_up - n_dn)^2> = l_single / beta is measured from the cancellation-free single-occupancy time, never from l_up + l_dn - 2 l_up_dn and never from a product of impurity Green's functions. <S_z> = 0 identically (h = 0) and is never an order parameter. Any boundary in the (X, Y) plane is a crossover.",
+      "stage": "P7-A1R",
+      "tool": "tools/p7a1r_chain_worker.py",
+      "config_file": "config/p7a1r_smoke.json"
+    },
+    "20261020": {
+      "bath_type": "continuous_flat",
+      "time_domain": "continuous",
+      "beta": 10.0,
+      "gamma": 1.0,
+      "D": 10.0,
+      "U": 6.0,
+      "eps_d": 0.0,
+      "n_bath": null,
+      "n_tau": null,
+      "h": null,
+      "tau_prop": 1.25,
+      "cache_nodes": 4096,
+      "model_key": [
+        "continuous_flat",
+        "continuous",
+        10.0,
+        1.0,
+        10.0,
+        6.0,
+        0.0,
+        null,
+        null
+      ],
+      "kernel": "TauCache(Hybridization(beta=10, Gamma=1, D=10).tau, n_tau=4096)",
+      "bath": "continuous flat band, rho(eps) = rho_0 on |eps| <= D, Gamma = pi rho_0 |V|^2 = 1, D = 10; NO finite orbital set is used",
+      "record": "manifest",
+      "units": "all energies in units of Gamma; beta and tau in 1/Gamma",
+      "convention": "Continuous-bath, continuous-time CT-HYB for the single-orbital Anderson impurity model. The conduction band is a CONTINUOUS flat band, |eps| <= D, rho(eps) = rho_0, Gamma = pi rho_0 |V|^2; no finite set of bath orbitals is used anywhere in the production path. Segment endpoints are real numbers on the imaginary-time circle; nothing is rounded to a hidden time grid. M_loc^2 = <(n_up - n_dn)^2> = l_single / beta is measured from the cancellation-free single-occupancy time, never from l_up + l_dn - 2 l_up_dn and never from a product of impurity Green's functions. <S_z> = 0 identically (h = 0) and is never an order parameter. Any boundary in the (X, Y) plane is a crossover.",
+      "stage": "P7-A1R",
+      "tool": "tools/p7a1r_chain_worker.py",
+      "config_file": "config/p7a1r_smoke.json"
+    }
+  },
+  "diagnostics": {
+    "observables": {
+      "n_up": {
+        "value": 0.25435002278062313,
+        "error": 0.004535727766833314,
+        "tau_int": 9.118854217171318,
+        "n_eff": 877.3032016385948,
+        "status": "OK",
+        "binning_error": 0.005293869451512416
+      },
+      "n_dn": {
+        "value": 0.26342718100923274,
+        "error": 0.00499750484074006,
+        "tau_int": 9.918322936734866,
+        "n_eff": 806.5879736956435,
+        "status": "OK",
+        "binning_error": 0.00528106256187942
+      },
+      "double_occupancy": {
+        "value": 0.021399706686950203,
+        "error": 0.0002984469191204019,
+        "tau_int": 1.5688632106552969,
+        "n_eff": 5099.233601544196,
+        "status": "OK",
+        "binning_error": 0.0003216183995404019
+      },
+      "local_moment_squared": {
+        "value": 0.47497779041595545,
+        "error": 0.002846351510226145,
+        "tau_int": 3.1737787378741946,
+        "n_eff": 2520.6546078755387,
+        "status": "OK",
+        "binning_error": 0.00284791762873227
+      },
+      "chi_loc_segments": {
+        "value": 0.1928162974466026,
+        "error": 0.007025789775032479,
+        "tau_int": 4.497461983154997,
+        "n_eff": 1778.7810169298978,
+        "status": "OK",
+        "binning_error": 0.006820854041197848
+      },
+      "order_up": {
+        "value": 6.888125,
+        "error": 0.08721298260395266,
+        "tau_int": 10.027239889150064,
+        "n_eff": 797.8267288345588,
+        "status": "OK",
+        "binning_error": 0.08585006320758448
+      },
+      "order_dn": {
+        "value": 7.053625,
+        "error": 0.07761767535958448,
+        "tau_int": 9.374011981161425,
+        "n_eff": 853.4232744823964,
+        "status": "OK",
+        "binning_error": 0.0958013822419732
+      },
+      "mean_sign": {
+        "value": 1.0,
+        "error": 0.0,
+        "tau_int": 0.5,
+        "n_eff": 16000.0,
+        "status": "OK",
+        "binning_error": 0.0
+      }
+    },
+    "n_d": 0.5177772037898558,
+    "c_eff": 0.07712651897864105,
+    "acceptance": {
+      "complement:dn": {
+        "attempted": 2620,
+        "proposed": 2620,
+        "accepted": 169,
+        "void": 0,
+        "rate": 0.06450381679389312
+      },
+      "complement:up": {
+        "attempted": 2622,
+        "proposed": 2622,
+        "accepted": 137,
+        "void": 0,
+        "rate": 0.05225019069412662
+      },
+      "insert_remove:dn": {
+        "attempted": 95976,
+        "proposed": 65573,
+        "accepted": 26244,
+        "void": 30403,
+        "rate": 0.4002257026520062
+      },
+      "insert_remove:up": {
+        "attempted": 95976,
+        "proposed": 66073,
+        "accepted": 26435,
+        "void": 29903,
+        "rate": 0.4000877816960029
+      },
+      "pair_complement:both": {
+        "attempted": 2625,
+        "proposed": 2625,
+        "accepted": 2,
+        "void": 0,
+        "rate": 0.0007619047619047619
+      },
+      "shift:dn": {
+        "attempted": 31992,
+        "proposed": 13585,
+        "accepted": 8243,
+        "void": 18407,
+        "rate": 0.6067721751932278
+      },
+      "shift:up": {
+        "attempted": 31992,
+        "proposed": 13481,
+        "accepted": 8115,
+        "void": 18511,
+        "rate": 0.6019583116979452
+      },
+      "split_merge:dn": {
+        "attempted": 31992,
+        "proposed": 17136,
+        "accepted": 2382,
+        "void": 14856,
+        "rate": 0.13900560224089636
+      },
+      "split_merge:up": {
+        "attempted": 31992,
+        "proposed": 16915,
+        "accepted": 2210,
+        "void": 15077,
+        "rate": 0.1306532663316583
+      }
+    },
+    "sectors": {
+      "up": {
+        "counts": {
+          "empty": 16,
+          "partial": 15984
+        },
+        "fraction": {
+          "empty": 0.001,
+          "partial": 0.999
+        },
+        "transitions": {
+          "empty->empty": 7,
+          "empty->partial": 9,
+          "empty->full": 0,
+          "partial->empty": 9,
+          "partial->partial": 15971,
+          "partial->full": 0,
+          "full->empty": 0,
+          "full->partial": 0,
+          "full->full": 0
+        },
+        "both_k0_sectors_visited": false,
+        "k_max": 16,
+        "k_mean": 6.888125
+      },
+      "dn": {
+        "counts": {
+          "empty": 13,
+          "partial": 15987
+        },
+        "fraction": {
+          "empty": 0.0008125,
+          "partial": 0.9991875
+        },
+        "transitions": {
+          "empty->empty": 2,
+          "empty->partial": 11,
+          "empty->full": 0,
+          "partial->empty": 11,
+          "partial->partial": 15972,
+          "partial->full": 0,
+          "full->empty": 0,
+          "full->partial": 0,
+          "full->full": 0
+        },
+        "both_k0_sectors_visited": false,
+        "k_max": 17,
+        "k_mean": 7.053625
+      }
+    },
+    "chi2_over_chains": {
+      "n_up": {
+        "chi2": 2.526440125563609,
+        "dof": 3,
+        "ratio": 0.842146708521203,
+        "p": 0.470531705541526,
+        "means": [
+          0.2534168979272329,
+          0.24957621627085888,
+          0.26731900976711437,
+          0.2470879671572864
+        ],
+        "errors": [
+          0.010768996135689013,
+          0.009741031199757506,
+          0.009753083418487627,
+          0.010149078351420657
+        ]
+      },
+      "D_occ": {
+        "chi2": 1.8813001984051483,
+        "dof": 3,
+        "ratio": 0.6271000661350494,
+        "p": 0.5974048604855131,
+        "means": [
+          0.021333459453465202,
+          0.021986951877555356,
+          0.021015153225363438,
+          0.021263262191416814
+        ],
+        "errors": [
+          0.0006667954813506917,
+          0.0005628189865490766,
+          0.00044262209384859116,
+          0.0005200197843800729
+        ]
+      },
+      "M_loc^2": {
+        "chi2": 3.244877198420842,
+        "dof": 3,
+        "ratio": 1.0816257328069474,
+        "p": 0.3553886921185093,
+        "means": [
+          0.47352242127213356,
+          0.46861265393442614,
+          0.4759597089260993,
+          0.4818163775311628
+        ],
+        "errors": [
+          0.005416006558843798,
+          0.004915925352147152,
+          0.005416894258622485,
+          0.00560207363722137
+        ]
+      },
+      "chi_loc": {
+        "chi2": 6.75488817653275,
+        "dof": 3,
+        "ratio": 2.2516293921775836,
+        "p": 0.08013454050135357,
+        "means": [
+          0.21093664694104797,
+          0.17019020826336181,
+          0.1847348887403409,
+          0.2054034458416597
+        ],
+        "errors": [
+          0.013726701840720404,
+          0.010858297249348094,
+          0.011998047981546668,
+          0.01581489769728468
+        ]
+      }
+    },
+    "notes": [],
+    "spin_symmetry": {
+      "n_gap": 0.009077158228609605,
+      "n_sigma_hypot": 0.00674891702483021,
+      "n_z_hypot": 1.3449799716329998,
+      "k_gap": 0.16550000000000065,
+      "k_sigma_hypot": 0.11675019427351373
+    },
+    "estimator_identity": {
+      "l_single_over_beta": 0.4749777904159555,
+      "l_up_plus_l_dn_minus_2l_updn_over_beta": 0.4749777904159555
+    },
+    "paired": {
+      "gap": -0.009077158228609609,
+      "hypot_sigma": 0.0017589274628491756,
+      "jackknife_32": {
+        "n_bins": 32,
+        "error": 0.009037875548693744
+      },
+      "blocking_plateau": {
+        "error": 0.009555535296722421,
+        "block_range": [
+          64,
+          512
+        ],
+        "n_rungs": 4,
+        "rung_errors": [
+          0.009204670924168646,
+          0.009906399669276197,
+          0.010096826830804114,
+          0.007320676403216958
+        ],
+        "max_over_min": 1.3792204810975144,
+        "excluded_tail": [
+          {
+            "block_size": 1024,
+            "n_blocks": 15,
+            "error": 0.008072274971425682
+          },
+          {
+            "block_size": 2048,
+            "n_blocks": 7,
+            "error": 0.011099727725642237
+          },
+          {
+            "block_size": 4096,
+            "n_blocks": 3,
+            "error": 0.00656652807887137
+          },
+          {
+            "block_size": 8000,
+            "n_blocks": 2,
+            "error": 0.0023176765075990625
+          }
+        ],
+        "is_a_plateau": false,
+        "criterion": "median over the rungs with >= 16 blocks; a plateau only if the rungs agree to within 20%"
+      },
+      "tau_int_route": {
+        "tau_int": 11.642437388995582,
+        "window": 70,
+        "sigma": 0.010589130374842692,
+        "n_eff": 687.1413375657567,
+        "window_fraction": 0.004375
+      },
+      "rho_n_up_n_dn": -0.5568922131521928,
+      "sd_d_over_hypot_sd": 1.2476001327642354,
+      "n_measurements": 16000
+    }
+  },
+  "raw_measurements_file": "results\\p7a1r_smoke_chains.npz",
+  "raw_measurements_sha256": "241e1c43926f8301dcf9047d9874cc1b2739d13e22c4358b781a066e34ea4aaf",
+  "raw_measurements_n": 16000,
+  "raw_keys": [
+    "k_dn",
+    "k_up",
+    "l_dn",
+    "l_single",
+    "l_up",
+    "l_up_dn",
+    "sector_dn",
+    "sector_up",
+    "seeds",
+    "sign"
+  ],
+  "replication": {
+    "clause": "the smoke run's own <d> replicates the P7-A1 value: it is an independent chain set at new seeds, so its <d> must be reported jointly with P7-A1's and the combined significance quoted. Reproducing the offset at a second set of seeds is evidence for it; failing to reproduce it is evidence against. Neither outcome may be used to relax the threshold, and the pair of runs does not by itself resolve the offset (section 4 prices that at 3.57x this exposure)",
+    "p7a1_32000": {
+      "n_measurements": 32000,
+      "gap": 0.01284528210645207,
+      "sigma_blocking_plateau": 0.006068978746780561,
+      "z_blocking_plateau": 2.116547551474977,
+      "sigma_jackknife_32": 0.004914536914374033,
+      "z_jackknife_32": 2.6137319406193087
+    },
+    "p7a1r_this_run": {
+      "n_measurements": 16000,
+      "gap": -0.009077158228609609,
+      "sigma_blocking_plateau": 0.009555535296722421,
+      "z_blocking_plateau": -0.9499371774308764,
+      "sigma_jackknife_32": 0.009037875548693744,
+      "z_jackknife_32": -1.0043464506348
+    },
+    "pooled_48000": {
+      "n_measurements": 48000,
+      "gap": 0.005537801994764846,
+      "sigma_blocking_plateau": 0.005153125655238759,
+      "z_blocking_plateau": 1.0746491285604531,
+      "sigma_jackknife_32": 0.005133417052081959,
+      "z_jackknife_32": 1.0787750028061487
+    },
+    "frozen_p7a1_numbers": {
+      "source": "results/p7a1r_spin_offset.json",
+      "recorded_gap_reproduced": 0.01284528210645207,
+      "recorded_z": 3.326870102833699,
+      "z_on_the_records_own_estimator": 2.6137319406193082,
+      "sigma_paired_blocking_plateau": 0.006068978746780561,
+      "z_blocking_plateau": 2.116547551474977,
+      "z_tau_int": 1.9620844746607276
+    },
+    "rule": "neither outcome may relax the threshold; the pair of runs does not resolve the offset",
+    "note": "the P7-A1 series is read from the frozen legacy record (legacy/p7a1/original_results/p7a1_smoke_chains.npz), not from the live one, so the replication is against the bytes the verdict was passed on"
+  },
+  "gates": {
+    "G7a_sign_is_unity": {
+      "value": {
+        "per_chain": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "n_negative": 0
+      },
+      "pass": true,
+      "criterion": "every chain <sign> = 1 to 1e-12 and no negative weight anywhere"
+    },
+    "G7b_all_measurements_finite": {
+      "value": true,
+      "pass": true,
+      "criterion": "no NaN or Inf in any retained per-measurement array"
+    },
+    "G7c_every_move_fires": {
+      "value": [
+        "complement:dn",
+        "complement:up",
+        "insert_remove:dn",
+        "insert_remove:up",
+        "pair_complement:both",
+        "shift:dn",
+        "shift:up",
+        "split_merge:dn",
+        "split_merge:up"
+      ],
+      "pass": true,
+      "criterion": "every recorded move accepted at least one proposal; at least 6 move:spin streams recorded (insert_remove, shift, complement, pair_complement, split_merge, x up/dn)"
+    },
+    "G7d1_structural_accessibility": {
+      "value": {
+        "full_reachable": true,
+        "empty_reachable": true,
+        "k0_determinant_identical": true,
+        "full_entry_count": 6,
+        "independent_of_exposure": true
+      },
+      "pass": true,
+      "evaluated_by": "results\\p7a1r_sector_audit.json",
+      "criterion": "the enumerated move table must show at least one move whose destination sector is `full`, its acceptance > 0 from at least one source sector the chain visits, and both k = 0 sectors must use the same determinant branch"
+    },
+    "G7d2_k0_count_consistency": {
+      "gate": "G7d2 k = 0 count consistency (one-sided Poisson tail)",
+      "pass": true,
+      "per_spin": {
+        "up": {
+          "n_empty_observed": 16,
+          "n_full_observed": 0,
+          "pi_full_over_pi_empty_exact": 1.2190039910666964e-08,
+          "lambda_empty": 16.0,
+          "lambda_full": 1.9504063857067142e-07,
+          "p_ge_observed_empty": 0.5332551086122796,
+          "p_ge_observed_full": 1.0,
+          "pass": true,
+          "power_against_one_extra_full_visit": 1.9504063857067142e-07
+        },
+        "dn": {
+          "n_empty_observed": 13,
+          "n_full_observed": 0,
+          "pi_full_over_pi_empty_exact": 5.8949173448586385e-06,
+          "lambda_empty": 13.0,
+          "lambda_full": 7.66339254831623e-05,
+          "p_ge_observed_empty": 0.5368952529003185,
+          "p_ge_observed_full": 1.0,
+          "pass": true,
+          "power_against_one_extra_full_visit": 7.66339254831623e-05
+        }
+      },
+      "n_meas_per_chain": 4000,
+      "n_chains": 4,
+      "power_statement": "the full clause's expectation is 7.663e-05 visits at this exposure, so it cannot detect a full-sector defect; it detects EXCESS. It is retained as a consistency check and must be reported with its power.",
+      "criterion": "for each spin, P(N >= n_observed | lambda) >= 0.05 must hold for BOTH k = 0 sectors; a deficit is a failure, an excess is a failure, absence is not"
+    },
+    "G7e1_transitions_with_support": {
+      "gate": "G7e1 transitions with support are observed",
+      "pass": true,
+      "value": {
+        "up": {
+          "empty->partial": 9,
+          "partial->empty": 9
+        },
+        "dn": {
+          "empty->partial": 11,
+          "partial->empty": 11
+        }
+      },
+      "nulls_per_chain_lost": 0,
+      "observed_per_spin": {
+        "up": 16,
+        "dn": 13
+      },
+      "criterion": "every transition whose rigorous upper bound on the expected count exceeds min_expected_count must be observed at least once, per spin: empty->partial >= 1, partial->empty >= 1"
+    },
+    "G7e2_transitions_without_support": {
+      "gate": "G7e2 transitions without support are reported and NOT required",
+      "pass": true,
+      "observed": {
+        "up": {
+          "partial->full": 0,
+          "full->partial": 0,
+          "empty->full": 0,
+          "full->empty": 0,
+          "full->full": 0
+        },
+        "dn": {
+          "partial->full": 0,
+          "full->partial": 0,
+          "empty->full": 0,
+          "full->empty": 0,
+          "full->full": 0
+        }
+      },
+      "criterion": "transitions whose expected count is below min_expected_count must NOT be required to be observed; their destinations' structural reachability is carried by G7d1; the counts are reported with no pass/fail attached",
+      "why": "AGENTS.md: do not require frequent observation of an event whose expected count is substantially below one"
+    },
+    "G7g_autocorrelation_resolved": {
+      "value": {
+        "n_up": {
+          "tau_int": 9.118854217171318,
+          "n_eff": 877.3032016385948,
+          "error": 0.004535727766833314,
+          "status": "OK"
+        },
+        "n_dn": {
+          "tau_int": 9.918322936734866,
+          "n_eff": 806.5879736956435,
+          "error": 0.00499750484074006,
+          "status": "OK"
+        },
+        "local_moment_squared": {
+          "tau_int": 3.1737787378741946,
+          "n_eff": 2520.6546078755387,
+          "error": 0.002846351510226145,
+          "status": "OK"
+        }
+      },
+      "pass": true,
+      "criterion": "binned error > 0 and tau_int finite for the occupation and the direct local-moment estimator"
+    },
+    "G7h_local_moment_estimator_identity": {
+      "value": {
+        "gap": 0.0,
+        "M_loc^2": 0.47497779041595545,
+        "in_range": true
+      },
+      "pass": true,
+      "criterion": "chain-mean <l_single>/beta equals <l_up + l_dn - 2 l_updn>/beta to 1e-12, and M_loc^2 lies in [0, 1]"
+    },
+    "G7i_within_wall_clock_budget": {
+      "value": {
+        "elapsed_sampling_wall_seconds": 115.75172620000376,
+        "aggregate_sampler_seconds": 226.03016449999996,
+        "cap_seconds": 900.0,
+        "workers": 2
+      },
+      "pass": true,
+      "criterion": "elapsed sampler wall clock <= 900 s and workers <= 2 (authorization section 6)",
+      "cap_source": "config/p7a1r_smoke.json::protocol.wall_clock_cap_seconds",
+      "aggregate_also_inside_the_cap": true
+    },
+    "G7f_spin_symmetry_paired": {
+      "gate": "G7f spin symmetry, paired",
+      "pass": true,
+      "criterion": "|<n_up> - <n_dn>| < 4 sigma_paired, with sigma_paired the blocking-plateau standard error of the per-measurement difference d_i = n_up,i - n_dn,i (so the covariance is inside the error); the tau_int route must also be below the threshold; and the four chain means must be consistent with each other (chi2 p > 0.05)",
+      "this_run": {
+        "gap": -0.009077158228609609,
+        "sigma_paired_blocking_plateau": 0.009555535296722421,
+        "z": -0.9499371774308764,
+        "tau_int_route": {
+          "tau_int": 11.642437388995582,
+          "window": 70,
+          "sigma": 0.010589130374842692,
+          "n_eff": 687.1413375657567,
+          "window_fraction": 0.004375
+        },
+        "z_tau_int": -0.8572147010461617,
+        "jackknife_32": {
+          "n_bins": 32,
+          "error": 0.009037875548693744
+        },
+        "rho_n_up_n_dn": -0.5568922131521928,
+        "sd_d_over_hypot_sd": 1.2476001327642354,
+        "n_measurements": 16000,
+        "hypot_sigma_for_contrast": 0.0017589274628491756
+      },
+      "chain_consistency": {
+        "chi2_over_chains_n_up": {
+          "chi2": 2.526440125563609,
+          "dof": 3,
+          "ratio": 0.842146708521203,
+          "p": 0.470531705541526,
+          "means": [
+            0.2534168979272329,
+            0.24957621627085888,
+            0.26731900976711437,
+            0.2470879671572864
+          ],
+          "errors": [
+            0.010768996135689013,
+            0.009741031199757506,
+            0.009753083418487627,
+            0.010149078351420657
+          ]
+        },
+        "p_value": 0.470531705541526,
+        "pass": true,
+        "criterion": "the four chain means must be consistent with each other (chi2 p > 0.05)"
+      },
+      "frozen_p7a1": {
+        "source": "results/p7a1r_spin_offset.json",
+        "recorded_gap_reproduced": 0.01284528210645207,
+        "recorded_z": 3.326870102833699,
+        "z_on_the_records_own_estimator": 2.6137319406193082,
+        "sigma_paired_blocking_plateau": 0.006068978746780561,
+        "z_blocking_plateau": 2.116547551474977,
+        "z_tau_int": 1.9620844746607276
+      },
+      "replication": {
+        "clause": "the smoke run's own <d> replicates the P7-A1 value: it is an independent chain set at new seeds, so its <d> must be reported jointly with P7-A1's and the combined significance quoted. Reproducing the offset at a second set of seeds is evidence for it; failing to reproduce it is evidence against. Neither outcome may be used to relax the threshold, and the pair of runs does not by itself resolve the offset (section 4 prices that at 3.57x this exposure)",
+        "p7a1": {
+          "n_measurements": 32000,
+          "gap": 0.01284528210645207,
+          "sigma_blocking_plateau": 0.006068978746780561,
+          "z_blocking_plateau": 2.116547551474977,
+          "sigma_jackknife_32": 0.004914536914374033,
+          "z_jackknife_32": 2.6137319406193087
+        },
+        "pooled": {
+          "n_measurements": 48000,
+          "gap": 0.005537801994764846,
+          "sigma_blocking_plateau": 0.005153125655238759,
+          "z_blocking_plateau": 1.0746491285604531,
+          "sigma_jackknife_32": 0.005133417052081959,
+          "z_jackknife_32": 1.0787750028061487
+        },
+        "reading": "the pair does not resolve the offset; reproducing it at new seeds is evidence for it and failing to reproduce it is evidence against, and neither outcome may be used to relax the threshold"
+      },
+      "threshold_sigma": 4.0
+    }
+  },
+  "all_gates_pass": true,
+  "decision": "PASS",
+  "wall_seconds": 1086.0735596999875
+}

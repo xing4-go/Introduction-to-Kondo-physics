@@ -1,0 +1,132 @@
+{
+  "all_checks_pass": true,
+  "all_checks_pass_stage": true,
+  "checkpoint_v2": {
+    "beyond_p5_baseline": 203,
+    "created_utc": "2026-10-12T14:20:19.717948+00:00",
+    "deliverables": {
+      "docs/P6_I_decision_report.md": "v2",
+      "docs/P6_I_return_time_analysis.md": "v2",
+      "docs/P6_I_revised_criteria.md": "v1",
+      "docs/P6_I_sector_probability.md": "v1",
+      "results/p6i_return_time.json": "v2",
+      "results/p6i_return_time_ntau128.npz": "v2"
+    },
+    "excluded_self_reference": [
+      "results/p6i_checkpoint_v2.json"
+    ],
+    "files": 336,
+    "files_not_in_v1": [
+      "checkpoints/P6_I_manifest/p6i_artifacts_sha256_v1.txt",
+      "docs/P6_I_decision_report.md",
+      "docs/P6_I_return_time_analysis.md",
+      "results/p6i_checkpoint.json",
+      "results/p6i_return_time.json",
+      "results/p6i_return_time_ntau128.npz",
+      "results/p6i_s3_structural.json",
+      "results/p6i_s4_analysis.json",
+      "tools/p6i_s3_structural.py",
+      "tools/p6i_s4_analysis.py"
+    ],
+    "in_p5_baseline": 133,
+    "path": "checkpoints/P6_I_manifest/p6i_artifacts_sha256_v2.txt"
+  },
+  "created_utc": "2026-10-12T14:20:18.145305+00:00",
+  "frozen_criteria_unchanged": {
+    "drifted": [],
+    "sections": 8,
+    "unchanged": true
+  },
+  "frozen_p6h_verdict_unchanged": {
+    "drifted": [],
+    "preamble_unchanged": true,
+    "sections": 7,
+    "unchanged": true,
+    "verdict_is_FAIL": true,
+    "verdict_line": "**Verdict: FAIL.** First failing criterion: **C2, sector accessibility**, mechanism",
+    "verdict_line_unchanged": true
+  },
+  "note": "The 'frozen before data' ordering was asserted by the v1 run and cannot be re-asserted now that the data exists.  What is checked here instead is that nothing recorded at freeze has changed since.",
+  "p5_baseline": {
+    "changed": [],
+    "intact": true,
+    "missing": [],
+    "ok": 133,
+    "recorded": 133
+  },
+  "p6h_manifests": {
+    "v1": {
+      "changed": [],
+      "intact": true,
+      "missing": [],
+      "ok": 308,
+      "recorded": 308
+    },
+    "v2": {
+      "changed": [],
+      "intact": true,
+      "missing": [],
+      "ok": 319,
+      "recorded": 319
+    }
+  },
+  "preregistration": {
+    "frozen_before_data_asserted_by": "results/p6i_checkpoint.json",
+    "path": "docs/P6_I_revised_criteria.md",
+    "section4_result_exists_now": true,
+    "section4_result_file": "results/p6i_return_time.json",
+    "sha256_at_freeze": "fb5dc931fad0c46e4b5f2f6c291b4548920ad4e0c5b5672dddab85effc183deb",
+    "sha256_now": "fb5dc931fad0c46e4b5f2f6c291b4548920ad4e0c5b5672dddab85effc183deb",
+    "unchanged_since_freeze": true
+  },
+  "preserved_documents": {
+    "drifted": [],
+    "unchanged": true
+  },
+  "section": "8 -- end-of-stage provenance verification",
+  "stage": "P6-I",
+  "v1_manifest_verification": {
+    "changed": [
+      {
+        "now": "6a51cc3e68f895ad073618b4db2d897cb5261fbe46965ea12799d14e76d24047",
+        "path": "tools/p6i_checkpoint.py",
+        "reason": "this tool itself.  The v2 verification mode was added after the v1 run because the v1 manifest cannot contain a hash of the checker's final state; hashing the checker is self-referential.  Its final hash is in the v2 manifest.",
+        "recorded": "78fd47ff64949ce33032bfa3a9f1e4d2dab002878146035da95f82126b734e23"
+      },
+      {
+        "now": "caad5a499f39f93f208ab31dd9cac26c4622fe7cdd1e36e21af85482ac80100a",
+        "path": "tools/p6i_return_time.py",
+        "reason": "instrument repair, made before the experiment ran and recorded in the artifact it produced (results/p6i_return_time.json -> instrument_repair: run_replicated gained a mode='exit' branch, data_seen_before_repair = none), plus the sector-label pre-flight comparison fixed before the successful launch (the failed launch bv94joqn9 consumed zero sweeps).  Section 5 freezes the *criteria* before data -- verified separately below -- it does not freeze the instrument.",
+        "recorded": "790b9406ef78a35d6b7b52c6490e8fd8017e68b9594cc7040af91b0abb07b1f0"
+      }
+    ],
+    "declared_changes": [
+      {
+        "now": "6a51cc3e68f895ad073618b4db2d897cb5261fbe46965ea12799d14e76d24047",
+        "path": "tools/p6i_checkpoint.py",
+        "reason": "this tool itself.  The v2 verification mode was added after the v1 run because the v1 manifest cannot contain a hash of the checker's final state; hashing the checker is self-referential.  Its final hash is in the v2 manifest.",
+        "recorded": "78fd47ff64949ce33032bfa3a9f1e4d2dab002878146035da95f82126b734e23"
+      },
+      {
+        "now": "caad5a499f39f93f208ab31dd9cac26c4622fe7cdd1e36e21af85482ac80100a",
+        "path": "tools/p6i_return_time.py",
+        "reason": "instrument repair, made before the experiment ran and recorded in the artifact it produced (results/p6i_return_time.json -> instrument_repair: run_replicated gained a mode='exit' branch, data_seen_before_repair = none), plus the sector-label pre-flight comparison fixed before the successful launch (the failed launch bv94joqn9 consumed zero sweeps).  Section 5 freezes the *criteria* before data -- verified separately below -- it does not freeze the instrument.",
+        "recorded": "790b9406ef78a35d6b7b52c6490e8fd8017e68b9594cc7040af91b0abb07b1f0"
+      }
+    ],
+    "intact": true,
+    "missing": [],
+    "ok": 324,
+    "path": "checkpoints/P6_I_manifest/p6i_artifacts_sha256_v1.txt",
+    "recorded": 326,
+    "undeclared_changes": []
+  },
+  "v2_manifest_self_check": {
+    "changed": [],
+    "clean": true,
+    "missing": [],
+    "ok": 336,
+    "recorded": 336
+  },
+  "verified_against": "results/p6i_checkpoint.json"
+}

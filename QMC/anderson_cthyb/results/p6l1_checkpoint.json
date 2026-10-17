@@ -1,0 +1,324 @@
+{
+  "all_priors_intact": true,
+  "checkpoint": {
+    "beyond_p5_baseline": 323,
+    "created_utc": "2026-10-13T03:26:00.369469+00:00",
+    "excluded_self_reference": [
+      "results/p6l1_checkpoint.json"
+    ],
+    "files": 456,
+    "in_p5_baseline": 133,
+    "path": "checkpoints/P6_L1_manifest/p6l1_artifacts_sha256_v1.txt",
+    "self_check": {
+      "changed": [],
+      "clean": true,
+      "missing": [],
+      "ok": 456,
+      "recorded": 456
+    }
+  },
+  "created_utc": "2026-10-13T03:25:59.738966+00:00",
+  "frozen_accepted_text": {
+    "docs/P6_K_decision_report.md": {
+      "n_sections": 7,
+      "sections": {
+        "## 1. Files created / modified": "09753eab7951a82383523a40832f703e68414b9854d31f80662af60599d79ddf",
+        "## 2. Formulas implemented / used": "dc00992063c74e58a497529629ede367d7a9fb3ca192cbe2f1418ed71cd377b9",
+        "## 3. Tests executed": "fd78a8d35ed94ad1b6bbbc6d2c876edeaae1cb1e69998c25fad4c46df3741cc9",
+        "## 4. Numerical results and discrepancies": "43d4fba4cadfb9370a402552763bbdf40b3ec6a13aeffff7cd2673315779a324",
+        "## 5. Known limitations": "256efb0570c0fc1f8ab973de45e943e647742dcf647551b4616197115871fdc8",
+        "## 6. Decision: PASS or STOP": "c0247437097257ddabc04d5f39e3444e031b446879b3a981013ec7b58ab0d845",
+        "## 7. Provenance": "28bd4abfbabe0eb6bcfbc2261136588f1a5b47c18c33fb5df5d17bb02f7c14d4"
+      },
+      "sha256": "6e7f9edaa9d94ab0a5e8c3793ce3762e47860b4ead8707f048de7c861da6d4b3",
+      "why": "the P6-K STOP decision and its preserved FAIL verdicts (P6-H at C2, P6-I at S5)"
+    },
+    "docs/P6_K_production_criteria.md": {
+      "n_sections": 7,
+      "sections": {
+        "## 1. The gate set at a glance": "119a0364531df1b2590b403cc865a5635fbd914b437b0e037a597e32d7a04b4b",
+        "## 2. Mandatory gates": "821c710153608203497f68ce31dd7291f1d53203d87034d6d16ed6c185d18a0f",
+        "## 3. Optional diagnostic checks": "b56056c377b3dd5762e710e1c67d5ca67c6ff47675192290a6e77ffbe71e1139",
+        "## 4. What the gates deliberately exclude": "02d63e463862e5ba9e310cbdd06e5ccb4225e804e312430b3be7ada8c2723275",
+        "## 5. Two-tier application, and the resulting budget": "71e69d03c43ed1258659397c3bef0f5a334e473495968bcb574f7fdf524a888d",
+        "## 6. Failure handling": "ce01b2f8b962f6796ec2a5f45f8e742dd0c8ac9d21584f9e0434d5a548774955",
+        "## 7. Sources": "79534b35db32ffe216a632dd2c053f6691901d567d0502141d557df4a86d31a5"
+      },
+      "sha256": "42ce41ae4bb24a5a966ec84bd8b5846b8b9e244f07b08eecca31ac1db411ecb9",
+      "why": "the frozen M1-M7 gates, the diagnostic checks O1-O3, the two-tier budget and the failure handling that P6-L1 applies verbatim and may not modify"
+    },
+    "docs/P6_L1_design.md": {
+      "n_sections": 13,
+      "sections": {
+        "## 1. Authority, and what this stage may not do": "a2e9b08f9c13e98850790bbfbf9fd028af8daf612473051f5bd929c29efb7823",
+        "## 10. Gate operationalisation": "67e040ec103614b9179ca73ca9d5b112f8b3ada845da8595a5e4bf0d05ed9e63",
+        "## 11. Analysis plan": "8156d3e3b9e2f7c43a5a31671c5a06a0033f047461d7c5dff3d58dd52a41c2ed",
+        "## 12. Budget: the record, the re-price, the measurement, and the pre-declared rule": "33db75ef0a214aeab66f801baaca20f7eca054621e72c7a2d35930b4d71d20b2",
+        "## 13. Ordering and the hash pin": "c250d56570f51e0c4054e91e70eb611a061b8ac78e228c1f73ab300678ff62c2",
+        "## 2. The record this stage inherits and must verify": "b8f9d6aa494a3e79a0fc90aca4b148d795f321c994979ee2831f41ce53df368c",
+        "## 3. Ambiguities in the frozen text, and the resolutions adopted before sampling": "aa8dc3841ca535eeba7683c288678091ad770ca5f1b64a9a1ef17f03d6725dfd",
+        "## 4. The three Tier-1 points": "81255ff109ce18f09afc7eef0b4e5470681d36e797f7e23a4b786124689b3ca7",
+        "## 5. Ladder": "d1e1bd92764e3585aee9153d6868b38dcf7d9bb1b9d1c371a72965e7b87bd0d5",
+        "## 6. Chains, seeds and exposure": "9497a799cec295d965146225a3de51f3bfb4c5186a7a8cda8767e13f0fa80b38",
+        "## 7. Arms": "923cdd070850e6468d9461035206832da2e29e505249da7ac3dcf45c4ddc0ee3",
+        "## 8. Anchor precondition (no analysis before it passes)": "98b615cb1d3d9733e6f7fdafbaba99419b773c7c2102a3fc08c3b3166186011c",
+        "## 9. L1-pH \u2014 the exact cross-point check (reported separately from M1\u2013M7)": "4a5a7482e1d4cec9018a90e8d7c7463b8b2a9a4e8060852c75b7cc64ac143828"
+      },
+      "sha256": "a861569434837e584e6c89410aa40a1b1b5de1f4acecd2dab3703a486acddebc",
+      "why": "the P6-L1 pre-registration: the points, rungs, seeds, exposure, anchor precondition, per-rung gate conventions and the pre-declared binary budget rule"
+    }
+  },
+  "frozen_pins": {
+    "config": {
+      "bytes": 1473,
+      "path": "config/p6l1_tier1.json",
+      "sha256": "20ce35eeaf5278c7be06affd31f99f1f0049d895c987f19341fc9071dd3129b2"
+    },
+    "design_document": {
+      "bytes": 24410,
+      "path": "docs/P6_L1_design.md",
+      "sha256": "a861569434837e584e6c89410aa40a1b1b5de1f4acecd2dab3703a486acddebc"
+    },
+    "ed_oracle": {
+      "bytes": 7721,
+      "path": "docs/P6_L1_ed_oracle.json",
+      "sha256": "3aa0834ec287bd07769f8ce875e8373d71f2e5a8fe7c09dcb3a0888609e557f6"
+    },
+    "p6k_criteria": {
+      "bytes": 25973,
+      "path": "docs/P6_K_production_criteria.md",
+      "sha256": "42ce41ae4bb24a5a966ec84bd8b5846b8b9e244f07b08eecca31ac1db411ecb9"
+    },
+    "probe": {
+      "bytes": 12890,
+      "path": "results/p6l1_probe.json",
+      "sha256": "b747aafc8adda7c232960843de65a0dac1d42bdaa51d77e52b72326a9a77889e"
+    },
+    "run_tool": {
+      "bytes": 27216,
+      "path": "tools/p6l1_run.py",
+      "sha256": "d7fd19c0a21f085fd685b3a99db8929908f1a5aa38ea026f9a1466c679df5b21"
+    }
+  },
+  "kind": "end-of-stage checkpoint (v1)",
+  "new_sampling": false,
+  "note": "P6-L1 applies the frozen P6-K gates M1-M7 to the production-shaped Arm E sampler at three Tier-1 points.  Nothing here edits the frozen criteria or any accepted verdict. P6-H remains FAIL at C2, P6-I remains FAIL at S5, P6-J remains STOP, P6-K remains STOP.  Their text is hashed so that a later edit is locatable.",
+  "pre_sampling_checkpoint": {
+    "design_document_unchanged_since_pre": true,
+    "frozen_text_drift": {
+      "docs/P6_K_decision_report.md": {
+        "changed_sections": [],
+        "whole_file_changed": false
+      },
+      "docs/P6_K_production_criteria.md": {
+        "changed_sections": [],
+        "whole_file_changed": false
+      },
+      "docs/P6_L1_design.md": {
+        "changed_sections": [],
+        "whole_file_changed": false
+      }
+    },
+    "manifest": "checkpoints/P6_L1_manifest/p6l1_artifacts_sha256_pre.txt",
+    "manifest_sha256": "f58cd50b42c9e75191ca6d74d723ec069cb44f63c8977aced56fdbf698b74ea7",
+    "path": "results/p6l1_checkpoint_pre.json",
+    "verification": {
+      "declared_changes": [],
+      "missing": [],
+      "n_undeclared": 0,
+      "ok": 366,
+      "recorded": 366,
+      "undeclared_changes": []
+    }
+  },
+  "prior_manifests": {
+    "p5_baseline": {
+      "changed": [],
+      "declared_changes": [],
+      "intact": true,
+      "missing": [],
+      "ok": 133,
+      "path": "checkpoints/P6_baseline/p5_baseline_sha256.txt",
+      "recorded": 133,
+      "sha256": "4c19e4afcf3d182f664f097014759f1754c89f87f9e583c3231e956cfa1b9dcf",
+      "successor_artifacts_evidence": {},
+      "undeclared_changes": []
+    },
+    "p6h_v1": {
+      "changed": [],
+      "declared_changes": [],
+      "intact": true,
+      "missing": [],
+      "ok": 308,
+      "path": "checkpoints/P6_H_manifest/p6_artifacts_sha256.txt",
+      "recorded": 308,
+      "sha256": "deba4302594952e19dfd7b244818aa748f00abc525893aba88ded2ae7a1c6ab7",
+      "successor_artifacts_evidence": {},
+      "undeclared_changes": []
+    },
+    "p6h_v2": {
+      "changed": [],
+      "declared_changes": [],
+      "intact": true,
+      "missing": [],
+      "ok": 319,
+      "path": "checkpoints/P6_H_manifest/p6_artifacts_sha256_v2.txt",
+      "recorded": 319,
+      "sha256": "d569b77105101b6d6df2a8eadf974cc162f8bb23985f10978bea8542f428c459",
+      "successor_artifacts_evidence": {},
+      "undeclared_changes": []
+    },
+    "p6i_v1": {
+      "changed": [
+        {
+          "now": "6a51cc3e68f895ad073618b4db2d897cb5261fbe46965ea12799d14e76d24047",
+          "path": "tools/p6i_checkpoint.py",
+          "recorded": "78fd47ff64949ce33032bfa3a9f1e4d2dab002878146035da95f82126b734e23"
+        },
+        {
+          "now": "caad5a499f39f93f208ab31dd9cac26c4622fe7cdd1e36e21af85482ac80100a",
+          "path": "tools/p6i_return_time.py",
+          "recorded": "790b9406ef78a35d6b7b52c6490e8fd8017e68b9594cc7040af91b0abb07b1f0"
+        }
+      ],
+      "declared_changes": [
+        {
+          "declared_by": "p6i_v1",
+          "now": "6a51cc3e68f895ad073618b4db2d897cb5261fbe46965ea12799d14e76d24047",
+          "path": "tools/p6i_checkpoint.py",
+          "reason": "this tool itself.  The v2 verification mode was added after the v1 run because the v1 manifest cannot contain a hash of the checker's final state; hashing the checker is self-referential.  Its final hash is in the v2 manifest.",
+          "recorded": "78fd47ff64949ce33032bfa3a9f1e4d2dab002878146035da95f82126b734e23"
+        },
+        {
+          "declared_by": "p6i_v1",
+          "now": "caad5a499f39f93f208ab31dd9cac26c4622fe7cdd1e36e21af85482ac80100a",
+          "path": "tools/p6i_return_time.py",
+          "reason": "instrument repair, made before the experiment ran and recorded in the artifact it produced (results/p6i_return_time.json -> instrument_repair: run_replicated gained a mode='exit' branch, data_seen_before_repair = none), plus the sector-label pre-flight comparison fixed before the successful launch (the failed launch bv94joqn9 consumed zero sweeps).  Section 5 freezes the *criteria* before data -- verified separately below -- it does not freeze the instrument.",
+          "recorded": "790b9406ef78a35d6b7b52c6490e8fd8017e68b9594cc7040af91b0abb07b1f0"
+        }
+      ],
+      "intact": true,
+      "missing": [],
+      "ok": 324,
+      "path": "checkpoints/P6_I_manifest/p6i_artifacts_sha256_v1.txt",
+      "recorded": 326,
+      "sha256": "7c7c6f45b5ac96e81306174e040350399a9f8c9713dcd862542e0f51faacac76",
+      "successor_artifacts_evidence": {},
+      "undeclared_changes": []
+    },
+    "p6i_v2": {
+      "changed": [],
+      "declared_changes": [],
+      "intact": true,
+      "missing": [],
+      "ok": 336,
+      "path": "checkpoints/P6_I_manifest/p6i_artifacts_sha256_v2.txt",
+      "recorded": 336,
+      "sha256": "c1fccb7eff741abc1ebcf5e67179fce8f3559d26ea6510138bcc87d6b7520971",
+      "successor_artifacts_evidence": {},
+      "undeclared_changes": []
+    },
+    "p6j_v1": {
+      "changed": [
+        {
+          "now": "a9a241e3058d81f676c33a3b34909175a2f77f6672c219bb5a1bf19681cb7286",
+          "path": "tools/p6j_checkpoint.py",
+          "recorded": "15be818cfed9bbcf9db27b14dd0e8ae8ee497982c4a66a1b4f797ecdeb5e23ea"
+        }
+      ],
+      "declared_changes": [
+        {
+          "declared_by": "p6j_v1",
+          "now": "a9a241e3058d81f676c33a3b34909175a2f77f6672c219bb5a1bf19681cb7286",
+          "path": "tools/p6j_checkpoint.py",
+          "reason": "this tool itself: the --v2 mode was added after the v1 run, because a manifest cannot contain a hash of the checker's final state.  Its final hash is in the v2 manifest.",
+          "recorded": "15be818cfed9bbcf9db27b14dd0e8ae8ee497982c4a66a1b4f797ecdeb5e23ea"
+        }
+      ],
+      "intact": true,
+      "missing": [],
+      "ok": 338,
+      "path": "checkpoints/P6_J_manifest/p6j_artifacts_sha256_v1.txt",
+      "recorded": 339,
+      "sha256": "dc8e583b6085f46c103051ff980fa45297edc47757d5a92ba6de0beab13ce58d",
+      "successor_artifacts_evidence": {},
+      "undeclared_changes": []
+    },
+    "p6j_v2": {
+      "changed": [],
+      "declared_changes": [],
+      "intact": true,
+      "missing": [],
+      "ok": 345,
+      "path": "checkpoints/P6_J_manifest/p6j_artifacts_sha256_v2.txt",
+      "recorded": 345,
+      "sha256": "ab6c3a31c2d8bcb16b8db72aecb2760f1e7b5e373ea7d39e27863563f278d70c",
+      "successor_artifacts_evidence": {},
+      "undeclared_changes": []
+    },
+    "p6k_v1": {
+      "changed": [
+        {
+          "now": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6",
+          "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+          "recorded": "f06e087362b1ff7b188c037af0c99ad9d2ba3c41bc9aedac5f10036397f19bd7"
+        },
+        {
+          "now": "bf824eb075421cc22cc453b6b819717e54e014d99262120d8f9e615da8f14662",
+          "path": "results/p6k_checkpoint_v2.json",
+          "recorded": "3008bc4b271c717acbefd1c734ed1b292a25d6dc573e479545da1a70ea0dfe2a"
+        }
+      ],
+      "declared_changes": [
+        {
+          "declared_by": "p6k_v1",
+          "now": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6",
+          "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+          "reason": "written by P6-K's own --v2 run, after the v1 manifest that recorded its earlier state. Its final content is the P6-K v2 manifest, which verifies clean.",
+          "recorded": "f06e087362b1ff7b188c037af0c99ad9d2ba3c41bc9aedac5f10036397f19bd7"
+        },
+        {
+          "declared_by": "p6k_v1",
+          "now": "bf824eb075421cc22cc453b6b819717e54e014d99262120d8f9e615da8f14662",
+          "path": "results/p6k_checkpoint_v2.json",
+          "reason": "the P6-K v2 record, rewritten by the run that produced it, after the v1 manifest recorded its earlier state.  Attested by p6k_artifacts_sha256_v2.txt, which verifies clean.",
+          "recorded": "3008bc4b271c717acbefd1c734ed1b292a25d6dc573e479545da1a70ea0dfe2a"
+        }
+      ],
+      "intact": true,
+      "missing": [],
+      "ok": 354,
+      "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v1.txt",
+      "recorded": 356,
+      "sha256": "9c8d8c46489e15fff2899dd0c77b32d158525f260f7bab0d08b5cfab6b8a47c3",
+      "successor_artifacts_evidence": {
+        "all_checks_pass": true,
+        "holds": true,
+        "manifest": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+        "manifest_sha256": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6",
+        "manifest_verified_clean_in_that_record": true,
+        "record": "results/p6k_checkpoint_v2.json"
+      },
+      "undeclared_changes": []
+    },
+    "p6k_v2": {
+      "changed": [],
+      "declared_changes": [],
+      "intact": true,
+      "missing": [],
+      "ok": 355,
+      "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+      "recorded": 355,
+      "sha256": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6",
+      "successor_artifacts_evidence": {},
+      "undeclared_changes": []
+    }
+  },
+  "required_substrings_present": true,
+  "section": "1 -- preserve the accepted record",
+  "stage": "P6-L1",
+  "this_stage_declared_edits": {
+    "tools/p6l1_checkpoint.py": "this tool itself: the --v2 mode cannot be hashed by its own v1 run, because the manifest cannot contain a hash of the checker in a state that does not exist yet.  Its final hash is in the v2 manifest.",
+    "tools/p6l1_run.py": "the sampling driver, amended BEFORE the first chain was sampled and therefore before any P6-L1 result existed: (a) Chain.accept maps (move, spin) -> (attempted, proposed, accepted), and the first draft read pair[0]/pair[1] as attempted/accepted, which would have recorded every geometry-forbidden void proposal as an acceptance in the M7 move table; (b) the anchor check iterated this tool's RAW_CHANNELS instead of the CHANNELS PRESENT IN THE ACCEPTED FILE, so the two occupation_*_zero channels -- which the accepted P6-G/P6-H npz files do not store -- would have failed the anchor check for recording MORE than the accepted run.  Both are recorder defects, not sampler defects, and both were fixed before sampling.  The pre-sampling manifest records the amended hash."
+  }
+}

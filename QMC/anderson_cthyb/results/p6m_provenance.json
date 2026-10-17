@@ -1,0 +1,493 @@
+{
+  "stage": "P6-M",
+  "section": "task 1 -- preserve historical evidence, verify the pre-registration, record provenance",
+  "kind": "pre-sampling provenance record (written before a single sweep is taken)",
+  "created_utc": "2026-10-13T06:33:29.736393+00:00",
+  "sampling_performed_before_this_record": false,
+  "note": "P6-M validates the FROZEN corrected criteria M1' and M2' on ONE previously unmeasured Tier-1 point (x0_y6, both arms, 12 chains each at n_tau=128).  The criteria are hashed here before the validation data exists, so that 'they were not recalibrated on the new point' is checkable.  No historical criterion, threshold, verdict or benchmark is modified.",
+  "authorization_constraints": {
+    "one_point_only": true,
+    "other_tier1_points": "NOT AUTHORIZED",
+    "tier2_validation": "NOT AUTHORIZED",
+    "p7_two_dimensional_scan": "NOT AUTHORIZED",
+    "recalibration_on_new_data": "FORBIDDEN",
+    "post_hoc_threshold_changes": "FORBIDDEN",
+    "does_not_relabel": "P6-L1 remains FAIL for the executed scope; P6-L2 remains STOP; no earlier cell or criterion is relabelled by this stage",
+    "max_concurrent_workers": 2
+  },
+  "frozen_pins": {
+    "p6l2_revised_criteria": {
+      "path": "docs/P6_L2_revised_criteria.md",
+      "sha256": "7e44b624fc4ed86e4074cef31c2c7cb907ecd8370a2da5a8cf8802f0c5f62bf3",
+      "bytes": 13630
+    },
+    "p6l2_readjudicate": {
+      "path": "tools/p6l2_readjudicate.py",
+      "sha256": "6194cdf5f81aea6a062d81533bda36f2dc512fc9247f1012d701f5a8c0348737",
+      "bytes": 16586
+    },
+    "p6k_criteria": {
+      "path": "docs/P6_K_production_criteria.md",
+      "sha256": "42ce41ae4bb24a5a966ec84bd8b5846b8b9e244f07b08eecca31ac1db411ecb9",
+      "bytes": 25973
+    },
+    "p6l1_analyze": {
+      "path": "tools/p6l1_analyze.py",
+      "sha256": "e80419aa9e68aff06bb2a85e08197832633b0776d99def8509535425200ecf96",
+      "bytes": 64851
+    },
+    "p6l1_run_driver": {
+      "path": "tools/p6l1_run.py",
+      "sha256": "d7fd19c0a21f085fd685b3a99db8929908f1a5aa38ea026f9a1466c679df5b21",
+      "bytes": 27216
+    },
+    "ed_oracle": {
+      "path": "docs/P6_L1_ed_oracle.json",
+      "sha256": "3aa0834ec287bd07769f8ce875e8373d71f2e5a8fe7c09dcb3a0888609e557f6",
+      "bytes": 7721
+    },
+    "p6m_design": {
+      "path": "docs/P6_M_design.md",
+      "sha256": "a30bd56271c2c8900e8c6d3523dc536a1c813b6507d1cb28cb8387b9ab4642b9",
+      "bytes": 13653
+    },
+    "p6m_config": {
+      "path": "config/p6m_validation.json",
+      "sha256": "9ca626dd0eddeaf3311390ba579fcd57c87be99e219156cf9b017510445d1be8",
+      "bytes": 1766
+    },
+    "p6l1_config": {
+      "path": "config/p6l1_tier1.json",
+      "sha256": "20ce35eeaf5278c7be06affd31f99f1f0049d895c987f19341fc9071dd3129b2",
+      "bytes": 1473
+    }
+  },
+  "ed_oracle_rule": {
+    "rule": "select by the entry's own x and eps_d fields, never by its dict key",
+    "target": {
+      "x": 0.0,
+      "y": 6.0
+    },
+    "selected_by_content": {
+      "D_occ": 0.00854125655498071,
+      "M_loc2": 0.29363105445795123,
+      "U": 6.0,
+      "beta_times_sz2": 0.7340776361448781,
+      "chi_loc": 0.20869259671198703,
+      "eps_d": -0.0,
+      "four_sz2": 0.29363105445795123,
+      "half_filling_identity": 0.9829174868900385,
+      "n_dn": 0.1553567837839579,
+      "n_up": 0.15535678378395473,
+      "sz2": 0.07340776361448781,
+      "x": 0.0,
+      "y": 6.0,
+      "_group": "tier1"
+    },
+    "selected_by_content_key": "x1_y6",
+    "entry_under_the_key_x0_y6": {
+      "D_occ": 0.6978276889870341,
+      "M_loc2": 0.2936310544579852,
+      "U": 6.0,
+      "beta_times_sz2": 0.734077636144963,
+      "chi_loc": 0.2086925967120773,
+      "eps_d": -6.0,
+      "four_sz2": 0.2936310544579852,
+      "half_filling_identity": -0.39565537797406813,
+      "n_dn": 0.8446432162160279,
+      "n_up": 0.8446432162160257,
+      "sz2": 0.0734077636144963,
+      "x": 1.0,
+      "y": 6.0,
+      "_group": "tier1"
+    },
+    "defect": "the tier1/partners y=6 entries have their keys exchanged: the entry keyed x0_y6 carries x = 1.0, eps_d = -6 (the FULL impurity) and the entry keyed x1_y6 carries x = 0.0, eps_d = 0 (the nearly empty one).  M_loc^2 is particle-hole invariant so the exchange is invisible to the only oracle field P6-L1's gates consume, but n_up/n_dn/D_occ differ by 0.689 between the two.  Recorded here; the frozen file is NOT modified."
+  },
+  "prior_manifests": {
+    "p5_baseline": {
+      "path": "checkpoints/P6_baseline/p5_baseline_sha256.txt",
+      "sha256": "4c19e4afcf3d182f664f097014759f1754c89f87f9e583c3231e956cfa1b9dcf",
+      "recorded": 133,
+      "ok": 133,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6h_v1": {
+      "path": "checkpoints/P6_H_manifest/p6_artifacts_sha256.txt",
+      "sha256": "deba4302594952e19dfd7b244818aa748f00abc525893aba88ded2ae7a1c6ab7",
+      "recorded": 308,
+      "ok": 308,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6h_v2": {
+      "path": "checkpoints/P6_H_manifest/p6_artifacts_sha256_v2.txt",
+      "sha256": "d569b77105101b6d6df2a8eadf974cc162f8bb23985f10978bea8542f428c459",
+      "recorded": 319,
+      "ok": 319,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6i_v1": {
+      "path": "checkpoints/P6_I_manifest/p6i_artifacts_sha256_v1.txt",
+      "sha256": "7c7c6f45b5ac96e81306174e040350399a9f8c9713dcd862542e0f51faacac76",
+      "recorded": 326,
+      "ok": 324,
+      "changed": [
+        {
+          "path": "tools/p6i_checkpoint.py",
+          "recorded": "78fd47ff64949ce33032bfa3a9f1e4d2dab002878146035da95f82126b734e23",
+          "now": "6a51cc3e68f895ad073618b4db2d897cb5261fbe46965ea12799d14e76d24047"
+        },
+        {
+          "path": "tools/p6i_return_time.py",
+          "recorded": "790b9406ef78a35d6b7b52c6490e8fd8017e68b9594cc7040af91b0abb07b1f0",
+          "now": "caad5a499f39f93f208ab31dd9cac26c4622fe7cdd1e36e21af85482ac80100a"
+        }
+      ],
+      "missing": [],
+      "declared_changes": [
+        {
+          "path": "tools/p6i_checkpoint.py",
+          "recorded": "78fd47ff64949ce33032bfa3a9f1e4d2dab002878146035da95f82126b734e23",
+          "now": "6a51cc3e68f895ad073618b4db2d897cb5261fbe46965ea12799d14e76d24047",
+          "declared_by": "p6i_v1",
+          "reason": "this tool itself.  The v2 verification mode was added after the v1 run because the v1 manifest cannot contain a hash of the checker's final state; hashing the checker is self-referential.  Its final hash is in the v2 manifest."
+        },
+        {
+          "path": "tools/p6i_return_time.py",
+          "recorded": "790b9406ef78a35d6b7b52c6490e8fd8017e68b9594cc7040af91b0abb07b1f0",
+          "now": "caad5a499f39f93f208ab31dd9cac26c4622fe7cdd1e36e21af85482ac80100a",
+          "declared_by": "p6i_v1",
+          "reason": "instrument repair, made before the experiment ran and recorded in the artifact it produced (results/p6i_return_time.json -> instrument_repair: run_replicated gained a mode='exit' branch, data_seen_before_repair = none), plus the sector-label pre-flight comparison fixed before the successful launch (the failed launch bv94joqn9 consumed zero sweeps).  Section 5 freezes the *criteria* before data -- verified separately below -- it does not freeze the instrument."
+        }
+      ],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6i_v2": {
+      "path": "checkpoints/P6_I_manifest/p6i_artifacts_sha256_v2.txt",
+      "sha256": "c1fccb7eff741abc1ebcf5e67179fce8f3559d26ea6510138bcc87d6b7520971",
+      "recorded": 336,
+      "ok": 336,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6j_v1": {
+      "path": "checkpoints/P6_J_manifest/p6j_artifacts_sha256_v1.txt",
+      "sha256": "dc8e583b6085f46c103051ff980fa45297edc47757d5a92ba6de0beab13ce58d",
+      "recorded": 339,
+      "ok": 338,
+      "changed": [
+        {
+          "path": "tools/p6j_checkpoint.py",
+          "recorded": "15be818cfed9bbcf9db27b14dd0e8ae8ee497982c4a66a1b4f797ecdeb5e23ea",
+          "now": "a9a241e3058d81f676c33a3b34909175a2f77f6672c219bb5a1bf19681cb7286"
+        }
+      ],
+      "missing": [],
+      "declared_changes": [
+        {
+          "path": "tools/p6j_checkpoint.py",
+          "recorded": "15be818cfed9bbcf9db27b14dd0e8ae8ee497982c4a66a1b4f797ecdeb5e23ea",
+          "now": "a9a241e3058d81f676c33a3b34909175a2f77f6672c219bb5a1bf19681cb7286",
+          "declared_by": "p6j_v1",
+          "reason": "this tool itself: the --v2 mode was added after the v1 run, because a manifest cannot contain a hash of the checker's final state.  Its final hash is in the v2 manifest."
+        }
+      ],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6j_v2": {
+      "path": "checkpoints/P6_J_manifest/p6j_artifacts_sha256_v2.txt",
+      "sha256": "ab6c3a31c2d8bcb16b8db72aecb2760f1e7b5e373ea7d39e27863563f278d70c",
+      "recorded": 345,
+      "ok": 345,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6k_v1": {
+      "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v1.txt",
+      "sha256": "9c8d8c46489e15fff2899dd0c77b32d158525f260f7bab0d08b5cfab6b8a47c3",
+      "recorded": 356,
+      "ok": 354,
+      "changed": [
+        {
+          "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+          "recorded": "f06e087362b1ff7b188c037af0c99ad9d2ba3c41bc9aedac5f10036397f19bd7",
+          "now": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6"
+        },
+        {
+          "path": "results/p6k_checkpoint_v2.json",
+          "recorded": "3008bc4b271c717acbefd1c734ed1b292a25d6dc573e479545da1a70ea0dfe2a",
+          "now": "bf824eb075421cc22cc453b6b819717e54e014d99262120d8f9e615da8f14662"
+        }
+      ],
+      "missing": [],
+      "declared_changes": [
+        {
+          "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+          "recorded": "f06e087362b1ff7b188c037af0c99ad9d2ba3c41bc9aedac5f10036397f19bd7",
+          "now": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6",
+          "declared_by": "p6k_v1",
+          "reason": "written by P6-K's own --v2 run, after the v1 manifest that recorded its earlier state. Its final content is the P6-K v2 manifest, which verifies clean."
+        },
+        {
+          "path": "results/p6k_checkpoint_v2.json",
+          "recorded": "3008bc4b271c717acbefd1c734ed1b292a25d6dc573e479545da1a70ea0dfe2a",
+          "now": "bf824eb075421cc22cc453b6b819717e54e014d99262120d8f9e615da8f14662",
+          "declared_by": "p6k_v1",
+          "reason": "the P6-K v2 record, rewritten by the run that produced it, after the v1 manifest recorded its earlier state.  Attested by p6k_artifacts_sha256_v2.txt, which verifies clean."
+        }
+      ],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {
+        "record": "results/p6k_checkpoint_v2.json",
+        "manifest": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+        "manifest_sha256": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6",
+        "all_checks_pass": true,
+        "manifest_verified_clean_in_that_record": true,
+        "holds": true
+      },
+      "intact": true
+    },
+    "p6k_v2": {
+      "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+      "sha256": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6",
+      "recorded": 355,
+      "ok": 355,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6l1_v1": {
+      "path": "checkpoints/P6_L1_manifest/p6l1_artifacts_sha256_v1.txt",
+      "sha256": "13e457b2c641a18e29e6327ff40d405fd6b5aba8e75ab57db36646df78cc2170",
+      "recorded": 456,
+      "ok": 456,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6l1_v2": {
+      "path": "checkpoints/P6_L1_manifest/p6l1_artifacts_sha256_v2.txt",
+      "sha256": "46467972eca4d7d5381f1b3adb4c51f4a7207289cf29a78b884fec6b37654014",
+      "recorded": 457,
+      "ok": 457,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6l2_v1": {
+      "path": "checkpoints/P6_L2_manifest/p6l2_artifacts_sha256_v1.txt",
+      "sha256": "c7f32ea69154b2520c59e262dc284c79520cf55b4c54a9265d1c556d1d36746b",
+      "recorded": 481,
+      "ok": 481,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6l2_v2": {
+      "path": "checkpoints/P6_L2_manifest/p6l2_artifacts_sha256_v2.txt",
+      "sha256": "ac7d1f8805b94b6d5d16c82310db0f79159c3cfebb899130fea8d7615c0e85b8",
+      "recorded": 483,
+      "ok": 483,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    }
+  },
+  "frozen_accepted_text": {
+    "docs/P6_L2_revised_criteria.md": {
+      "why": "the FROZEN corrected criteria M1' and M2' this stage validates.  Hashed whole and section by section BEFORE the validation data exists, which is the only ordering in which 'the criteria were not recalibrated on the new point' is a checkable claim.",
+      "sha256": "7e44b624fc4ed86e4074cef31c2c7cb907ecd8370a2da5a8cf8802f0c5f62bf3",
+      "n_sections": 8,
+      "sections": {
+        "## 0. The two defects being repaired": "41f756a9d13f5ad13f3f3ad531a3e0f7ae339ef6a2a8226cd2bf09860ac5f22d",
+        "## 1. Design principles": "a512411db8a41dce4b9aad8bf92d773f63dbee72937ae149625b5dc7a947887f",
+        "## 2. Gate M1\u2032 \u2014 spin symmetry": "70fdb92f90d7279b52435e1975fdfa340aa7f40e1adbe0e76187a95c7f8282d1",
+        "## 3. Gate M2\u2032 \u2014 certification of the reported errors": "a6a7035496708b19925f3ca414786ad78bd2069961fa5d1a80c437bdb974341e",
+        "## 4. Precedence and interaction": "48bb6560669ee06180e53c8d5f06ef5851d8647962e1ad030a8e2f8b1389b460",
+        "## 5. Consequences for the order observable, stated as a statistical shortfall": "bcb17fb7359ca7e4515acb4fb0d435232097b6d693e501a7eae6bcd9dea3e6f6",
+        "## 6. Validation status of these criteria, and what is still owed": "aa86dab68770b3a7ef498cf40d9fb45e3e80a87d31de44f4701dc32821671844",
+        "## 7. Explicitly not changed": "06ff846d67a958162ff05ad7b8befcf83c5ae9cded9eea883c43434e24c8ee1e"
+      }
+    },
+    "docs/P6_L1_decision_report.md": {
+      "why": "the P6-L1 FAIL verdict, preserved verbatim.  P6-M does NOT relabel it.",
+      "sha256": "9436084887ee9c9d8cac2beb3f0db2f6a0f178c1a2e52135bb3574390990363f",
+      "n_sections": 5,
+      "sections": {
+        "## 1. Classification": "cea8a591bcc8cd69164b223f7f9c6476f9e95f739342b15a440ded7496f8055e",
+        "## 2. The eight decision-gate questions": "6793d346ca84abc18f8f2a7b6e8c2feb92948cbab84cdd55cd3deb2e98fa0540",
+        "## 3. What the stage established, in one paragraph": "c7c4332011e55b2e6cdc216bd8cf04f781d85ba94cec4b443063058eb43972b9",
+        "## 4. Recommended next actions, none of which this stage may take": "36bb35ee867374636549c237f1cce93ae818157026a33d2d63cfb67fb9855942",
+        "## 5. Status": "348d0bd780eb695ead5947c6356d2f86fef2df14838d63c69c8279fde23fe166"
+      }
+    },
+    "docs/P6_L1_experiment_report.md": {
+      "why": "the P6-L1 record of what was executed, including the NOT EXECUTED status of x0_y6 and x0_y1 -- the fact that this stage's point was previously unmeasured.",
+      "sha256": "b6f6227d113d28b9db90ef2121a7d78d70b5ed08d52d8ab9aed6ab44c6678725",
+      "n_sections": 10,
+      "sections": {
+        "## 1. Scope executed, and the scope that was not": "177abbe9e93f62fe5d0037df9a7f8d6441e2829d84c62e9a9ed8cb4716d053bc",
+        "## 2. Why the scope was reduced": "715c9f95d2004f076f3bcbbefd8300ff633c14f796e5bd62af1ea69efc076447",
+        "## 3. Provenance and integrity": "479aae90db8683bba9bf2456a5ab7b4a9a963e83020a8f70a827b6c06437bf83",
+        "## 4. Results \u2014 `M_loc\u00b2` per cell": "5d4629b79e5129efca3c275635b76c09b323d6856b4c5a180c68fc7ed55ada3e",
+        "## 5. Per-chain diagnostics retained": "9a1854500b0e7ec257443de048d63e4055d05195888e2e8649ff9187246c8458",
+        "## 6. Budget accounting": "02a1b7a23144aa492fa8c16ea856191599c450faa15cc3bb6698fa9abca74839",
+        "## 7. Deviations and defects found during execution": "9595c47b339e81745e0f9eb3dd86e32d69367c6cf1087b4b06767a2310c1b1cd",
+        "## 8. Files created / modified": "a2ed35046c9d79f54f6d25b3e1059040005176561acdd113c246d1ee993b609c",
+        "## 9. Known limitations": "77b8ad92bf6b9fa9666c487829d318721cd2fa9c98683f2d13a9bfaaf2433924",
+        "## 10. Decision": "f2cf3da529446e3d9c8e74895b9a4eccefaa7164194e48f0223b14cb3af9558a"
+      }
+    },
+    "docs/P6_L2_decision_report.md": {
+      "why": "the P6-L2 STOP decision, preserved verbatim, including its statement of the validation gap this stage closes.",
+      "sha256": "2bd53fdc2883378c8ee6ff417a42d4c48d10849d275231eb32d6d1cdf36f365c",
+      "n_sections": 5,
+      "sections": {
+        "## 1. Classification": "c5818f371cd4ff959956af5b242bd91dc0185bf7f04dd552ef11ee715504828e",
+        "## 2. The eight decision-gate questions": "fac07ab0eff0a0825fdee8f0bb650ac2c5aa79c36056d295f9e1f45ea0d63845",
+        "## 3. Task 1 \u2014 what was preserved (evidence)": "84f2d8e88593821f58deb7c6f9ce0d54dc580ae176511762ee52c89970154dfc",
+        "## 4. What this stage did not do": "7c8c38e39f615fe4ef19104a04752b16ab1547b9fdcd12eddeda14e42a492ed1",
+        "## 5. Status": "c1f2644b7b67e1cf974baba653f534700904eb576114d2b7fa13090336b1d992"
+      }
+    },
+    "docs/P6_M_design.md": {
+      "why": "THIS stage's pre-registration: the point and its verification against the frozen design, the oracle-selection rule, the exposure, the budget stop and the analysis plan.  Pinned here so that the plan cannot drift after the results are in.",
+      "sha256": "a30bd56271c2c8900e8c6d3523dc536a1c813b6507d1cb28cb8387b9ab4642b9",
+      "n_sections": 7,
+      "sections": {
+        "## 1. What this stage may and may not do": "5bd478be40fdad90832dde8a096938bda2abcaf32fedbc5c5527ddb88ad593da",
+        "## 2. The point, and its verification against the frozen design": "d8a5f226acf402bd5c2d2a81243ba0dcdfe92944627fa1535e6b100b66be5176",
+        "## 3. A pre-sampling defect found in a frozen artifact, and the rule it forces": "3d32a5f23b3daeaf314ebc01448ec4b7c978f505d5d14096404720a20e989e03",
+        "## 4. Sampling configuration": "b9425eaf0f0ab12a86574242ccf3a02cf49b76477dcc5ba53366eb37405d6cbb",
+        "## 5. Budget: the applicable record, the projection, and the stop rule": "60b6b26c47a93a1cbeed900ca8e2269bf4103815db8223f270c7bb184d6e7bcd",
+        "## 6. Analysis plan, fixed here": "1ded24c64db69b80fdbb6489e3c36029618087b5d407b0ba176a21dbf1d18834",
+        "## 7. Ordering and the hash pin": "7547318638dc40cc22edf8a47916dd8aa16d0e371faa839afff85e89fbdde450"
+      }
+    },
+    "docs/P6_L1_design.md": {
+      "why": "the frozen Tier-1 design the point is drawn from (section 4, the point table).",
+      "sha256": "a861569434837e584e6c89410aa40a1b1b5de1f4acecd2dab3703a486acddebc",
+      "n_sections": 13,
+      "sections": {
+        "## 1. Authority, and what this stage may not do": "a2e9b08f9c13e98850790bbfbf9fd028af8daf612473051f5bd929c29efb7823",
+        "## 2. The record this stage inherits and must verify": "b8f9d6aa494a3e79a0fc90aca4b148d795f321c994979ee2831f41ce53df368c",
+        "## 3. Ambiguities in the frozen text, and the resolutions adopted before sampling": "aa8dc3841ca535eeba7683c288678091ad770ca5f1b64a9a1ef17f03d6725dfd",
+        "## 4. The three Tier-1 points": "81255ff109ce18f09afc7eef0b4e5470681d36e797f7e23a4b786124689b3ca7",
+        "## 5. Ladder": "d1e1bd92764e3585aee9153d6868b38dcf7d9bb1b9d1c371a72965e7b87bd0d5",
+        "## 6. Chains, seeds and exposure": "9497a799cec295d965146225a3de51f3bfb4c5186a7a8cda8767e13f0fa80b38",
+        "## 7. Arms": "923cdd070850e6468d9461035206832da2e29e505249da7ac3dcf45c4ddc0ee3",
+        "## 8. Anchor precondition (no analysis before it passes)": "98b615cb1d3d9733e6f7fdafbaba99419b773c7c2102a3fc08c3b3166186011c",
+        "## 9. L1-pH \u2014 the exact cross-point check (reported separately from M1\u2013M7)": "4a5a7482e1d4cec9018a90e8d7c7463b8b2a9a4e8060852c75b7cc64ac143828",
+        "## 10. Gate operationalisation": "67e040ec103614b9179ca73ca9d5b112f8b3ada845da8595a5e4bf0d05ed9e63",
+        "## 11. Analysis plan": "8156d3e3b9e2f7c43a5a31671c5a06a0033f047461d7c5dff3d58dd52a41c2ed",
+        "## 12. Budget: the record, the re-price, the measurement, and the pre-declared rule": "33db75ef0a214aeab66f801baaca20f7eca054621e72c7a2d35930b4d71d20b2",
+        "## 13. Ordering and the hash pin": "c250d56570f51e0c4054e91e70eb611a061b8ac78e228c1f73ab300678ff62c2"
+      }
+    }
+  },
+  "required_substrings_missing": [],
+  "required_substrings_present": true,
+  "dataset_preflight": {
+    "expected_files": [
+      "results/p6m_x0_y6_ntau128_D.json",
+      "results/p6m_x0_y6_ntau128_D_ch00.npz",
+      "results/p6m_x0_y6_ntau128_D_ch01.npz",
+      "results/p6m_x0_y6_ntau128_D_ch02.npz",
+      "results/p6m_x0_y6_ntau128_D_ch03.npz",
+      "results/p6m_x0_y6_ntau128_D_ch04.npz",
+      "results/p6m_x0_y6_ntau128_D_ch05.npz",
+      "results/p6m_x0_y6_ntau128_D_ch06.npz",
+      "results/p6m_x0_y6_ntau128_D_ch07.npz",
+      "results/p6m_x0_y6_ntau128_D_ch08.npz",
+      "results/p6m_x0_y6_ntau128_D_ch09.npz",
+      "results/p6m_x0_y6_ntau128_D_ch10.npz",
+      "results/p6m_x0_y6_ntau128_D_ch11.npz",
+      "results/p6m_x0_y6_ntau128_E.json",
+      "results/p6m_x0_y6_ntau128_E_ch00.npz",
+      "results/p6m_x0_y6_ntau128_E_ch01.npz",
+      "results/p6m_x0_y6_ntau128_E_ch02.npz",
+      "results/p6m_x0_y6_ntau128_E_ch03.npz",
+      "results/p6m_x0_y6_ntau128_E_ch04.npz",
+      "results/p6m_x0_y6_ntau128_E_ch05.npz",
+      "results/p6m_x0_y6_ntau128_E_ch06.npz",
+      "results/p6m_x0_y6_ntau128_E_ch07.npz",
+      "results/p6m_x0_y6_ntau128_E_ch08.npz",
+      "results/p6m_x0_y6_ntau128_E_ch09.npz",
+      "results/p6m_x0_y6_ntau128_E_ch10.npz",
+      "results/p6m_x0_y6_ntau128_E_ch11.npz"
+    ],
+    "n_expected": 26,
+    "n_expected_npz": 24,
+    "present_before_sampling": [],
+    "n_present_before_sampling": 0,
+    "ledger_present_before_sampling": false,
+    "unmeasured": true,
+    "why": "The 24 chains of P6-M's two cells must not exist before this stage samples them, and no P6-M ledger may exist either.  Both absences are what make the point independent of the M1'/M2' calibration set."
+  },
+  "this_stage_declared_edits": {
+    "tools/p6m_checkpoint.py": "this tool itself: the --v2 mode cannot be hashed by its own v1 run, because the manifest cannot contain a hash of the checker in a state that does not exist yet.  Its final hash is in the v2 manifest."
+  },
+  "all_priors_intact": true,
+  "pre_registration_pinned": true,
+  "checkpoint": {
+    "path": "checkpoints/P6_M_manifest/p6m_artifacts_sha256_pre.txt",
+    "created_utc": "2026-10-13T06:33:29.794335+00:00",
+    "n_files": 489,
+    "n_in_p5_baseline": 133,
+    "n_previously_uncovered": 356,
+    "excluded_self_references": [
+      "checkpoints/P6_M_manifest/p6m_artifacts_sha256_v1.txt",
+      "checkpoints/P6_M_manifest/p6m_artifacts_sha256_v2.txt",
+      "results/p6m_provenance.json"
+    ],
+    "chains_sampled_at_creation": 0,
+    "self_check": {
+      "recorded": 489,
+      "ok": 489,
+      "changed": [],
+      "missing": [],
+      "clean": true
+    }
+  }
+}

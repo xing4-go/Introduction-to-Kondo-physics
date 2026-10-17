@@ -1,0 +1,23 @@
+# P4-R2 file hashes -- recorded 2026-10-11, after F8-E / F8-B / F8-C / P3-R / P4-R2.
+# The pre-change baseline is docs/P4R_baseline_hashes.txt; file copies are in
+# checkpoints/P4R_baseline/.  Git is unavailable for this project (AGENTS.md).
+#
+# MODIFIED (functional), baseline -> now:
+#   src/segments.py                236b1e3e7ab12d06 -> 6f68900aa2edbb37
+#   src/sampler.py                 ea517cb6588c0768 -> 0ce57c8d8bef04f4
+#   src/observables.py             56352af2ab456159 -> 205fb0055fafe205
+#   tests/test_p4_observables.py   12d7976b57b0496b -> 1cefb07d34093dcb
+#
+# MODIFIED (appended section 7 only, original text preserved): docs/P4_stage_report.md
+# CREATED (not in the baseline):
+
+6f68900aa2edbb3780b91434690863d139c40d8c45a1865b4326b0437785313e *src/segments.py
+0ce57c8d8bef04f49a76eefa094cbd52f4350f62a80712e47876876a2eaddf70 *src/sampler.py
+205fb0055fafe205f0455a3b3f405b35e96256c21b6972fc02e658dd5ef9fa56 *src/observables.py
+1cefb07d34093dcb568ff6d439895fb1b25ca2064346ac480091986b886cd93c *tests/test_p4_observables.py
+39c65dfc7e40b113955d503263a03dc7727e7c364a79bb6ee09c7d640ac78e80 *tests/test_lattice_measure_convention.py
+d1051ec0d7633b7c2e3167f9dc0e42e4a826641c4c9b6e206e0de136437d56a3 *tests/test_p4_finite_bath_ed.py
+35c99fc780ec7a74c10408fea3ff2d405535b0dfb95443f0f667fcd26a6d2a0b *docs/P4_stage_report.md
+9fc79dea50ced4ac3a33ebcb17b2800ca4eff2cecf9005df9c3c6b9a6cb3ce79 *docs/_p4r2_diag1.py
+99ca03efe869999a998779f0056176640847023784e014845f9ad14a6038acc1 *docs/_p4r2_diag2.py
+ba85967e6d8532c9cd324a18ac18c962ad92239c36991c8d968b17e6b09106d0 *docs/_p4r2_diag3.py

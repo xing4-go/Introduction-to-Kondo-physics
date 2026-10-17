@@ -1,0 +1,1084 @@
+{
+  "record": "p7a1r_spin_offset",
+  "stage": "P7-A1R",
+  "authorization": "section 4 -- covariance-aware reassessment of the reported spin offset",
+  "provenance": {
+    "config": "config\\p7a1_smoke.json",
+    "config_sha256": "35e76f1a42f637d32ba43f367d7ae2c8e3e61ca74b5cf16abc0aad22bf6041bc",
+    "chains": "results\\p7a1_smoke_chains.npz",
+    "chains_sha256": "f0463a55a6d482b15efa370b196f0961c6d3d6ff1e20386c65c8344cf616ca99",
+    "record": "results\\p7a1_smoke.json",
+    "record_sha256": "30ef0e2097cd0aabb73254d7707662850457450f7cce7c8951f854d2f7a467f3",
+    "n_chains": 4,
+    "n_measurements_per_chain": 8000,
+    "n_measurements_total": 32000,
+    "point": {
+      "X": 0.0,
+      "Y": 0.16666666666666666,
+      "eps_d": 0.0,
+      "U": 6.0,
+      "gamma": 1.0,
+      "D": 10.0,
+      "beta": 10.0
+    },
+    "new_sampling": false
+  },
+  "S1_exact_spin_symmetry": {
+    "h": 0.0,
+    "eps_d": 0.0,
+    "U": 6.0,
+    "beta": 10.0,
+    "delta_up_is_delta_dn": true,
+    "max_abs_log_rho_gap": 1.7763568394002505e-15,
+    "max_abs_log_rho_gap_with_a_common_summation_order": 0.0,
+    "max_abs_determinant_label_gap": 0.0,
+    "n_configurations": 9,
+    "configurations": [
+      {
+        "name": "k0_empty_both",
+        "k_up": 0,
+        "k_dn": 0,
+        "l_up": 0.0,
+        "l_dn": 0.0,
+        "l_up_dn": 0.0,
+        "swapped_l_up": 0.0,
+        "swapped_l_dn": 0.0,
+        "lengths_swap_correctly": true,
+        "double_occupation_invariant": true,
+        "log_rho": 0.0,
+        "log_rho_swapped": 0.0,
+        "abs_gap": 0.0,
+        "abs_gap_with_a_common_summation_order": 0.0,
+        "round_off_scale": 0.0,
+        "sign": 1.0,
+        "sign_swapped": 1.0,
+        "determinant_label_gaps": [
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          },
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          }
+        ]
+      },
+      {
+        "name": "k0_full_both",
+        "k_up": 0,
+        "k_dn": 0,
+        "l_up": 10.0,
+        "l_dn": 10.0,
+        "l_up_dn": 10.0,
+        "swapped_l_up": 10.0,
+        "swapped_l_dn": 10.0,
+        "lengths_swap_correctly": true,
+        "double_occupation_invariant": true,
+        "log_rho": -60.0,
+        "log_rho_swapped": -60.0,
+        "abs_gap": 0.0,
+        "abs_gap_with_a_common_summation_order": 0.0,
+        "round_off_scale": 1.3322676295501878e-14,
+        "sign": 1.0,
+        "sign_swapped": 1.0,
+        "determinant_label_gaps": [
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          },
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          }
+        ]
+      },
+      {
+        "name": "k0_full_up_only",
+        "k_up": 0,
+        "k_dn": 0,
+        "l_up": 10.0,
+        "l_dn": 0.0,
+        "l_up_dn": 0.0,
+        "swapped_l_up": 0.0,
+        "swapped_l_dn": 10.0,
+        "lengths_swap_correctly": true,
+        "double_occupation_invariant": true,
+        "log_rho": 0.0,
+        "log_rho_swapped": 0.0,
+        "abs_gap": 0.0,
+        "abs_gap_with_a_common_summation_order": 0.0,
+        "round_off_scale": 0.0,
+        "sign": 1.0,
+        "sign_swapped": 1.0,
+        "determinant_label_gaps": [
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          },
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          }
+        ]
+      },
+      {
+        "name": "k0_empty_up_full_dn",
+        "k_up": 0,
+        "k_dn": 0,
+        "l_up": 0.0,
+        "l_dn": 10.0,
+        "l_up_dn": 0.0,
+        "swapped_l_up": 10.0,
+        "swapped_l_dn": 0.0,
+        "lengths_swap_correctly": true,
+        "double_occupation_invariant": true,
+        "log_rho": 0.0,
+        "log_rho_swapped": 0.0,
+        "abs_gap": 0.0,
+        "abs_gap_with_a_common_summation_order": 0.0,
+        "round_off_scale": 0.0,
+        "sign": 1.0,
+        "sign_swapped": 1.0,
+        "determinant_label_gaps": [
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          },
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          }
+        ]
+      },
+      {
+        "name": "k1_k1_different_lengths",
+        "k_up": 1,
+        "k_dn": 1,
+        "l_up": 2.5,
+        "l_dn": 3.5,
+        "l_up_dn": 0.0,
+        "swapped_l_up": 3.5,
+        "swapped_l_dn": 2.5,
+        "lengths_swap_correctly": true,
+        "double_occupation_invariant": true,
+        "log_rho": -4.143193066551612,
+        "log_rho_swapped": -4.143193066551612,
+        "abs_gap": 0.0,
+        "abs_gap_with_a_common_summation_order": 0.0,
+        "round_off_scale": 9.199736675905817e-16,
+        "sign": 1.0,
+        "sign_swapped": 1.0,
+        "determinant_label_gaps": [
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          },
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          }
+        ]
+      },
+      {
+        "name": "k2_k1",
+        "k_up": 2,
+        "k_dn": 1,
+        "l_up": 3.5,
+        "l_dn": 1.2,
+        "l_up_dn": 0.0,
+        "swapped_l_up": 1.2,
+        "swapped_l_dn": 3.5,
+        "lengths_swap_correctly": true,
+        "double_occupation_invariant": true,
+        "log_rho": -4.25316941514727,
+        "log_rho_swapped": -4.25316941514727,
+        "abs_gap": 0.0,
+        "abs_gap_with_a_common_summation_order": 0.0,
+        "round_off_scale": 9.44393322465602e-16,
+        "sign": 1.0,
+        "sign_swapped": 1.0,
+        "determinant_label_gaps": [
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          },
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          }
+        ]
+      },
+      {
+        "name": "k1_k2",
+        "k_up": 1,
+        "k_dn": 2,
+        "l_up": 1.2,
+        "l_dn": 3.5,
+        "l_up_dn": 0.0,
+        "swapped_l_up": 3.5,
+        "swapped_l_dn": 1.2,
+        "lengths_swap_correctly": true,
+        "double_occupation_invariant": true,
+        "log_rho": -4.25316941514727,
+        "log_rho_swapped": -4.25316941514727,
+        "abs_gap": 0.0,
+        "abs_gap_with_a_common_summation_order": 0.0,
+        "round_off_scale": 9.44393322465602e-16,
+        "sign": 1.0,
+        "sign_swapped": 1.0,
+        "determinant_label_gaps": [
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          },
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          }
+        ]
+      },
+      {
+        "name": "k3_k2",
+        "k_up": 3,
+        "k_dn": 2,
+        "l_up": 4.800000000000001,
+        "l_dn": 3.0,
+        "l_up_dn": 1.5,
+        "swapped_l_up": 3.0,
+        "swapped_l_dn": 4.800000000000001,
+        "lengths_swap_correctly": true,
+        "double_occupation_invariant": true,
+        "log_rho": -15.08289679181697,
+        "log_rho_swapped": -15.082896791816971,
+        "abs_gap": 1.7763568394002505e-15,
+        "abs_gap_with_a_common_summation_order": 0.0,
+        "round_off_scale": 3.349075859264021e-15,
+        "sign": 1.0,
+        "sign_swapped": 1.0,
+        "determinant_label_gaps": [
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          },
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          }
+        ]
+      },
+      {
+        "name": "k2_k2",
+        "k_up": 2,
+        "k_dn": 2,
+        "l_up": 3.3,
+        "l_dn": 3.8,
+        "l_up_dn": 0.0,
+        "swapped_l_up": 3.8,
+        "swapped_l_dn": 3.3,
+        "lengths_swap_correctly": true,
+        "double_occupation_invariant": true,
+        "log_rho": -5.872558106506231,
+        "log_rho_swapped": -5.872558106506231,
+        "abs_gap": 0.0,
+        "abs_gap_with_a_common_summation_order": 0.0,
+        "round_off_scale": 1.303969844658466e-15,
+        "sign": 1.0,
+        "sign_swapped": 1.0,
+        "determinant_label_gaps": [
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          },
+          {
+            "same_sector_two_labels_log_abs_gap": 0.0,
+            "sign_equal": true
+          }
+        ]
+      }
+    ],
+    "exact": true,
+    "criterion": "the gap must vanish exactly when both configurations' three terms are summed in a common order; the residual at the natural order must be within one rounding step of the result, i.e. <= 4 * 2^-52 * max(1, |log_rho|)",
+    "consequence": "<n_up> - <n_dn> = 0 exactly at this point, because log_rho is invariant under the spin exchange that maps one to the other.  The offset is therefore never physics; it is either a fluctuation of a zero-mean estimator or a defect in the dynamics.",
+    "pass": true
+  },
+  "S2_dynamic_symmetry": {
+    "moves": [
+      {
+        "move": "complement",
+        "attempted_equal": false,
+        "up": {
+          "attempted": 5185,
+          "proposed": 5185,
+          "accepted": 327,
+          "void": 0
+        },
+        "dn": {
+          "attempted": 5337,
+          "proposed": 5337,
+          "accepted": 306,
+          "void": 0
+        },
+        "rate_up": 0.0630665380906461,
+        "rate_dn": 0.05733558178752108,
+        "difference": 0.0057309563031250135,
+        "binomial_se": 0.004639315592416941,
+        "binomial_z": 1.2353021019937471,
+        "autocorrelation_inflated_se": 0.018090479110299654,
+        "autocorrelation_z": 0.31679405880754946,
+        "ceil_z_note": "binomial z +1.24 is an upper bound on the significance: the counters are totals, so the accept decisions' autocorrelation (taken here as tau ~ 7.60, the occupation's own) inflates the true error and reduces |z| to about 0.32"
+      },
+      {
+        "move": "insert_remove",
+        "attempted_equal": true,
+        "up": {
+          "attempted": 191976,
+          "proposed": 131200,
+          "accepted": 52571,
+          "void": 60776
+        },
+        "dn": {
+          "attempted": 191976,
+          "proposed": 131819,
+          "accepted": 53262,
+          "void": 60157
+        },
+        "rate_up": 0.4006935975609756,
+        "rate_dn": 0.4040540438024867,
+        "difference": -0.003360446241511106,
+        "binomial_se": 0.0019123353623090005,
+        "binomial_z": -1.757247346748648,
+        "autocorrelation_inflated_se": 0.0074569324363888195,
+        "autocorrelation_z": -0.45064726952769263,
+        "ceil_z_note": "binomial z -1.76 is an upper bound on the significance: the counters are totals, so the accept decisions' autocorrelation (taken here as tau ~ 7.60, the occupation's own) inflates the true error and reduces |z| to about 0.45"
+      },
+      {
+        "move": "shift",
+        "attempted_equal": true,
+        "up": {
+          "attempted": 63992,
+          "proposed": 27361,
+          "accepted": 16671,
+          "void": 36631
+        },
+        "dn": {
+          "attempted": 63992,
+          "proposed": 27587,
+          "accepted": 16592,
+          "void": 36405
+        },
+        "rate_up": 0.6092979057782976,
+        "rate_dn": 0.60144270852213,
+        "difference": 0.007855197256167568,
+        "binomial_se": 0.004170095923771651,
+        "binomial_z": 1.8836970179484314,
+        "autocorrelation_inflated_se": 0.016260810823097157,
+        "autocorrelation_z": 0.4830753731548183,
+        "ceil_z_note": "binomial z +1.88 is an upper bound on the significance: the counters are totals, so the accept decisions' autocorrelation (taken here as tau ~ 7.60, the occupation's own) inflates the true error and reduces |z| to about 0.48"
+      },
+      {
+        "move": "split_merge",
+        "attempted_equal": true,
+        "up": {
+          "attempted": 63992,
+          "proposed": 34379,
+          "accepted": 4800,
+          "void": 29613
+        },
+        "dn": {
+          "attempted": 63992,
+          "proposed": 34107,
+          "accepted": 4383,
+          "void": 29885
+        },
+        "rate_up": 0.13962011693184792,
+        "rate_dn": 0.12850734453338025,
+        "difference": 0.011112772398467669,
+        "binomial_se": 0.002603413539173268,
+        "binomial_z": 4.268539066596622,
+        "autocorrelation_inflated_se": 0.010151712533388833,
+        "autocorrelation_z": 1.0946697280796638,
+        "ceil_z_note": "binomial z +4.27 is an upper bound on the significance: the counters are totals, so the accept decisions' autocorrelation (taken here as tau ~ 7.60, the occupation's own) inflates the true error and reduces |z| to about 1.09"
+      }
+    ],
+    "n_sweeps_total": 75992,
+    "tau_used_for_the_inflation": 7.602602932193718,
+    "largest_autocorrelation_z": 1.0946697280796638,
+    "code_paths_are_spin_symmetric": {
+      "step_signature": "step(config, spin, rng) reaches the spin only through config.spin(spin) and config.with_spin(spin, ...)",
+      "acceptance_stream": "one shared 'accept' stream for both spins (src/sampler.py:_do)",
+      "rng_streams": "per-spin streams spawned from one SeedSequence; same kernel for both",
+      "verdict": "no spin-dependent branch exists in the move set or the sampler"
+    },
+    "missing_instrument": "the counters are totals over a chain, so no tau_int exists for an acceptance series. A per-sweep acceptance record would turn the floor used here into a measured error; that instrumentation does not exist and is not added by this stage.",
+    "pass": true,
+    "criterion": "no move's spin-acceptance difference exceeds 4 sigma on the autocorrelation-inflated scale"
+  },
+  "S3_paired_estimator": {
+    "d_mean": 0.01284528210645207,
+    "d_sd": 0.2756253134866491,
+    "n_measurements": 32000,
+    "recorded_route": {
+      "gap": 0.01284528210645207,
+      "gap_matches_record": true,
+      "sigma_hypot_recorded": 0.0038610711297417263,
+      "sigma_hypot_recomputed": 0.0038610711297417267,
+      "z_recorded": 3.326870102833699,
+      "z_recomputed": 3.3268701028336953,
+      "assumption": "sigma_up and sigma_dn are independent.  They are not: rho(n_up, n_dn) < 0 because both are read off the same configuration's occupation times.",
+      "per_observable": {
+        "n_up": {
+          "recorded_error": 0.002783465298946434,
+          "recorded_binning_error": 0.0032135658702434518,
+          "jackknife_32_recomputed": 0.002783465298946434,
+          "tau_int_route": 0.0034761855508340985,
+          "tau_int": 7.602602932193718
+        },
+        "n_dn": {
+          "recorded_error": 0.0026758533589279682,
+          "recorded_binning_error": 0.003179745843100526,
+          "jackknife_32_recomputed": 0.0026758533589279682,
+          "tau_int_route": 0.0033855374657542603,
+          "tau_int": 7.818638721694431
+        }
+      }
+    },
+    "routes": {
+      "jackknife_ladder": [
+        {
+          "n_bins": 8,
+          "error": 0.005268772245568127
+        },
+        {
+          "n_bins": 16,
+          "error": 0.005388882979176192
+        },
+        {
+          "n_bins": 32,
+          "error": 0.004914536914374034
+        },
+        {
+          "n_bins": 64,
+          "error": 0.005772967542146989
+        },
+        {
+          "n_bins": 128,
+          "error": 0.0066393683212644305
+        }
+      ],
+      "jackknife_min": 0.004914536914374034,
+      "jackknife_max": 0.0066393683212644305,
+      "blocking_curve": [
+        {
+          "block_size": 64,
+          "n_blocks": 500,
+          "error": 0.006084872879779625
+        },
+        {
+          "block_size": 128,
+          "n_blocks": 250,
+          "error": 0.006056697979288282
+        },
+        {
+          "block_size": 256,
+          "n_blocks": 125,
+          "error": 0.006068978746780561
+        },
+        {
+          "block_size": 512,
+          "n_blocks": 62,
+          "error": 0.006295170060420837
+        },
+        {
+          "block_size": 1024,
+          "n_blocks": 31,
+          "error": 0.0060309287337428795
+        },
+        {
+          "block_size": 2048,
+          "n_blocks": 15,
+          "error": 0.005219462204746927
+        },
+        {
+          "block_size": 4096,
+          "n_blocks": 7,
+          "error": 0.003916139061522326
+        },
+        {
+          "block_size": 8000,
+          "n_blocks": 4,
+          "error": 0.004665079429829618
+        }
+      ],
+      "blocking_plateau": {
+        "error": 0.006068978746780561,
+        "block_range": [
+          64,
+          1024
+        ],
+        "n_rungs": 5,
+        "rung_errors": [
+          0.006084872879779625,
+          0.006056697979288282,
+          0.006068978746780561,
+          0.006295170060420837,
+          0.0060309287337428795
+        ],
+        "max_over_min": 1.0438143672962896,
+        "excluded_tail": [
+          {
+            "block_size": 2048,
+            "n_blocks": 15,
+            "error": 0.005219462204746927
+          },
+          {
+            "block_size": 4096,
+            "n_blocks": 7,
+            "error": 0.003916139061522326
+          },
+          {
+            "block_size": 8000,
+            "n_blocks": 4,
+            "error": 0.004665079429829618
+          }
+        ],
+        "is_a_plateau": true,
+        "criterion": "median over the rungs with >= 16 blocks; a plateau only if the rungs agree to within 20%"
+      },
+      "tau_int_route": {
+        "tau_int": 9.026796912167876,
+        "window": 39,
+        "error": 0.006546752839820112
+      },
+      "between_chain": {
+        "chain_means": [
+          0.02203577360163977,
+          0.00909635579334261,
+          0.01872190304205366,
+          0.0015270959887722425
+        ],
+        "chain_errors_jackknife_32": [
+          0.011184331881057854,
+          0.014784743812435589,
+          0.01293314955686891,
+          0.014247611079963885
+        ],
+        "scatter_sd": 0.009330158859659236,
+        "standard_error_of_the_pooled_mean": 0.004665079429829618,
+        "chi2_of_the_chain_means": {
+          "chi2": 1.522770603990808,
+          "dof": 3,
+          "ratio": 0.5075902013302693,
+          "p": 0.6770249464240339
+        },
+        "chi2_of_the_chain_means_about_zero": {
+          "chi2": 6.367372124529624,
+          "dof": 4,
+          "p": 0.17334120021709923,
+          "reading": "the indirect test of <d> = 0: each chain is an independent measurement of it, and this statistic does not use the pooled series' error at all"
+        },
+        "inverse_variance_weighted_mean": 0.01436604079735727,
+        "inverse_variance_error": 0.006526916622165658
+      }
+    },
+    "corrections": {
+      "rho_per_measurement": -0.5544474027907036,
+      "sd_d": 0.2756253134866491,
+      "sd_hypot_of_sds": 0.22110286071721236,
+      "var_d_from_cov": 0.0759693134346136,
+      "covariance_counter_term": 0.027082838417278595,
+      "independence_correction_on_sigma": 1.2465931584628853,
+      "tau_int_differs": {
+        "n_up": 7.602602932193718,
+        "n_dn": 7.818638721694431,
+        "d": 9.026796912167876,
+        "ratio_d_over_up": 1.1873297859530867
+      }
+    },
+    "corrected_significance": {
+      "by_route": {
+        "jackknife_32": 2.6137319406193082,
+        "jackknife_min_on_ladder": 2.6137319406193082,
+        "jackknife_max_on_ladder": 1.9347144916349148,
+        "blocking_plateau": 2.116547551474977,
+        "tau_int": 1.9620844746607276,
+        "between_chain": 2.7534969767752093
+      },
+      "chi2_about_zero_p_value": 0.17334120021709923,
+      "recorded": 3.326870102833699,
+      "decomposition_of_the_inflation": {
+        "recorded_sigma": 0.0038610711297417263,
+        "paired_sigma_jackknife_32": 0.004914536914374034,
+        "paired_sigma_blocking_plateau": 0.006068978746780561,
+        "z_on_the_records_own_estimator": 2.6137319406193082,
+        "inflation_on_the_records_own_estimator": 1.272842884586479,
+        "inflation_on_the_plateau": 1.571838109904628,
+        "part_a_covariance_estimator_free": 1.2465931584628853,
+        "part_b_sqrt_of_the_tau_ratio": 1.0896466335253308,
+        "part_c_residual_of_the_hypot_form": 0.9370534815980612,
+        "route_factor_plateau_over_jackknife_32": 1.2349034817563413,
+        "reading": "parts (a), (b) and (c) multiply to the inflation on the record's own estimator, 1.273, which is the whole of the gap between 3.33 and 2.61 sigma.  Part (a) is exact and involves no error estimator at all: it is the ratio of the per-measurement sd of the difference to the hypot of the two per-measurement sds, and it exceeds 1 precisely because rho < 0.  Part (b) is the square root of the measured tau_int ratio, which is what enters an error, and it exceeds 1 because the difference decorrelates more slowly than either occupation.  Part (c) is a small residual of the hypot *form* -- hypot(sigma_up, sigma_dn) is not quite the same functional of tau and Var as the paired route is -- and it is below 1.  The route factor then takes the record's own estimator (jackknife-32) to the plateau, and it is reported separately because it is a choice rather than a property: discounting it entirely still leaves 2.61 sigma."
+      },
+      "statement": "sigma_paired exceeds hypot(sigma_up, sigma_dn) for two reasons that are properties of this data rather than of the estimator chosen: the anti-correlation rho < 0 (the two occupations move oppositely about their respective means, since both are read off the same configuration) and tau_int(d) > tau_int(n_up) (the difference decorrelates more slowly than either component).  A third, smaller factor is the estimator route, and it is reported separately so that the correction does not rest on it."
+    },
+    "pass": true,
+    "criterion": "the recorded gap must be reproduced to 1e-12 (the recorded significance is a claim about arithmetic, and reproducing the arithmetic is what licenses the correction)"
+  },
+  "S4_where_the_offset_lives": {
+    "sector_pairs": [
+      {
+        "up": "empty",
+        "dn": "empty",
+        "n": 0,
+        "contribution_to_mean": 0.0
+      },
+      {
+        "up": "empty",
+        "dn": "partial",
+        "n": 27,
+        "fraction": 0.00084375,
+        "mean_within": -0.4626052773177847,
+        "contribution_to_mean": -0.00039032320273688087,
+        "sd_within": 0.08725064813224305
+      },
+      {
+        "up": "empty",
+        "dn": "full",
+        "n": 0,
+        "contribution_to_mean": 0.0
+      },
+      {
+        "up": "partial",
+        "dn": "empty",
+        "n": 59,
+        "fraction": 0.00184375,
+        "mean_within": 0.5317611545326679,
+        "contribution_to_mean": 0.0009804346286696065,
+        "sd_within": 0.19919159777071171
+      },
+      {
+        "up": "partial",
+        "dn": "partial",
+        "n": 31914,
+        "fraction": 0.9973125,
+        "mean_within": 0.012288195205133141,
+        "contribution_to_mean": 0.012255170680519345,
+        "sd_within": 0.27460213890915514
+      },
+      {
+        "up": "partial",
+        "dn": "full",
+        "n": 0,
+        "contribution_to_mean": 0.0
+      },
+      {
+        "up": "full",
+        "dn": "empty",
+        "n": 0,
+        "contribution_to_mean": 0.0
+      },
+      {
+        "up": "full",
+        "dn": "partial",
+        "n": 0,
+        "contribution_to_mean": 0.0
+      },
+      {
+        "up": "full",
+        "dn": "full",
+        "n": 0,
+        "contribution_to_mean": 0.0
+      }
+    ],
+    "sum_of_contributions": 0.01284528210645207,
+    "d_mean": 0.01284528210645207,
+    "decomposition_is_exact": true,
+    "k0_measurements": {
+      "n": 86,
+      "contribution_to_mean": 0.0005901114259327257,
+      "fraction_of_the_offset": 0.04593993507050483
+    },
+    "partial_partial": {
+      "n": 31914,
+      "mean_within": 0.012288195205133141,
+      "contribution_to_mean": 0.012255170680519345,
+      "fraction_of_the_offset": 0.9540600649294951,
+      "jackknife_ladder": [
+        {
+          "n_bins": 8,
+          "error": 0.005150467937055607
+        },
+        {
+          "n_bins": 16,
+          "error": 0.0053687219380466975
+        },
+        {
+          "n_bins": 32,
+          "error": 0.004921135799667599
+        },
+        {
+          "n_bins": 64,
+          "error": 0.005873017765377439
+        },
+        {
+          "n_bins": 128,
+          "error": 0.006715745676105883
+        }
+      ],
+      "blocking_plateau": {
+        "error": 0.006246105831005122,
+        "block_range": [
+          64,
+          1024
+        ],
+        "n_rungs": 5,
+        "rung_errors": [
+          0.005986166542333388,
+          0.0062069682431095015,
+          0.006668015620966271,
+          0.00677125352335086,
+          0.006246105831005122
+        ],
+        "max_over_min": 1.131150206975606,
+        "excluded_tail": [
+          {
+            "block_size": 2048,
+            "n_blocks": 15,
+            "error": 0.005254791262854861
+          },
+          {
+            "block_size": 4096,
+            "n_blocks": 7,
+            "error": 0.004117558904618494
+          },
+          {
+            "block_size": 8000,
+            "n_blocks": 3,
+            "error": 0.003730499892942722
+          }
+        ],
+        "is_a_plateau": true,
+        "criterion": "median over the rungs with >= 16 blocks; a plateau only if the rungs agree to within 20%"
+      },
+      "jackknife_32": 0.004921135799667599,
+      "z_jackknife_32": 2.4970242044454767,
+      "z_blocking_plateau": 1.9673370156707266
+    },
+    "partial_partial_small_length_tail": [
+      {
+        "threshold_on_min_length": 0.0001,
+        "n": 2,
+        "fraction": 6.25e-05,
+        "mean_within": -0.5689350466958307,
+        "contribution_to_mean": -3.555844041848942e-05,
+        "fraction_of_the_offset": -0.0027682101587032278
+      },
+      {
+        "threshold_on_min_length": 0.001,
+        "n": 3,
+        "fraction": 9.375e-05,
+        "mean_within": -0.5389278129124516,
+        "contribution_to_mean": -5.0524482460542335e-05,
+        "fraction_of_the_offset": -0.003933310459189085
+      },
+      {
+        "threshold_on_min_length": 0.01,
+        "n": 19,
+        "fraction": 0.00059375,
+        "mean_within": 0.22080166763481746,
+        "contribution_to_mean": 0.00013110099015817286,
+        "fraction_of_the_offset": 0.010206158889443309
+      },
+      {
+        "threshold_on_min_length": 0.05,
+        "n": 141,
+        "fraction": 0.00440625,
+        "mean_within": 0.06001554136446058,
+        "contribution_to_mean": 0.00026444347913715443,
+        "fraction_of_the_offset": 0.02058681755259597
+      }
+    ],
+    "quantile_differences_of_n_up_minus_n_dn": [
+      {
+        "quantile": 0.05,
+        "difference": 0.0048418589744574705,
+        "jackknife_32_error": 0.0020200757801573745,
+        "z": 2.3968699699375953
+      },
+      {
+        "quantile": 0.1,
+        "difference": 0.004693168723702387,
+        "jackknife_32_error": 0.00304218403782293,
+        "z": 1.5426971758950345
+      },
+      {
+        "quantile": 0.25,
+        "difference": 0.0077001896967301975,
+        "jackknife_32_error": 0.0035633361889949315,
+        "z": 2.16094953951064
+      },
+      {
+        "quantile": 0.5,
+        "difference": 0.009119267291463506,
+        "jackknife_32_error": 0.006542707207710813,
+        "z": 1.3938064171228886
+      },
+      {
+        "quantile": 0.75,
+        "difference": 0.020718955022922092,
+        "jackknife_32_error": 0.006748134444014038,
+        "z": 3.0703233900890834
+      },
+      {
+        "quantile": 0.9,
+        "difference": 0.0264019752047967,
+        "jackknife_32_error": 0.009116205090649313,
+        "z": 2.8961585377097068
+      },
+      {
+        "quantile": 0.95,
+        "difference": 0.024943579086197598,
+        "jackknife_32_error": 0.009718601962919123,
+        "z": 2.566580993991592
+      }
+    ],
+    "k_resolved_breakdown": {
+      "available": false,
+      "why": "the retained record stores l_up, l_dn, l_up_dn, l_single, sign and the seeds; it does not store k_up or k_dn, and k is not recoverable from a length in (0, beta).  The mean orders (order_up 6.981, order_dn 6.9216) are in the record but only as chain means, so they cannot be disaggregated.",
+      "remedy": "retain k_up/k_dn in the chain record (one int64 per measurement) or save the Chain object itself; a re-run is not required by this section because the sector-pair decomposition already places the offset, but no k-resolved claim can be made from this data.",
+      "is_a_missing_instrument": true
+    },
+    "reading": "the offset is a shift of the partial sectors, not a k = 0 counting fluctuation: the k = 0 measurements supply only a few percent of it.  Within partial/partial it is carried by the body of the distribution rather than by measurements whose length is near the empty threshold, so the refined version of the rare-event story is not available either.",
+    "pass": true,
+    "criterion": "the sector-pair decomposition must sum to <d> exactly, and the fraction carried by the k = 0 measurements must be reported rather than assumed"
+  },
+  "S5_mixing": {
+    "between_chain": {
+      "means": [
+        0.02203577360163977,
+        0.00909635579334261,
+        0.01872190304205366,
+        0.0015270959887722425
+      ],
+      "errors": [
+        0.011184331881057854,
+        0.014784743812435589,
+        0.01293314955686891,
+        0.014247611079963885
+      ],
+      "chi2": 1.522770603990808,
+      "dof": 3,
+      "ratio": 0.5075902013302693,
+      "p": 0.6770249464240339
+    },
+    "split_half": [
+      {
+        "chain": 0,
+        "first_half": 0.006713351335514064,
+        "second_half": 0.03735819586776548,
+        "first_half_error": 0.01755668707743174,
+        "second_half_error": 0.013322720371766659,
+        "difference": -0.030644844532251417,
+        "z": -1.3904616088012096
+      },
+      {
+        "chain": 1,
+        "first_half": 0.004339517930031565,
+        "second_half": 0.013853193656653655,
+        "first_half_error": 0.020979333196868396,
+        "second_half_error": 0.021455776132106138,
+        "difference": -0.00951367572662209,
+        "z": -0.31703750777765666
+      },
+      {
+        "chain": 2,
+        "first_half": 0.0055787452790877715,
+        "second_half": 0.03186506080501955,
+        "first_half_error": 0.0198849718033743,
+        "second_half_error": 0.016520386226844486,
+        "difference": -0.026286315525931782,
+        "z": -1.0167929538214573
+      },
+      {
+        "chain": 3,
+        "first_half": 0.010799452093764863,
+        "second_half": -0.007745260116220378,
+        "first_half_error": 0.02233999494271932,
+        "second_half_error": 0.018124698335034325,
+        "difference": 0.018544712209985242,
+        "z": 0.6446367907973579
+      }
+    ],
+    "split_half_zs": [
+      -1.3904616088012096,
+      -0.31703750777765666,
+      -1.0167929538214573,
+      0.6446367907973579
+    ],
+    "worst_split_half_z": 1.3904616088012096,
+    "split_half_consistent": true,
+    "tau_int_ordering": {
+      "n_up": 7.602602932193718,
+      "n_dn": 7.818638721694431,
+      "d": 9.026796912167876,
+      "n_eff_d": 1772.5002739822844,
+      "reading": "tau_int(d) exceeds both components, so the difference series is the slowest of the three; an error formed from the components cannot see this"
+    },
+    "pass": true,
+    "criterion": "the four chain means must be consistent at the 5 % level (chi2 p > 0.05) and no chain's two halves may differ by more than 3 sigma"
+  },
+  "S6_exposure_to_resolve": {
+    "sigma_used": 0.006068978746780561,
+    "observed_gap": 0.01284528210645207,
+    "exposure_multiplier_needed": 3.571609114950133,
+    "measurements_needed": 114291.49167840426,
+    "measurements_now": 32000,
+    "sweeps_needed_approx": 228582.98335680852,
+    "single_worker_seconds": 4553.6161322096395,
+    "wall_seconds_at_current_worker_count": 4553.6161322096395,
+    "note": "the same exposure bounds |<d>| below the currently observed value at 4 sigma if the true offset is zero, so this is the price of an answer rather than the price of a confirmation"
+  },
+  "S7_classification": {
+    "reported_significance_is_reproducible": {
+      "recomputed_z_with_the_recorded_route": 3.3268701028336953,
+      "recorded_z": 3.326870102833699,
+      "verdict": "the recorded arithmetic reproduces exactly"
+    },
+    "statistical_fluctuation": {
+      "supported": true,
+      "z_on_every_covariance_aware_route": {
+        "jackknife_32": 2.6137319406193082,
+        "jackknife_min_on_ladder": 2.6137319406193082,
+        "jackknife_max_on_ladder": 1.9347144916349148,
+        "blocking_plateau": 2.116547551474977,
+        "tau_int": 1.9620844746607276,
+        "between_chain": 2.7534969767752093
+      },
+      "reading": "on the best-supported route (blocking plateau, flat over [64, 1024]) the offset is 2.12 sigma; on the most conservative route (tau_int) it is 1.96.  Both are below the 4 sigma the criterion asks for and one of them is below 2.  So 'a fluctuation' is consistent with the data -- but 'consistent with' is all it is: at ~2 sigma the data do not establish the offset and they do not exclude it."
+    },
+    "underestimated_uncertainty": {
+      "supported": true,
+      "established": true,
+      "decomposition": {
+        "recorded_sigma": 0.0038610711297417263,
+        "paired_sigma_jackknife_32": 0.004914536914374034,
+        "paired_sigma_blocking_plateau": 0.006068978746780561,
+        "z_on_the_records_own_estimator": 2.6137319406193082,
+        "inflation_on_the_records_own_estimator": 1.272842884586479,
+        "inflation_on_the_plateau": 1.571838109904628,
+        "part_a_covariance_estimator_free": 1.2465931584628853,
+        "part_b_sqrt_of_the_tau_ratio": 1.0896466335253308,
+        "part_c_residual_of_the_hypot_form": 0.9370534815980612,
+        "route_factor_plateau_over_jackknife_32": 1.2349034817563413,
+        "reading": "parts (a), (b) and (c) multiply to the inflation on the record's own estimator, 1.273, which is the whole of the gap between 3.33 and 2.61 sigma.  Part (a) is exact and involves no error estimator at all: it is the ratio of the per-measurement sd of the difference to the hypot of the two per-measurement sds, and it exceeds 1 precisely because rho < 0.  Part (b) is the square root of the measured tau_int ratio, which is what enters an error, and it exceeds 1 because the difference decorrelates more slowly than either occupation.  Part (c) is a small residual of the hypot *form* -- hypot(sigma_up, sigma_dn) is not quite the same functional of tau and Var as the paired route is -- and it is below 1.  The route factor then takes the record's own estimator (jackknife-32) to the plateau, and it is reported separately because it is a choice rather than a property: discounting it entirely still leaves 2.61 sigma."
+      },
+      "reading": "the recorded sigma is hypot(sigma_up, sigma_dn) formed from 32-bin jackknife errors.  It assumes the two occupations are independent when rho = -0.5544, and it ignores that the difference series has a longer correlation time than either occupation.  Those two effects inflate the paired error by the factor 1.2728, which is the whole of the gap between the reported 3.33 sigma and the 2.61 sigma that the record's own estimator gives once the pairing is respected.  This is a defect of the reported *uncertainty*, not of the sampler, and it is the one finding here that is established rather than suggested."
+    },
+    "inadequate_mixing": {
+      "supported": false,
+      "evidence": {
+        "chi2_over_chains": {
+          "means": [
+            0.02203577360163977,
+            0.00909635579334261,
+            0.01872190304205366,
+            0.0015270959887722425
+          ],
+          "errors": [
+            0.011184331881057854,
+            0.014784743812435589,
+            0.01293314955686891,
+            0.014247611079963885
+          ],
+          "chi2": 1.522770603990808,
+          "dof": 3,
+          "ratio": 0.5075902013302693,
+          "p": 0.6770249464240339
+        },
+        "split_half": [
+          -1.3904616088012096,
+          -0.31703750777765666,
+          -1.0167929538214573,
+          0.6446367907973579
+        ],
+        "tau_int_ordering": {
+          "n_up": 7.602602932193718,
+          "n_dn": 7.818638721694431,
+          "d": 9.026796912167876,
+          "n_eff_d": 1772.5002739822844,
+          "reading": "tau_int(d) exceeds both components, so the difference series is the slowest of the three; an error formed from the components cannot see this"
+        }
+      },
+      "reading": "the four chains agree with each other better than their individual errors predict (chi2/ndf = 0.508, p = 0.677) and no chain drifts across its own halves, so there is no evidence that the offset is a mixing artefact.  But the difference series decorrelates more slowly than either component, which is why the paired error is larger -- that is a property of the observable, not a failure of the chains."
+    },
+    "genuine_sampler_defect": {
+      "supported": false,
+      "excluded_by_structure": true,
+      "evidence": {
+        "S1": true,
+        "kernel_identity": true,
+        "S2": {
+          "step_signature": "step(config, spin, rng) reaches the spin only through config.spin(spin) and config.with_spin(spin, ...)",
+          "acceptance_stream": "one shared 'accept' stream for both spins (src/sampler.py:_do)",
+          "rng_streams": "per-spin streams spawned from one SeedSequence; same kernel for both",
+          "verdict": "no spin-dependent branch exists in the move set or the sampler"
+        },
+        "largest_move_rate_asymmetry_z": 1.0946697280796638
+      },
+      "reading": "the target density is exactly spin-symmetric at this point and no spin-dependent branch exists in the move set, so a nonzero limit would require a mechanism; none is present in the code and none is needed to explain the data.  This is an argument about the absence of a mechanism, not a measurement that excludes a 0.0128 offset -- the exposure in S6 is what would exclude it."
+    },
+    "other_observables_agreeing": {
+      "used_as_exoneration": false,
+      "why_not": "D_occ and M_loc^2 are functions of the spin-*summed* occupations (M_loc^2 = n_up + n_dn - 2 D_occ) and of the model at its symmetric point, so under the exact Z2 symmetry their first-order sensitivity to an antisymmetric perturbation n_up -> n_up + eps, n_dn -> n_dn - eps is zero. Their agreement therefore carries no information about the offset at all, in either direction, and is not used here."
+    },
+    "verdict": "SPLIT, and the split is the finding.  The *reported significance* is falsified: the same gap with a covariance-aware error is 2.0-2.6 sigma, not 3.33, because the two occupations are anti-correlated and the difference series is the slowest of the three.  The *offset itself* is INCONCLUSIVE at this exposure -- not established and not excluded.  It is not a mixing artefact and there is no structural mechanism for it, but the data cannot separate a 2 sigma fluctuation from a real 0.0128 effect."
+  },
+  "gates": {
+    "S1_exact_spin_symmetry": true,
+    "S2_dynamic_symmetry": true,
+    "S3_paired_estimator": true,
+    "S4_where_the_offset_lives": true,
+    "S5_mixing": true
+  },
+  "all_gates_pass": true,
+  "criterion_for_section_6": {
+    "G7f_spin_symmetry_paired": {
+      "criterion": "|<n_up> - <n_dn>| < 4 * sigma_paired, with sigma_paired the blocking-plateau standard error of the per-measurement difference d_i = n_up,i - n_dn,i; and the four chain means consistent with each other (chi2 p > 0.05).  The tau_int route is reported alongside and must also be below the threshold.",
+      "sigma_routes_at_P7_A1_exposure": {
+        "jackknife_32": 2.6137319406193082,
+        "jackknife_min_on_ladder": 2.6137319406193082,
+        "jackknife_max_on_ladder": 1.9347144916349148,
+        "blocking_plateau": 2.116547551474977,
+        "tau_int": 1.9620844746607276,
+        "between_chain": 2.7534969767752093
+      },
+      "replication_clause": "the smoke run's own <d> is a *replication* of the P7-A1 value: it is an independent set of chains at new seeds, so its <d> must be reported jointly with P7-A1's and the combined significance quoted.  Reproducing the offset at a second set of seeds is evidence for it; failing to reproduce it is evidence against.  Neither outcome may be used to relax the threshold.",
+      "P7_A1_value_to_replicate": 0.01284528210645207,
+      "P7_A1_paired_sigma": 0.006068978746780561,
+      "z_routes_at_P7_A1_exposure": {
+        "jackknife_32": 2.6137319406193082,
+        "jackknife_min_on_ladder": 2.6137319406193082,
+        "jackknife_max_on_ladder": 1.9347144916349148,
+        "blocking_plateau": 2.116547551474977,
+        "tau_int": 1.9620844746607276,
+        "between_chain": 2.7534969767752093
+      },
+      "route_values_are": "z = <d> / sigma_route, per route; the standard error for the blocking-plateau route is P7_A1_paired_sigma",
+      "key_correction": {
+        "old_key": "sigma_routes_at_P7_A1_exposure",
+        "correct_key": "z_routes_at_P7_A1_exposure",
+        "why": "the old name said sigma; the values are z.  A reader taking 2.116547551474977 for a standard error would be wrong by a factor of ~350 (the sigma is 0.006068978746780561).",
+        "values_unchanged": true,
+        "old_key_retained": true,
+        "generator_fixed_in": "tools/p7a1r_spin_offset.py"
+      }
+    }
+  },
+  "record_corrections": [
+    {
+      "utc": "2026-10-13",
+      "kind": "key rename in criterion_for_section_6.G7f_spin_symmetry_paired",
+      "detail": "sigma_routes_at_P7_A1_exposure -> z_routes_at_P7_A1_exposure.  No number was changed; the old key is retained in place so the record shows what it said.",
+      "applied_before": "config/p7a1r_smoke.json was frozen and before any section 6 sampling"
+    }
+  ]
+}

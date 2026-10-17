@@ -1,0 +1,1795 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+\input{pisika.dat}
+\usepackage{amsmath, bm, booktabs, caption, dcolumn, fancyhdr, geometry, graphicx, hyperref, latexsym, natbib}
+%  Editorial staff will uncomment the next line
+% \input{staff.hed}
+\usepackage{float}
+\usepackage{xeCJK}
+\author{ A travelling snail}
+\title{ Introduction to Kondo effect }
+\begin{document}
+	\maketitle
+ \section{ Introduction}
+ In 1934,  W. J. de Haas, J. de Boer and G.J. van d¨en
+ Berg discovered that the resistance curve of impure gold
+ wires has a minimum at low temperatures.  Subsequent experiments revealed that resistivity minima occur in a wide range of dilute magnetic alloys and are closely associated with the presence of localized magnetic moments.(For details, please refer to Appendix  )In 1964,Jun Kondo provided a theoretical explanation for the   increase resistance  with decreasing temperature.
+ \begin{figure}[H]
+ 	\centering
+ 	\includegraphics[width=1.0\linewidth]{screenshot001}
+ \caption{
+ 	Resistivity minimum observed in the original 1934 experiment on gold.
+ 	The electrical resistivity of a metal generally contains contributions
+ 	from non-magnetic impurities, electron-electron scattering,
+ 	and electron-phonon scattering:
+ 	\(\rho(T)=\rho_{\mathrm{imp}}+aT^2+bT^5\).
+ }
+ 	\label{fig:screenshot001}
+ \end{figure}
+ 
+ \section{ Summary of theory}
+ \subsection{ Useful simplified Hamiltonian}
+  From experiments in Appendix 7.1 ,  the resistance minimum must be deduced from a simplified model for the system consisting of localized spins and conduction electrons, without introducing any specific assumptions. Also we shall stress two experimental followings：
+ 
+   
+  \begin{enumerate}
+  	\item \textbf{Weak concentration dependence of the minimum temperature.}
+  	
+  	Experiments show that the temperature at which the
+  	resistivity reaches its minimum approximately follows
+  	\begin{equation}
+  		\boxed{T_{\min}\propto c^{1/5}},
+  	\end{equation}
+  	where $c$ is the magnetic impurity concentration.
+  	
+  	Even in extremely dilute Cu--Fe alloys
+  	($c=5\times10^{-6}$), the minimum occurs at approximately
+  	$10\,\mathrm{K}$.
+  	
+  	This temperature is much higher than the characteristic
+  	energy scale of the exchange interaction between impurity
+  	spins. Therefore, the localized moments can be regarded
+  	as essentially uncorrelated in the temperature range
+  	around $T_{\min}$.This observation disfavors an explanation based on
+  	magnetic ordering or strong correlations between
+  	impurity spins.
+  	
+  	\item \textbf{Linear concentration dependence of the minimum depth.}
+  	
+  	The depth of the resistivity minimum in dilute alloys, defined as
+  	\begin{equation}
+  		\Delta\rho
+  		=\rho(T\approx0)-\rho(T_{\min}),
+  	\end{equation}
+  	is experimentally found to satisfy
+  	\begin{equation}
+  		\boxed{\Delta\rho\propto c}.
+  	\end{equation}
+  	
+  	This suggests that the anomalous resistivity arises
+  	from approximately independent contributions of
+  	individual magnetic impurities.
+  	
+  	 
+  	This behavior is consistent with independent impurity
+  	scattering, without requiring collective magnetic
+  	correlations.
+  \end{enumerate} 
+  
+  
+  These observations motivate a simplified description in
+  which localized impurity spins are treated as independent
+  and interact with conduction electrons through the
+  s-d exchange interaction:
+   
+ 
+  \begin{align}
+  	H=\sum_{k\sigma}^{}\epsilon_{k\sigma}c_{k\sigma}^{\dagger}c_{k\sigma}+ J\sum_{ks,k's'}c_{ks}^{\dagger}(S\cdot \sigma)_{ss'}c_{k's'}
+  \end{align}
+ It is also possible for us to derive s-d model from  a more general model:Anderson impurity model,which describes the spin coupling between conduction band and impurity in another form
+\begin{align}
+	H&=\sum_{k\sigma}^{}\epsilon_{k\sigma}c_{k\sigma}^{\dagger}c_{k\sigma}\\&+\sum_{k\sigma}V_k(d_{\sigma}^{\dagger}c_{k\sigma}+h.c.)\\&+\epsilon_{d}\sum_{\sigma}d_{k\sigma}^{\dagger}d_{k\sigma}+Ud_{\uparrow}^{\dagger}d_{\uparrow}d_{\downarrow}^{\dagger}d_{\downarrow}
+\end{align}
+\[
+\begin{cases}
+	\text{1st line: Conduction band}\\
+	\text{2nd line: Hybridization  }\\
+	\text{3rd line:  impurity energy level }\\
+\end{cases}
+\]
+ 
+  
+ 
+ \begin{figure}[H]
+ 	\centering
+ 	\includegraphics[width=1.0\linewidth]{screenshot002}
+ 	\caption[ ]{Anderson impurity model and Kondo model,selected from Yin zhong,'Quantum condensed matter physics'}
+ 	\label{fig:screenshot002}
+ \end{figure}
+  
+  
+  \subsection{Formation of Local Magnetic Moments}
+From the Anderson model Hamiltonian,we  find that the competitive mechanism between single-point Coulomb repulsion and s-d charge fluctuations determines the core physics of the Anderson model.for $\epsilon_d < 0<\epsilon_d+U$ due to Coulomb repulsion ,it is cost-efficient to put  one electron($\epsilon_d$) in impurity band (local magnetic moment) to lower the total energy.For  stronger s-d hybridization,it allows the impurity energy level  to be either empty or doubly occupied(someone calls it s-d charge fluctuating),which undermines local moment.From this, we can infer that the physical parameters determining the formation of the local magnetic moment are only the following three:The depth at which impurity levels are embedded into the Fermi level $-\epsilon_{d}$,Coulumb repulsion $U$ and hybridization strength $\Gamma=\pi \sum_k |V_k|^2 \delta (\omega-\omega_k)$(for finite bandwidth,  $\Gamma=\pi V^2/(2D)$ )
+  A central ingredient of the Kondo effect is the formation
+  of a localized magnetic moment. Within the single-impurity
+  Anderson model, local-moment formation is governed by the
+  competition between on-site Coulomb repulsion and
+  impurity--conduction-electron hybridization.
+  
+  In the atomic limit ($\Gamma=0$), the impurity has four
+  possible configurations:
+  $|0\rangle$, $|\uparrow\rangle$, $|\downarrow\rangle$,
+  and $|\uparrow\downarrow\rangle$, with corresponding
+  energies
+  \begin{equation}
+  	E_0=0,\qquad
+  	E_1=\epsilon_d,\qquad
+  	E_2=2\epsilon_d+U.
+  \end{equation}
+  When
+  \begin{equation}
+  	\boxed{-U<\epsilon_d<0,}
+  \end{equation}
+  the singly occupied configurations are energetically
+  favored, giving rise to a local spin-$1/2$ moment.
+  The Coulomb interaction suppresses double occupancy,
+  whereas hybridization allows virtual transitions
+  between singly occupied, empty, and doubly occupied
+  states. Increasing $\Gamma$ therefore enhances charge
+  fluctuations and gradually reduces the probability
+  of single occupancy.
+  
+  The relevant parameters are the impurity level
+  $\epsilon_d$, Coulomb repulsion $U$, and hybridization
+  strength
+  \begin{equation}
+  	\Gamma(\omega)
+  	=
+  	\pi\sum_k |V_k|^2
+  	\delta(\omega-\epsilon_k).
+  \end{equation}
+  For a flat conduction band with half-bandwidth $D$
+  and momentum-independent hybridization $V$,
+  \begin{equation}
+  	\Gamma=\frac{\pi V^2}{2D},
+  	\qquad |\omega|<D.
+  \end{equation}
+  
+  To investigate local-moment formation, we compare
+  the Hartree--Fock (HF) approximation with numerical
+  renormalization group (NRG) calculations.
+  
+  Within HF theory, the interaction is replaced by
+  a self-consistent spin-dependent potential,
+  \begin{equation}
+  	\tilde{\epsilon}_{d\sigma}
+  	=
+  	\epsilon_d+U\langle n_{d,-\sigma}\rangle.
+  \end{equation}
+  The resulting spontaneous magnetization is
+  \begin{equation}
+  	m_{\mathrm{HF}}
+  	=
+  	|\langle n_{d\uparrow}\rangle
+  	-\langle n_{d\downarrow}\rangle|.
+  \end{equation}
+  As shown in Fig.~\ref{fig:weixin-image202610150904334597},
+  HF predicts a spin-polarized region at weak
+  hybridization, particularly near particle--hole
+  symmetry. Increasing $\Gamma$ suppresses the
+  mean-field magnetic solution.
+  
+  However, the HF boundary represents spontaneous
+  spin-symmetry breaking within the mean-field
+  approximation, rather than a genuine magnetic
+  phase transition of the Anderson impurity.
+  
+  \begin{figure}[H]
+  	\centering
+  	\includegraphics[width=1.0\linewidth]
+  	{"Weixin Image_20261015090433_459_7"}
+  	\caption{Hartree--Fock spontaneous magnetization
+  		in the single-impurity Anderson model.
+  		The color scale represents
+  		$m_{\mathrm{HF}}=
+  		|\langle n_{d\uparrow}\rangle-
+  		\langle n_{d\downarrow}\rangle|$.
+  		The spin-polarized mean-field solution is favored
+  		at weak hybridization, while stronger hybridization
+  		restores spin symmetry within the HF approximation.}
+  	\label{fig:weixin-image202610150904334597}
+  \end{figure}
+  
+  A more accurate characterization of local-moment
+  formation is provided by the squared local-moment
+  amplitude,
+  \begin{equation}
+  	\begin{aligned}
+  		M_{\mathrm{loc}}^2
+  		&=
+  		\left\langle
+  		(n_{d\uparrow}-n_{d\downarrow})^2
+  		\right\rangle\\
+  		&=
+  		2\langle n_d\rangle-\langle n_d^2\rangle\\
+  		&=
+  		P_{\mathrm{single}}.
+  	\end{aligned}
+  \end{equation}
+  Unlike the HF magnetization, this quantity measures
+  the instantaneous local spin fluctuations and is
+  equal to the single-occupancy probability.
+  
+  Figure~\ref{fig:weixin-image202610141534194557}
+  shows that the local moment remains substantial
+  over a broad range of hybridization strengths.
+  The maximum near $\epsilon_d=-U/2$ reflects
+  the suppression of charge fluctuations by
+  particle--hole symmetry, while increasing
+  hybridization gradually reduces
+  $P_{\mathrm{single}}$.
+  
+  \begin{figure}[H]
+  	\centering
+  	\includegraphics[width=1.0\linewidth]
+  	{"Weixin Image_20261014153419_455_7"}
+  	\caption{NRG local-moment amplitude in the
+  		single-impurity Anderson model at
+  		$D/U=10$ and $T/U=0.01$.
+  		The color scale represents
+  		$M_{\mathrm{loc}}^2=P_{\mathrm{single}}$.
+  		The local moment is enhanced near particle--hole
+  		symmetry and gradually reduced by increasing
+  		charge fluctuations.}
+  	\label{fig:weixin-image202610141534194557}
+  \end{figure}
+  
+  To distinguish instantaneous local moments from
+  their magnetic response, we also calculate the
+  static local spin susceptibility,
+  \begin{equation}
+  	\chi_{\mathrm{loc}}
+  	=
+  	-\left.
+  	\frac{\partial\langle S_z\rangle}
+  	{\partial B_1}
+  	\right|_{B_1=0},
+  \end{equation}
+  where the magnetic field is introduced through
+  $H_B=+B_1S_z$. Numerically, the susceptibility
+  is estimated using the symmetric finite-field
+  difference
+  \begin{equation}
+  	\chi_{\mathrm{loc}}^{(b)}
+  	=
+  	\frac{
+  		\langle S_z\rangle_{-b}
+  		-
+  		\langle S_z\rangle_{+b}
+  	}{2b}.
+  \end{equation}
+  
+  As shown in Fig.~\ref{fig:nrgchifromfields},
+  the weak-hybridization region approaches the
+  free-spin Curie response,
+  $\chi_{\mathrm{loc}}\simeq1/(4T)$.
+  With increasing hybridization, the susceptibility
+  is strongly suppressed by impurity--bath
+  correlations and enhanced charge fluctuations.
+  
+  \begin{figure}[H]
+  	\centering
+  	\includegraphics[width=1.0\linewidth]
+  	{NRG_chi_from_fields}
+  	\caption{Static local spin susceptibility
+  		calculated using NRG at $D/U=10$ and
+  		$T/U=0.01$, estimated from symmetric
+  		finite magnetic fields $B_1=\pm0.002$.
+  		The susceptibility approaches the Curie
+  		limit at weak hybridization and decreases
+  		as impurity--bath correlations become stronger.}
+  	\label{fig:nrgchifromfields}
+  \end{figure}
+  
+  The comparison between HF and NRG highlights an
+  essential distinction: the disappearance of
+  spontaneous mean-field magnetization does not imply
+  the absence of an instantaneous local moment.
+  Furthermore, the static susceptibility can be
+  strongly suppressed even when the single-occupancy
+  probability remains substantial. This separation
+  between local-moment formation and magnetic response
+  provides the basis for understanding Kondo screening
+  in the following sections.
+  
+  Physically, increasing the hybridization strength
+  $\Gamma$ enhances virtual charge fluctuations,
+  gradually reducing the single-occupancy probability.
+  Meanwhile, these virtual processes generate a stronger
+  antiferromagnetic exchange coupling between the impurity
+  and conduction electrons, leading to a higher Kondo
+  temperature $T_K$.
+   \begin{equation}
+  		k_B T_K\sim
+  		D_0\exp\left(-\frac{1}{2g_0}\right)
+  		=
+  		D_0\exp\left(-\frac{1}{2\rho_c J_K}\right).
+  \end{equation}
+  Since the phase diagrams are calculated at a fixed
+  temperature, increasing $\Gamma$ reduces the ratio
+  $T/T_K$. In the weak-hybridization regime
+  ($T\gg T_K$), the impurity behaves approximately
+  as a free local spin, exhibiting a Curie-like
+  susceptibility. As $T$ approaches or falls below
+  $T_K$, Kondo screening progressively suppresses
+  the static magnetic response, even though a
+  substantial instantaneous local moment may remain.
+  
+ 
+  
+  
+ \subsection{The Kondo Resistivity Minimum}
+ 
+ We consider the $s$--$d$ exchange model in the local-moment
+ regime, where the impurity is predominantly singly occupied.
+ Within the semiclassical Boltzmann approach, the impurity
+ contribution to the transport relaxation rate is
+ \begin{equation}
+ 	\frac{1}{\tau_{\mathrm{tr}}(\mathbf{k})}
+ 	=
+ 	\frac{2\pi}{\hbar}n_{\mathrm{imp}}
+ 	\sum_{\mathbf{k}'\sigma'}
+ 	\left|T_{\mathbf{k}'\sigma',\mathbf{k}\sigma}\right|^2
+ 	(1-\cos\theta_{\mathbf{k}\mathbf{k}'})
+ 	\delta(\epsilon_{\mathbf{k}}-\epsilon_{\mathbf{k}'}),
+ \end{equation}
+ where $n_{\mathrm{imp}}$ is the impurity concentration,
+ $\theta_{\mathbf{k}\mathbf{k}'}$ is the scattering angle,
+ and $T_{\mathbf{k}'\sigma',\mathbf{k}\sigma}$ denotes
+ the scattering $T$-matrix element.
+ 
+ The $T$-matrix is expanded perturbatively in the
+ exchange interaction $V=J_K\mathbf{S}_d\cdot\mathbf{s}(0)$:
+ \begin{equation}
+ 	T
+ 	=V+VG_0V+VG_0VG_0V+\cdots,
+ \end{equation}
+ where $G_0=(E-H_0+i0^+)^{-1}$ is the unperturbed
+ resolvent. The leading scattering rate is of order
+ $J_K^2$, whereas interference between the first-
+ and second-order scattering amplitudes produces
+ an order-$J_K^3$ correction. The latter contains
+ a logarithmic temperature dependence arising from
+ virtual spin-exchange processes near the Fermi surface.
+ 
+ The corresponding second-order scattering processes
+ are illustrated in Fig.~\ref{fig:diagram}.
+ 
+ \begin{figure}[H]
+ 	\centering
+ 	\includegraphics[width=0.95\linewidth]{diagram}
+ 	\caption{Schematic perturbative scattering processes
+ 		contributing to the exchange $T$-matrix.}
+ 	\label{fig:diagram}
+ \end{figure}
+ 
+ For antiferromagnetic exchange ($J_K>0$), the
+ leading-logarithmic impurity resistivity takes the form
+ \begin{equation}
+ 	\rho_K(T)
+ 	\simeq
+ 	A J_K^2
+ 	+B J_K^3
+ 	\ln\left(\frac{D}{k_BT}\right),
+ \end{equation}
+ where $A$ and $B$ are positive coefficients determined
+ by the conduction-band structure and impurity
+ concentration. The logarithmic term reflects the
+ enhancement of the effective antiferromagnetic
+ exchange as the energy scale is reduced.
+ 
+ Including the low-temperature electron--phonon
+ contribution, described by the Bloch--Gr\"uneisen
+ $T^5$ law, gives
+ \begin{equation}
+ 	\boxed{
+ 		\rho(T)
+ 		\simeq
+ 		\rho_0
+ 		+B J_K^3\ln\left(\frac{D}{k_BT}\right)
+ 		+aT^5,
+ 	}
+ \end{equation}
+ where $\rho_0$ includes the temperature-independent
+ residual resistivity and the leading exchange-scattering
+ contribution.
+ 
+ The phonon contribution decreases upon cooling,
+ whereas the Kondo contribution increases
+ logarithmically. Their competition produces a
+ resistivity minimum, as illustrated in
+ Fig.~\ref{fig:03resistanceminimum}. Within this
+ approximation, the minimum occurs when
+ \begin{equation}
+ 	\frac{d\rho}{dT}
+ 	=
+ 	-\frac{BJ_K^3}{T}+5aT^4=0,
+ \end{equation}
+ yielding
+ \begin{equation}
+ 	\boxed{
+ 		T_{\min}
+ 		=
+ 		\left(\frac{BJ_K^3}{5a}\right)^{1/5}.
+ 	}
+ \end{equation}
+ 
+ \begin{figure}[H]
+ 	\centering
+ 	\includegraphics[width=0.95\linewidth]
+ 	{03_resistance_minimum}
+ 	\caption{Schematic temperature dependence of the
+ 		resistivity, illustrating the competition between
+ 		electron--phonon scattering and the logarithmic
+ 		Kondo contribution.}
+ 	\label{fig:03resistanceminimum}
+ \end{figure}
+ 
+ The logarithmic approximation is valid only in the
+ weak-coupling regime, $T\gg T_K$. At temperatures
+ approaching the Kondo scale, higher-order correlations
+ become important, and the resistivity eventually
+ saturates toward the strong-coupling limit rather
+ than diverging.
+ 
+ 
+  
+  
+ 
+  
+  \subsection{Kondo Physics in the Strong-Coupling Limit}
+  
+  As the hybridization strength increases, the effective
+  antiferromagnetic exchange coupling is enhanced, leading
+  to an increase in the Kondo temperature. Consequently,
+  the impurity gradually crosses over from the free
+  local-moment regime to the Kondo-screened regime.
+  At temperatures well below $T_K$, the impurity spin
+  is dynamically screened by conduction electrons,
+  forming a many-body singlet ground state. Although
+  instantaneous local spin fluctuations may persist,
+  the low-energy behavior is governed by a local
+  Fermi-liquid fixed point.
+  
+  One characteristic of this regime is the saturation
+  of the local spin susceptibility. Unlike the Curie
+  law of a free spin, the susceptibility approaches
+  a finite value as $T\rightarrow 0$, with a leading
+  quadratic temperature correction,
+  \begin{equation}
+  	\boxed{
+  		\chi_{\mathrm{loc}}(T)
+  		=
+  		\chi_{\mathrm{loc}}(0)-aT^2+O(T^4).
+  	}
+  \end{equation}
+  As shown in Fig.~\ref{fig:chit2allpoints}, the lowest
+  four NRG data points exhibit an approximately linear
+  dependence on $T^2$, consistent with the expected
+  Fermi-liquid behavior. Deviations at higher
+  temperatures indicate the limited validity of the
+  asymptotic low-temperature expansion.
+  
+  \begin{figure}[H]
+  	\centering
+  	\includegraphics[width=1.0\linewidth]
+  	{chi_T2_all_points}
+  	\caption{Low-temperature local spin susceptibility
+  		and quadratic Fermi-liquid fit in the
+  		particle--hole-symmetric Anderson model.
+  		NRG calculations are performed at
+  		$U=1$, $D=10$, $\Gamma=0.20$, and
+  		$\epsilon_d=-0.5$.
+  		The lowest four temperature points are fitted
+  		to $\chi_{\mathrm{loc}}(T)=\chi_0-aT^2$,
+  		yielding $R^2=0.99995$.}
+  	\label{fig:chit2allpoints}
+  \end{figure}
+  
+  The strong-coupling regime is also characterized
+  by an enhancement of the impurity contribution
+  to the electrical resistivity. As the temperature
+  decreases toward $T_K$, the effective exchange
+  scattering becomes increasingly strong.
+  However, the logarithmic increase predicted
+  by weak-coupling perturbation theory cannot
+  continue indefinitely.
+  
+  At $T\ll T_K$, the screened impurity acts as
+  a resonant scattering center. In the
+  particle--hole-symmetric, single-channel case,
+  the conduction-electron scattering phase shift
+  approaches $\delta(0)=\pi/2$, corresponding
+  to the unitary scattering limit.
+  Consequently, the impurity resistivity saturates
+  at a finite maximum value rather than diverging.
+  The leading low-temperature correction is quadratic,
+  \begin{equation}
+  	\boxed{
+  		\rho_K(T)
+  		=
+  		\rho_K(0)
+  		\left[
+  		1-c_\rho
+  		\left(\frac{T}{T_K}\right)^2
+  		+O(T^4)
+  		\right],
+  	}
+  \end{equation}
+  where $c_\rho>0$ depends on the convention used
+  to define $T_K$. This behavior is illustrated
+  in Fig.~\ref{fig:02kondoresistivity}.
+  
+  \begin{figure}[H]
+  	\centering
+  	\includegraphics[width=1.0\linewidth]
+  	{02_kondo_resistivity}
+  	\caption{Normalized impurity resistivity as a
+  		function of temperature, illustrating the
+  		crossover from weak-coupling Kondo scattering
+  		to the low-temperature unitary limit.}
+  	\label{fig:02kondoresistivity}
+  \end{figure}
+  
+  The same strong-coupling physics is reflected
+  in the impurity spectral function,
+  \begin{equation}
+  	A_d(\omega)
+  	=
+  	-\frac{1}{\pi}
+  	\operatorname{Im}G_d^R(\omega).
+  \end{equation}
+  As shown in Fig.~\ref{fig:01kondospectra},
+  the spectral function exhibits two broad
+  Hubbard features associated with impurity
+  charge excitations, located approximately
+  at $\omega=\epsilon_d$ and
+  $\omega=\epsilon_d+U$.
+  
+  Upon cooling below the Kondo scale,
+  a narrow many-body resonance develops
+  near the Fermi energy.   The resonance is centered at
+  $\omega=0$(antiferromagenetic regime:swapping the spins of impurities and conduction band electrons can require almost no net  excitation energy), and its characteristic width
+  is of the order of $k_BT_K$.
+  This Kondo resonance reflects the formation
+  of coherent low-energy quasiparticle
+  excitations associated with the screened
+  impurity.
+  
+  \begin{figure}[H]
+  	\centering
+  	\includegraphics[width=1.0\linewidth]
+  	{01_kondo_spectra}
+  	\caption{Temperature evolution of the impurity
+  		spectral function in the Anderson model.
+  		The lower and upper Hubbard features correspond
+  		approximately to electron-removal and
+  		electron-addition excitations, respectively.
+  		A narrow Kondo resonance emerges near the
+  		Fermi energy as the temperature decreases,
+  		with a characteristic width controlled
+  		by the Kondo energy scale.}
+  	\label{fig:01kondospectra}
+  \end{figure}
+  
+  Thus, the finite low-temperature susceptibility,
+  the saturation of the impurity resistivity,
+  and the emergence of the Kondo resonance
+  represent complementary manifestations
+  of the same strong-coupling Fermi-liquid
+  fixed point. The impurity remains strongly
+  correlated with the conduction electrons,
+  while its low-energy excitations are
+  described by coherent quasiparticle
+  scattering rather than a free local moment.
+  
+  
+ \section{ A powerful numerical method： NRG}
+ The last question regarding Kondo physics is: Why is the local magnetic moment on the impurity quenched and then condensed to the ground state of the spin singlet at zero temperature?
+ 
+ 
+ In Wilson's NRG approach, the Kondo impurity system is first
+ mapped onto a one-dimensional fermionic chain, known as the
+ Wilson chain:
+ 
+ \begin{equation}
+ 	\begin{aligned}
+ 		\hat{H} ={}&
+ 		2J\hat{\mathbf{S}}\cdot
+ 		\sum_{\alpha,\beta}
+ 		\hat{c}_{0\alpha}^{\dagger}
+ 		\frac{\boldsymbol{\sigma}_{\alpha\beta}}{2}
+ 		\hat{c}_{0\beta}
+ 		\\
+ 		&+
+ 		\sum_{n,\sigma}
+ 		\epsilon_n
+ 		\hat{c}_{n\sigma}^{\dagger}
+ 		\hat{c}_{n\sigma}
+ 		\\
+ 		&+
+ 		\sum_{n,\sigma}
+ 		\gamma_n
+ 		\left(
+ 		\hat{c}_{n\sigma}^{\dagger}
+ 		\hat{c}_{n+1,\sigma}
+ 		+
+ 		\hat{c}_{n+1,\sigma}^{\dagger}
+ 		\hat{c}_{n\sigma}
+ 		\right).
+ 	\end{aligned}
+ 	\label{eq:wilson_chain}
+ \end{equation}
+ 
+ Here, the effective on-site energy $\epsilon_n$ can be chosen
+ to vanish for a particle-hole symmetric conduction band,
+ while the hopping amplitude asymptotically takes the form
+ 
+ \begin{equation}
+ 	\gamma_n \simeq
+ 	\frac{D(1+\Lambda^{-1})}{2\Lambda^{n/2}},
+ 	\qquad \Lambda>1.
+ \end{equation}
+ 
+  
+ 
+ 
+ 
+ As we know, investigating the low-energy properties of the
+ Kondo impurity model requires a sufficiently large $n$.
+ Since the dimension of the many-body Hilbert space grows
+ exponentially with the number of sites, direct diagonalization
+ quickly becomes computationally impractical.To overcome this difficulty, Wilson introduced an iterative
+ procedure in which the chain length is increased step by step,
+ while high-energy many-body states are systematically discarded.
+ This procedure embodies the central idea of the
+ renormalization group: increasing $n$ corresponds to
+ progressively probing lower energy scales.
+ 
+ \begin{figure} [H]
+ 	\centering
+ 	\includegraphics[width=1.0\linewidth]{screenshot005}
+ 	\caption[ ]{Wilson's idea of numerical renormalization group.As illustrated by the Wilson chain, the impurity spin couples
+ 		directly only to the conduction electrons at the first site,
+ 		whereas the remaining conduction-electron degrees of freedom
+ 		are connected through nearest-neighbor hopping.}
+ 	\label{fig:screenshot005}
+ \end{figure}
+ 
+ 
+ In  the strong-coupling limit
+ $J\rightarrow\infty$, the impurity spin forms a local spin singlet
+ with the conduction-electron spin at the first Wilson site(Kondo singlet as ground state ).
+ The resulting singlet becomes effectively frozen at low
+ energies and decouples from the remaining conduction-electron
+ degrees of freedom, corresponding to a
+ strong-coupling Fermi-liquid fixed point in RG flow.
+  
+  
+  
+   All the pictures in this article  demonstrating    Kondo effect are plotted   with  open source progarm  ' nrgljubljana'  and   ' nrgljubljana interface'.
+ 
+  
+ 
+  
+ 
+ \section{Other  Experimental Evidence for Kondo effect }
+ \subsection{ Qunatum Dots}
+ Quantum dots are typically fabricated from  
+  2DEG in a GaAs/AlGaAs
+ heterostructure, where negatively biased metallic gates
+ confine electrons to a small region.
+ 
+ The barrier gates control the tunneling coupling
+ $\Gamma_{L,R}$ between the dot and the source/drain
+ electrodes, while the plunger gate shifts the discrete
+ energy levels and controls the electron occupation.
+ \begin{figure}[H]
+ 	\centering
+ 	\includegraphics[width=1.0\linewidth]{screenshot007}
+ 	\caption{a123 demonstrate one  of  8 possible virtual   process leading toAFM coupling when occupation is odd,resulting to spin-flipping component and increase of DOS near Fermi level  }
+ 	\label{fig:screenshot007}
+ \end{figure}
+ Due to Coulomb blockade(large U), the number of electrons in
+ the dot remains fixed  . For an odd electron occupation,
+ an unpaired electron typically produces a localized
+ spin $S=1/2$, analogous to a magnetic impurity in
+ the conventional Kondo model. Virtual tunneling
+ processes generate an effective antiferromagnetic
+ exchange interaction between this localized spin
+ and the conduction electrons in the leads.
+ 
+  
+ 
+ 
+  
+ 
+ \begin{figure}[H]
+ 	\centering
+ 	\includegraphics[width=1.0\linewidth]{screenshot008}
+ 	\caption{ The graph showing
+ 		the conductance (G) through a QD against varying gate voltage (Vgl)(as the plunger gate voltage controlling the number of electrons in QD) for a range of temperatures from 15mK (Black) to
+ 		800mK (Red). When T is getting colder,Kondo resonance with odd electrons strengthens conductance due to 2nd order virtual processes,while  weakening conductance in even cases since  $G \propto e^{-\frac{ \Delta}{k_B T}}$}
+ 	\label{fig:screenshot008}
+ \end{figure}
+ The Kondo effect produces a many-body resonance near
+ the Fermi energy, enhancing electron transmission
+ through the dot. Consequently, the conductance in
+ odd-occupation Coulomb blockade valleys increases
+ as the temperature decreases below the Kondo scale
+ $T_K$. In contrast, even-occupation valleys generally
+ exhibit decreasing conductance upon cooling due to
+ the absence of an unpaired spin.
+	 \subsection{ STM}
+	 STM spectroscopy relies on a measurement of the differential conductance dI/dV , which is proportional to
+	 the local density of states (LDOS). To acquire this, the
+	 conducting tip of the STM is held at a constant distance
+	 from a sample surface. And the dip in dI/dV curve when    the needle tip is within 10A˚ from impurity can be explained as Kondo resononce.  These curves are not symmetric for bias voltage as Fano  lineshape,since there are two available scattering pathways  for electrons coming from STM tip: one into impurity states or screening electron cloud.The lineshape can be  dip or peak determined by factor $q \propto \frac{ t_f}{t_c}$
+	 
+	 \begin{figure}[H]
+	 	\centering
+	 	\includegraphics[width=1.0\linewidth]{screenshot006}
+	 	\caption{A plot of the dI/dV spectra as a function of bias
+	 		voltage at various distances from a Co impurity on a Au substrate. The Kondo resonance can be seen centered around 0V
+	 		(corresponding to Ef ) within ≈ 10A˚ of the impurity.
+	 	}
+	 	\label{fig:screenshot006}
+	 \end{figure}
+	 
+	 \begin{figure}[H]
+	 	\centering
+	 	\includegraphics[width=0.9\linewidth]{fano}
+	 	\caption{
+	 		Illustration of the Fano line shape for different
+	 		values of the asymmetry parameter $q$.
+	 		For $q \gg 1$, tunneling into the magnetic impurity
+	 		dominates, producing a Lorentzian-like resonance
+	 		peak associated with the impurity spectral function
+	 		$A_f$.
+	 		For $q \ll 1$, tunneling into the conduction band
+	 		dominates. Since part of the spectral weight
+	 		is transferred to the impurity states, a dip structure
+	 		appears, corresponding to a reduction in the density of states.
+	 	}
+	 	\label{fig:fano}
+	 \end{figure}
+	 
+ 
+ 
+ \section{Conclusion}
+ 
+ The Kondo effect illustrates how a localized magnetic
+ moment can give rise to nontrivial many-body behavior
+ through its interaction with conduction electrons.
+ Within the Anderson model, the competition between
+ Coulomb repulsion and hybridization determines the
+ formation of a local moment, while virtual charge
+ fluctuations generate an effective antiferromagnetic
+ exchange interaction.
+ 
+ At high temperatures ($T\gg T_K$), the impurity
+ behaves approximately as a free spin-$1/2$,
+ exhibiting Curie-like susceptibility,
+ $\chi_{\mathrm{loc}}\sim 1/T$.
+ As the temperature decreases, the effective
+ antiferromagnetic exchange grows under
+ renormalization, producing logarithmic corrections
+ to electron scattering and the characteristic
+ Kondo resistivity minimum.
+ 
+ Below the Kondo temperature ($T\ll T_K$), the
+ impurity spin becomes collectively screened
+ by conduction electrons, forming a many-body
+ singlet ground state. The system approaches a
+ local Fermi-liquid fixed point, characterized
+ by a finite magnetic susceptibility,
+ $\chi_{\mathrm{loc}}(0)\sim 1/T_K$, and quadratic
+ low-temperature corrections. Meanwhile, the
+ screened impurity remains a strong resonant
+ scatterer, with the impurity resistivity
+ approaching the unitary limit and a narrow
+ Kondo resonance emerging near the Fermi energy.
+ 
+ These regimes are schematically summarized
+ in Figs.~\ref{fig:04}--\ref{fig:cute-kondo}.
+ The NRG results further demonstrate that
+ instantaneous local spin fluctuations may
+ persist even when the static magnetic response
+ is strongly suppressed, highlighting the
+ distinction between local-moment formation
+ and Kondo screening.
+ 
+ \begin{figure}[H]
+ 	\centering
+ 	\includegraphics[width=1.0\linewidth]{04}
+ 	\caption{Schematic illustration of the evolution
+ 		from a weakly coupled local moment to the
+ 		Kondo-screened regime.
+ 		Adapted from
+ 		\url{https://www.youtube.com/watch?v=_BQKDtUAFEE&t=3585s}.}
+ 	\label{fig:04}
+ \end{figure}
+ 
+ \begin{figure}[H]
+ 	\centering
+ 	\includegraphics[width=1.0\linewidth]{regime}
+ 	\caption{Schematic temperature regimes of the
+ 		Kondo problem: the high-temperature local-moment
+ 		regime, the crossover near $T_K$, and the
+ 		low-temperature strong-coupling Fermi-liquid
+ 		regime. The one-loop scaling estimate is
+ 		$k_BT_K\sim D_0
+ 		\exp[-1/(2\rho_cJ_K)]$.}
+ 	\label{fig:screenshot009}
+ \end{figure}
+ 
+ \begin{figure}[H]
+ 	\centering
+ 	\includegraphics[width=1.0\linewidth]{"cute Kondo"}
+ 	\caption{Illustrative representation of the
+ 		competition between thermal fluctuations,
+ 		electron--phonon scattering, and
+ 		Kondo screening at different temperatures.可愛い Kondo effect!}
+ 	\label{fig:cute-kondo}
+ \end{figure}
+ 
+ \section{ Questions above the effect}
+ \subsection{ what if impurity density continues to increase}
+ the depth of minimum is roughly proportional to c.But the relative depth is independent of c	 
+\section{ Appendix}
+\subsection{  Evidence about local magnetic moment }
+The evidence of localized moments is found from the measurements of susceptibility.
+
+ 
+
+Magnetic susceptibility provides an experimental method for
+identifying localized magnetic moments in metals. The key
+distinction lies in the different temperature dependences of
+Curie paramagnetism and Pauli paramagnetism.
+
+\paragraph{Curie Paramagnetism.}
+
+Consider a system of $N$ independent localized spins with
+$S=1/2$in an external magnetic field $B$ 
+ 
+
+The partition function for a single spin is
+\begin{equation}
+	Z=e^{\beta\mu_B B}+e^{-\beta\mu_B B}
+	=2\cosh(\beta\mu_B B),
+\end{equation}
+ 
+
+The average magnetic moment is
+\begin{equation}
+	\langle\mu_z\rangle
+	=\frac{1}{\beta}\frac{\partial\ln Z}{\partial B}
+	=\mu_B\tanh\left(\frac{\mu_B B}{k_BT}\right).
+\end{equation}
+
+In the weak-field limit, $\mu_B B\ll k_BT$,
+\begin{equation}
+	\langle\mu_z\rangle
+	\approx\frac{\mu_B^2 B}{k_BT}.
+\end{equation}
+
+Therefore, the magnetization per unit volume is
+\begin{equation}
+	M=n_{\mathrm{imp}}\langle\mu_z\rangle,
+\end{equation}
+where $n_{\mathrm{imp}}$ is the density of localized moments.
+
+Using $B\simeq\mu_0H$, we obtain Curie's law:
+\begin{equation}
+	\boxed{
+		\chi_{\mathrm{Curie}}
+		=\frac{\partial M}{\partial H}
+		=\frac{\mu_0 n_{\mathrm{imp}}\mu_B^2}{k_BT}
+		=\frac{C}{T}.
+	}
+\end{equation}
+
+Thus, the susceptibility of independent localized moments
+increases as $1/T$ when the temperature decreases.(for T=0.01 under nondimensional condition $\chi \approx \frac{ 1}{T}= 25$)
+
+\paragraph{Pauli Paramagnetism.}
+
+In contrast, conduction electrons obey Fermi--Dirac
+statistics. An external magnetic field splits the two
+spin bands:
+\begin{equation}
+	\epsilon_{k\uparrow,\downarrow}
+	=\epsilon_k\mp\mu_B B.
+\end{equation}
+
+Let $D_1(\epsilon)$ denote the density of states per
+unit volume for a single spin direction. The difference
+between spin-up and spin-down electron densities is
+\begin{equation}
+	n_\uparrow-n_\downarrow
+	=\int d\epsilon\,D_1(\epsilon)
+	\left[
+	f(\epsilon-\mu_B B)-f(\epsilon+\mu_B B)
+	\right],
+\end{equation}
+where $f(\epsilon)$ is the Fermi--Dirac distribution,
+with the chemical potential absorbed into its argument.
+
+For a weak magnetic field, expanding to first order gives
+\begin{equation}
+	n_\uparrow-n_\downarrow
+	\approx
+	2\mu_B B\int d\epsilon\,D_1(\epsilon)
+	\left(-\frac{\partial f}{\partial\epsilon}\right).
+\end{equation}
+
+At low temperatures,
+\begin{equation}
+	-\frac{\partial f}{\partial\epsilon}
+	\approx\delta(\epsilon-E_F).
+\end{equation}
+
+Consequently,
+\begin{equation}
+	n_\uparrow-n_\downarrow
+	=2\mu_B B D_1(E_F)
+	=\mu_B B D(E_F),
+\end{equation}
+where $D(E_F)=2D_1(E_F)$ includes both spin directions.
+
+The magnetization is therefore
+\begin{equation}
+	M=\mu_B(n_\uparrow-n_\downarrow)
+	=\mu_B^2 B D(E_F).
+\end{equation}
+
+Using $B\simeq\mu_0H$, we obtain
+\begin{equation}
+	\boxed{
+		\chi_{\mathrm{Pauli}}
+		=\mu_0\mu_B^2D(E_F).
+	}
+\end{equation}
+
+Unlike Curie paramagnetism, Pauli susceptibility is
+approximately temperature-independent because only
+electrons near the Fermi surface contribute to the
+magnetic response.
+
+ 
+
+ 
+A pronounced Curie-like $1/T$ contribution therefore
+provides evidence for localized magnetic moments,
+particularly when its magnitude increases with the
+magnetic impurity concentration.
+ 
+
+
+For stronger evidence,the only case of alloys of Au with the second series of transition elements which shows a minimum in resistivity is the alloys with Mo, which is also the only case where negative magneto-resistance is found so that localized moments are involved. We also find no resistance minimum in alloys of AI, where no evidence of localized moments is found from the measurements of susceptibility.
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1.0\linewidth]{screenshot010}
+	\caption[ ]{Negative magneto-resistance curve with higher concentration of Re,which hints the existence of local moments. For lower concentration,it appears as positive for other mechanism.}
+	\label{fig:screenshot010}
+\end{figure}
+
+	
+ 
+Thus when a resistance minimum is found, we invariably find some evidence of localized moments, and inversely when localized moments are revealed from some measurements, we usually observe a minimum in resistivity. This conclusion indicates that the resistance minimum is a direct consequence of the interaction between spins of the localized and conduction electrons, and is not connected with some specific assumptions concerning the band structures or crystal symmetries of host metals nor with characteristics of the d-levels of magnetic ions, such as the number of d-electrons, the location of d-levels relative to the Fermi surface or the features of splitting of degeneracy due to the crystalline field.
+ 
+ 
+ \subsection{ Hartree-Fock Approximation for Fig. \ref{fig:weixin-image202610150904334597}}
+	
+ 
+	
+	We consider the single-impurity Anderson model described by
+	\begin{equation}
+		H =
+		\sum_{k\sigma}\epsilon_k c_{k\sigma}^\dagger c_{k\sigma}
+		+\epsilon_d\sum_\sigma n_{d\sigma}
+		+U n_{d\uparrow}n_{d\downarrow}
+		+V\sum_{k\sigma}
+		(c_{k\sigma}^\dagger d_\sigma+\mathrm{h.c.}).
+	\end{equation}
+	
+	Within the Hartree--Fock (HF) approximation, the Coulomb interaction is decoupled as
+	\begin{equation}
+		\begin{aligned}
+			U n_{d\uparrow}n_{d\downarrow}
+			\approx {}&
+			U\langle n_{d\downarrow}\rangle n_{d\uparrow}
+			+U\langle n_{d\uparrow}\rangle n_{d\downarrow}\\
+			&-U\langle n_{d\uparrow}\rangle
+			\langle n_{d\downarrow}\rangle.
+		\end{aligned}
+	\end{equation}
+	This reduces the interacting problem to an effective single-particle problem with spin-dependent impurity levels,
+	\begin{equation}
+		\tilde{\epsilon}_\sigma
+		=\epsilon_d+U\langle n_{d,-\sigma}\rangle.
+	\end{equation}
+	
+	 
+	 For a flat conduction band with half-bandwidth $D$ and
+	 constant density of states $\rho_c=1/(2D)$, the retarded
+	 hybridization function is given by
+	 \begin{equation}
+	 	\Delta^R(\omega)
+	 	=V^2\int_{-D}^{D}
+	 	\frac{\rho_c\,d\epsilon}
+	 	{\omega-\epsilon+i0^+}
+	 	=\frac{\Gamma}{\pi}
+	 	\ln\left|\frac{\omega+D}{\omega-D}\right|
+	 	-i\Gamma\Theta(D-|\omega|),
+	 \end{equation}
+	 where $\Gamma=\pi V^2/(2D)$ is the hybridization strength.
+	 
+	 The impurity Green's function within the Hartree--Fock
+	 approximation becomes
+	 \begin{equation}
+	 	G_\sigma^R(\omega)
+	 	=\frac{1}{
+	 		\omega-\tilde{\epsilon}_\sigma
+	 		-\Delta^R(\omega)
+	 	}.
+	 \end{equation}
+	 
+	 The corresponding continuous part of the impurity
+	 spectral function is
+	 \begin{equation}
+	 	A_\sigma^{\mathrm{cont}}(\omega)
+	 	=\frac{1}{\pi}
+	 	\frac{\Gamma}{
+	 		\left[
+	 		\omega-\tilde{\epsilon}_\sigma
+	 		-\frac{\Gamma}{\pi}
+	 		\ln\left|\frac{\omega+D}{\omega-D}\right|
+	 		\right]^2+\Gamma^2
+	 	},
+	 	\qquad |\omega|<D.
+	 \end{equation}
+	 
+	 For a finite band with sharp edges, additional bound-state
+	 poles may occur outside the conduction band. Their spectral
+	 weights must also be included when evaluating the impurity
+	 occupation.
+	 
+	
+	The spin-resolved occupations are determined self-consistently from
+	\begin{equation}
+		\boxed{
+			\langle n_{d\sigma}\rangle
+			=
+			\int_{-\infty}^{\infty}
+			A_\sigma(\omega)f(\omega,T)\,d\omega,
+		}
+	\end{equation}
+	where $f(\omega,T)$ is the Fermi--Dirac distribution.  The spin-resolved occupations are obtained by iteratively solving the coupled self-consistency equations until convergence is achieved.
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1.0\linewidth]{056e52b6-a80c-4e0d-88d5-9d50b92e68d5}
+	\caption{Self-consistency calculation diagram}
+	\label{fig:056e52b6-a80c-4e0d-88d5-9d50b92e68d5}
+\end{figure}
+	
+	
+	The spontaneous magnetization is defined as
+	\begin{equation}
+		\boxed{
+			m_{\mathrm{HF}}
+			=
+			\left|
+			\langle n_{d\uparrow}\rangle
+			-\langle n_{d\downarrow}\rangle
+			\right|.
+		}
+	\end{equation}
+	
+	At zero temperature in the wide band limit( the hybridization function is approximated by
+	$\Delta^R(\omega)\simeq-i\Gamma$,), the occupation integral can be evaluated analytically:
+	\begin{equation}
+		\langle n_{d\sigma}\rangle
+		=
+		\frac12-\frac1\pi
+		\arctan\left(
+		\frac{\epsilon_d+U\langle n_{d,-\sigma}\rangle}
+		{\Gamma}
+		\right).
+	\end{equation}
+	At particle--hole symmetry, $\epsilon_d=-U/2$, this leads to
+	\begin{equation}
+		m_{\mathrm{HF}}
+		=
+		\frac{2}{\pi}
+		\arctan\left(
+		\frac{Um_{\mathrm{HF}}}{2\Gamma}
+		\right).
+	\end{equation}
+	Linearizing around $m_{\mathrm{HF}}=0$ yields the magnetic instability criterion
+	\begin{equation}
+		\boxed{
+			\frac{U}{\pi\Gamma}>1,
+			\qquad
+			\frac{\Gamma_c}{U}=\frac1\pi.
+		}
+	\end{equation}
+ 
+	We calculate the HF magnetization map using $U=1$, $D=10$, and $T=0.01$, scanning $x=-\epsilon_d/U\in[0,1]$ and $y=\Gamma/U\in[0,0.5]$. The resulting dome-shaped region represents spin-symmetry-broken HF solutions.  
+	 
+ 
+ \subsection{Antiferromagnetic Exchange and the Kondo Energy Scale}
+ 
+ In the local-moment regime of the single-impurity Anderson
+ model, where $-U<\epsilon_d<0$, the impurity is predominantly
+ singly occupied. Nevertheless, the hybridization term
+ \begin{equation}
+ 	H_V=V\sum_{k\sigma}
+ 	\left(c_{k\sigma}^{\dagger}d_\sigma+\mathrm{h.c.}\right)
+ \end{equation}
+ allows virtual transitions through empty and doubly occupied
+ impurity states, with excitation energies
+ $\Delta_0=-\epsilon_d$ and $\Delta_2=\epsilon_d+U$,
+ respectively. These second-order processes contribute
+ scattering amplitudes of order $V^2/\Delta E$.
+ 
+ By performing a Schrieffer--Wolff transformation, the
+ high-energy charge excitations can be eliminated
+ perturbatively, yielding the effective Kondo Hamiltonian
+ \begin{equation}
+ 	H_{\mathrm{eff}}
+ 	=H_c+J_K\mathbf{S}_d\cdot\mathbf{s}(0)
+ \end{equation}
+  
+ The exchange coupling is given by
+ \begin{equation}
+ 	\boxed{
+ 		J_K=2V^2\left(
+ 		\frac{1}{-\epsilon_d}
+ 		+\frac{1}{\epsilon_d+U}
+ 		\right).
+ 	}
+ \end{equation}
+ The two contributions arise from virtual transitions
+ through the empty and doubly occupied configurations
+ and add constructively in the spin-exchange channel.
+ Since both excitation energies are positive in the
+ local-moment regime, $J_K>0$, corresponding to an
+ antiferromagnetic exchange interaction.
+   \begin{figure}[H]
+   	\centering
+   	\includegraphics[width=1.0\linewidth]{antif}
+   	\caption{Illustration of exchange coupling}
+   	\label{fig:antif}
+   \end{figure}
+   
+   For a flat conduction band with density of states
+   $\rho_c=1/(2D)$ and hybridization width
+   $\Gamma=\pi\rho_c V^2$, the dimensionless exchange
+   coupling $g=\rho_c J_K$ becomes
+   \begin{equation}
+   	g=\frac{2\Gamma}{\pi}
+   	\left(
+   	\frac{1}{-\epsilon_d}
+   	+\frac{1}{\epsilon_d+U}
+   	\right).
+   \end{equation}
+   At particle--hole symmetry, $\epsilon_d=-U/2$,
+   this reduces to
+   \begin{equation}
+   	\boxed{
+   		g=\frac{8\Gamma}{\pi U}.
+   	}
+   \end{equation}
+   Thus, increasing the hybridization strength enhances
+   the effective antiferromagnetic exchange coupling.
+   
+   To investigate the low-energy behavior(\textbf{ Changing the charge number of impurities usually requires a large amount of energy.Swapping the spins of impurities and conduction band electrons can require almost no net excitation energy.So antiferromagnetic coupling domains the low-energy behavior} ),\\ we employ
+   the one-loop poor man's scaling approach, in which
+   high-energy conduction-electron states are progressively
+   integrated out. The resulting renormalization-group
+   equation is
+   \begin{equation}
+   	\frac{dg}{d\ell}=2g^2,
+   	\qquad
+   	\ell=\ln\left(\frac{D_0}{D_{\mathrm{RG}}}\right),
+   \end{equation}
+   where $D_0$ is the initial energy cutoff and
+   $D_{\mathrm{RG}}$ denotes the running cutoff.
+   As the cutoff decreases, $\ell$ increases, and
+   the positive beta function implies that the
+   antiferromagnetic exchange coupling grows
+   toward the strong-coupling regime.
+   
+   Separating variables and integrating from the
+   bare coupling $g_0$ to the renormalized coupling
+   $g(\ell)$ gives
+   \begin{equation}
+   	\int_{g_0}^{g(\ell)}\frac{dg}{g^2}
+   	=2\int_0^\ell d\ell',
+   \end{equation}
+   which yields
+   \begin{equation}
+   	-\frac{1}{g(\ell)}+\frac{1}{g_0}=2\ell.
+   \end{equation}
+   Therefore,
+   \begin{equation}
+   	\boxed{
+   		g(\ell)=\frac{g_0}{1-2g_0\ell}.
+   	}
+   \end{equation}
+   
+   The perturbative coupling formally diverges at
+   \begin{equation}
+   	\ell_K=\frac{1}{2g_0}.
+   \end{equation}
+   Although this divergence indicates the breakdown
+   of weak-coupling perturbation theory rather than
+   a physical singularity, it identifies the
+   characteristic energy scale at which the system
+   crosses over toward strong-coupling Kondo physics.
+   
+   Using the definition of the logarithmic
+   scaling parameter,
+   \begin{equation}
+   	\ell_K=
+   	\ln\left(\frac{D_0}{k_B T_K}\right),
+   \end{equation}
+   we obtain
+   \begin{equation}
+   	\ln\left(\frac{D_0}{k_B T_K}\right)
+   	=\frac{1}{2g_0}.
+   \end{equation}
+   Exponentiating both sides gives the one-loop
+   estimate of the Kondo temperature,
+   \begin{equation}
+   	\boxed{
+   		k_B T_K\sim
+   		D_0\exp\left(-\frac{1}{2g_0}\right)
+   		=
+   		D_0\exp\left(-\frac{1}{2\rho_c J_K}\right).
+   	}
+   \end{equation}
+   
+   This expression demonstrates the nonperturbative
+   exponential dependence of the Kondo energy scale
+   on the bare antiferromagnetic exchange coupling.
+   A larger $J_K$ leads to a higher $T_K$, whereas
+   weak exchange produces an exponentially small
+   Kondo temperature.
+   
+   At particle--hole symmetry, substituting
+   $g_0=8\Gamma/(\pi U)$ gives
+   \begin{equation}
+   	\boxed{
+   		k_B T_K\sim
+   		D_0\exp\left(-\frac{\pi U}{16\Gamma}\right).
+   	}
+   \end{equation}
+   
+   This result represents the leading one-loop
+   scaling estimate for the effective Kondo model.
+   Its prefactor and quantitative relation to the
+   Kondo scale of the original Anderson model
+   depend on the matching of high-energy charge
+   fluctuations and higher-order renormalization
+   effects. In particular, the Haldane-type
+   expression for the Anderson model has a
+   different exponential coefficient and should
+   not be identified directly with the above
+   one-loop estimate.
+   
+   At a fixed temperature, increasing $\Gamma$
+   enhances the exchange coupling and raises the
+   Kondo energy scale. Consequently, the impurity
+   evolves from an approximately free local-moment
+   regime ($T\gg T_K$) toward a Kondo-correlated
+   regime ($T\lesssim T_K$), where the static local
+   spin susceptibility is suppressed relative
+   to the Curie response.
+   
+ The exponential dependence implies that the Kondo
+ energy scale increases rapidly with hybridization.
+ At a fixed temperature, increasing $\Gamma$ therefore
+ drives the impurity from the approximately free
+ local-moment regime ($T\gg T_K$) toward the
+ Kondo-correlated regime ($T\lesssim T_K$), resulting
+ in a suppression of the static local spin
+ susceptibility relative to the Curie response.
+ \subsection{ Kondo singlet}
+ 
+ In the strong-coupling limit, the antiferromagnetic
+ exchange favors a spin-singlet configuration between
+ the impurity and conduction electrons. For two
+ spin-$1/2$ degrees of freedom, the singlet state is
+ \begin{equation}
+ 	|S\rangle
+ 	=
+ 	\frac{1}{\sqrt{2}}
+ 	\left(
+ 	|\uparrow_d\downarrow_c\rangle
+ 	-
+ 	|\downarrow_d\uparrow_c\rangle
+ 	\right),
+ \end{equation}
+ with total spin $S_{\mathrm{tot}}=0$.
+ For the exchange Hamiltonian
+ $H_K=J_K\mathbf{S}_d\cdot\mathbf{s}(0)$,
+ the singlet and triplet energies are
+ \begin{equation}
+ 	E_S=-\frac{3J_K}{4},
+ 	\qquad
+ 	E_T=\frac{J_K}{4}.
+ \end{equation}
+ Thus, $J_K>0$ energetically favors the singlet.
+ 
+ In the full Kondo problem, the impurity is screened
+ collectively by the conduction-electron Fermi sea,
+ rather than by a single independent electron.
+ The resulting many-body ground state is a
+ spin singlet, with no residual free impurity spin.
+ At temperatures $T\ll T_K$, the system flows
+ toward the fully screened strong-coupling fixed
+ point, whose low-energy excitations are described
+ by Nozi\`eres' local Fermi-liquid theory.
+ 
+	
+	\subsection{Derivation of the Low-Temperature Kondo Resistivity}
+	\label{app:kondo_resistivity}
+	
+	 
+	
+	At temperatures well below the Kondo temperature,
+	$T\ll T_K$, the antiferromagnetic Kondo model flows
+	toward a strong-coupling fixed point. The impurity
+	spin is completely screened by the conduction
+	electrons, and the low-energy excitations can be
+	described by Nozi\`eres' local Fermi-liquid theory.
+	
+	For the particle--hole-symmetric, single-channel
+	Kondo model, the scattering phase shift at the
+	Fermi energy satisfies
+	\begin{equation}
+		\boxed{
+			\delta_\sigma(0)=\frac{\pi}{2}.
+		}
+	\end{equation}
+	
+	This result can be understood through the Friedel
+	sum rule. For the Anderson impurity model,
+	the zero-temperature phase shift is related to
+	the impurity-induced charge by
+	\begin{equation}
+		\delta_\sigma(0)
+		=\pi n_{\mathrm{imp},\sigma}.
+	\end{equation}
+	At particle--hole symmetry,
+	$n_{\mathrm{imp},\sigma}=1/2$, yielding
+	$\delta_\sigma(0)=\pi/2$.
+	
+	The elastic scattering amplitude in the
+	$s$-wave channel is
+	\begin{equation}
+		f_0(k)
+		=
+		\frac{e^{2i\delta(k)}-1}{2ik}
+		=
+		\frac{e^{i\delta(k)}\sin\delta(k)}{k}.
+	\end{equation}
+	
+	Consequently, the corresponding scattering
+	cross section is
+	\begin{equation}
+		\sigma_{\mathrm{el}}(k)
+		=
+		4\pi|f_0(k)|^2
+		=
+		\frac{4\pi}{k^2}\sin^2\delta(k).
+	\end{equation}
+	
+	At the Fermi energy,
+	\begin{equation}
+		\sin^2\delta(0)
+		=
+		\sin^2\left(\frac{\pi}{2}\right)
+		=1,
+	\end{equation}
+	and therefore
+	\begin{equation}
+		\boxed{
+			\sigma_{\mathrm{el}}(k_F)
+			=
+			\frac{4\pi}{k_F^2}.
+		}
+	\end{equation}
+	
+	Thus, the screened impurity reaches the
+	unitary scattering limit. Although the
+	impurity no longer carries a free residual
+	spin, it remains a strong elastic scatterer
+	for conduction electrons.
+	
+	 
+	
+	For a dilute concentration of magnetic impurities,
+	the impurity contribution to the transport
+	relaxation rate can be written as
+	\begin{equation}
+		\frac{1}{\tau_{\mathrm{tr}}}
+		=
+		n_{\mathrm{imp}}v_F
+		\sigma_{\mathrm{tr}},
+	\end{equation}
+	where $n_{\mathrm{imp}}$ is the impurity
+	concentration, $v_F$ is the Fermi velocity,
+	and $\sigma_{\mathrm{tr}}$ is the transport
+	cross section.
+	
+	For isotropic $s$-wave scattering,
+	$\sigma_{\mathrm{tr}}=\sigma_{\mathrm{el}}$.
+	Using the Drude expression,
+	\begin{equation}
+		\rho_K
+		=
+		\frac{m^\ast}{ne^2\tau_{\mathrm{tr}}},
+	\end{equation}
+	we obtain
+	\begin{equation}
+		\rho_K
+		=
+		\frac{m^\ast n_{\mathrm{imp}}v_F}
+		{ne^2}
+		\frac{4\pi}{k_F^2}
+		\sin^2\delta.
+	\end{equation}
+	
+	Therefore, the zero-temperature
+	impurity resistivity is
+	\begin{equation}
+		\boxed{
+			\rho_K(0)=\rho_{\mathrm{unitary}},
+		}
+	\end{equation}
+	where the unitary-limit resistivity depends
+	on the impurity concentration and conduction-band
+	parameters.
+	
+	This expression assumes a dilute impurity
+	concentration and an isotropic conduction band.
+	It describes the impurity contribution to
+	the resistivity, rather than the total
+	resistivity of the host metal.
+	
+ 
+	Near the strong-coupling fixed point,
+	the quasiparticle scattering phase shift
+	is a smooth function of excitation energy.
+	
+	At particle--hole symmetry, its leading
+	elastic energy dependence can be written as
+	\begin{equation}
+		\boxed{
+			\delta(\omega)
+			=
+			\frac{\pi}{2}
+			+\alpha_1\omega
+			+O(\omega^3),
+		}
+	\end{equation}
+	where $\omega$ is measured relative to
+	the Fermi energy and
+	\begin{equation}
+		\alpha_1
+		\sim\frac{1}{k_BT_K}.
+	\end{equation}
+	
+	Introducing a dimensionless coefficient
+	$\alpha$ through
+	\begin{equation}
+		\alpha_1=\frac{\alpha}{k_BT_K},
+	\end{equation}
+	the phase shift becomes
+	\begin{equation}
+		\delta(\omega)
+		=
+		\frac{\pi}{2}
+		+\alpha\frac{\omega}{k_BT_K}
+		+\cdots.
+	\end{equation}
+	
+	The elastic scattering probability is
+	proportional to
+	\begin{equation}
+		\sin^2\delta(\omega).
+	\end{equation}
+	
+	Substituting the phase-shift expansion,
+	\begin{equation}
+		\begin{aligned}
+			\sin^2\delta(\omega)
+			&=
+			\sin^2\left(
+			\frac{\pi}{2}
+			+\alpha\frac{\omega}{k_BT_K}
+			\right)\\
+			&=
+			\cos^2\left(
+			\alpha\frac{\omega}{k_BT_K}
+			\right).
+		\end{aligned}
+	\end{equation}
+	
+	Using the Taylor expansion
+	\begin{equation}
+		\cos^2x
+		=
+		1-x^2+O(x^4),
+	\end{equation}
+	we obtain
+	\begin{equation}
+		\boxed{
+			\sin^2\delta(\omega)
+			=
+			1-\alpha^2
+			\left(\frac{\omega}{k_BT_K}\right)^2
+			+O\left(\frac{\omega^4}{(k_BT_K)^4}\right).
+		}
+	\end{equation}
+	
+	The absence of a linear correction follows
+	from the fact that the scattering probability
+	is maximal at $\delta=\pi/2$.
+	
+	Thus, the leading elastic correction to
+	the unitary scattering probability is
+	quadratic in excitation energy.
+	
+	 
+	
+	At finite temperature, conduction electrons
+	within an energy window of order $k_BT$
+	around the Fermi energy contribute to
+	transport.
+	
+	In a simplified elastic-scattering treatment,
+	the thermally averaged impurity scattering
+	probability is
+	\begin{equation}
+		\frac{\rho_K^{\mathrm{el}}(T)}
+		{\rho_K(0)}
+		\simeq
+		\int_{-\infty}^{\infty}
+		d\omega
+		\left(-\frac{\partial f}{\partial\omega}\right)
+		\sin^2\delta(\omega),
+	\end{equation}
+	where
+	\begin{equation}
+		f(\omega)
+		=
+		\frac{1}{e^{\omega/(k_BT)}+1}
+	\end{equation}
+	is the Fermi--Dirac distribution.
+	
+	Its derivative is
+	\begin{equation}
+		-\frac{\partial f}{\partial\omega}
+		=
+		\frac{1}{4k_BT}
+		\operatorname{sech}^2
+		\left(\frac{\omega}{2k_BT}\right).
+	\end{equation}
+	
+	Substituting the low-energy expansion,
+	\begin{equation}
+		\begin{aligned}
+			\frac{\rho_K^{\mathrm{el}}(T)}
+			{\rho_K(0)}
+			\simeq{}&
+			\int d\omega
+			\left(-\frac{\partial f}{\partial\omega}\right)\\
+			&\times
+			\left[
+			1-\alpha^2
+			\frac{\omega^2}{(k_BT_K)^2}
+			+\cdots
+			\right].
+		\end{aligned}
+	\end{equation}
+	
+	The first integral satisfies
+	\begin{equation}
+		\int_{-\infty}^{\infty}
+		d\omega
+		\left(-\frac{\partial f}{\partial\omega}\right)
+		=1.
+	\end{equation}
+	
+	The second moment is
+	\begin{equation}
+		\boxed{
+			\int_{-\infty}^{\infty}
+			d\omega\,
+			\omega^2
+			\left(-\frac{\partial f}{\partial\omega}\right)
+			=
+			\frac{\pi^2}{3}(k_BT)^2.
+		}
+	\end{equation}
+	
+	To see this explicitly, introduce
+	$x=\omega/(k_BT)$:
+	\begin{equation}
+		\begin{aligned}
+			I_2
+			&=
+			(k_BT)^2
+			\int_{-\infty}^{\infty}
+			dx\,
+			\frac{x^2}{4\cosh^2(x/2)}\\
+			&=
+			\frac{\pi^2}{3}(k_BT)^2.
+		\end{aligned}
+	\end{equation}
+	
+	Consequently,
+	\begin{equation}
+		\begin{aligned}
+			\frac{\rho_K^{\mathrm{el}}(T)}
+			{\rho_K(0)}
+			&\simeq
+			1-\frac{\alpha^2}{(k_BT_K)^2}
+			\frac{\pi^2}{3}(k_BT)^2\\
+			&=
+			1-\frac{\pi^2\alpha^2}{3}
+			\left(\frac{T}{T_K}\right)^2.
+		\end{aligned}
+	\end{equation}
+	
+	Thus, the elastic phase-shift contribution
+	has the form
+	\begin{equation}
+		\boxed{
+			\rho_K^{\mathrm{el}}(T)
+			=
+			\rho_K(0)
+			\left[
+			1-c_{\mathrm{el}}
+			\left(\frac{T}{T_K}\right)^2
+			+\cdots
+			\right],
+		}
+	\end{equation}
+	with
+	\begin{equation}
+		c_{\mathrm{el}}
+		=
+		\frac{\pi^2\alpha^2}{3}.
+	\end{equation}
+	
+	This result demonstrates the origin of
+	the quadratic temperature correction
+	within the elastic quasiparticle
+	scattering approximation.
+	
+	 
+	The preceding derivation accounts only
+	for the energy dependence of elastic
+	scattering. A complete description of
+	the Kondo strong-coupling fixed point
+	must also include residual interactions
+	between quasiparticles.
+	
+	In Nozi\`eres' local Fermi-liquid theory,
+	the scattering phase shift depends on
+	both quasiparticle energy and deviations
+	of the quasiparticle distribution:
+	\begin{equation}
+		\delta_\sigma(\omega,\{n\})
+		=
+		\delta_0
+		+\alpha_1\omega
+		-\phi_1
+		\int d\omega'\,
+		\delta n_{-\sigma}(\omega')
+		+\cdots,
+	\end{equation}
+	where $\delta_0=\pi/2$ at particle--hole
+	symmetry and $\phi_1$ characterizes
+	the residual quasiparticle interaction.
+	
+	These interactions generate inelastic
+	scattering processes. The corresponding
+	low-energy scattering rate has the
+	characteristic Fermi-liquid form
+	\begin{equation}
+		\boxed{
+			\frac{1}{\tau_{\mathrm{inel}}}
+			\propto
+			\omega^2+(\pi k_BT)^2.
+		}
+	\end{equation}
+	
+	The quadratic dependence follows from
+	the restricted phase space available
+	for quasiparticle scattering near
+	the Fermi surface.
+	
+	Both elastic and inelastic processes
+	therefore contribute to the leading
+	temperature correction of the
+	impurity resistivity.
+	
+	The complete result can be expressed as
+	\begin{equation}
+		\boxed{
+			\rho_K(T)
+			=
+			\rho_K(0)
+			\left[
+			1-c_\rho
+			\left(\frac{T}{T_K}\right)^2
+			+O\left(\frac{T^4}{T_K^4}\right)
+			\right],
+		}
+	\end{equation}
+	where $c_\rho$ is determined by the
+	full local Fermi-liquid scattering
+	amplitude, including residual
+	quasiparticle interactions.
+	
+	Its numerical value depends on the
+	definition of $T_K$ and cannot be
+	obtained from the elastic phase-shift
+	approximation alone.
+ 
+	
+	The quadratic temperature dependence
+	has a direct physical interpretation.
+	
+	At $T=0$, the screened impurity
+	produces a scattering phase shift
+	of $\pi/2$, corresponding to maximal
+	elastic scattering in the active
+	conduction channel.
+	
+	At finite temperature, thermally
+	excited quasiparticles probe energies
+	away from the Fermi level. Their
+	scattering phase shifts deviate
+	from $\pi/2$, while residual
+	quasiparticle interactions introduce
+	additional inelastic processes.
+	
+	Both effects produce corrections
+	quadratic in temperature.
+	
+	Therefore, the impurity resistivity
+	decreases from its unitary-limit
+	value as temperature increases:
+	\begin{equation}
+		\rho_K(0)-\rho_K(T)
+		\propto T^2,
+		\qquad T\ll T_K.
+	\end{equation}
+	
+	This behavior contrasts with the
+	logarithmic increase predicted by
+	weak-coupling perturbation theory
+	at $T\gg T_K$.
+	
+	The crossover between these regimes
+	is a characteristic manifestation
+	of Kondo screening and the emergence
+	of the local Fermi-liquid fixed point.
+	
+\end{document}

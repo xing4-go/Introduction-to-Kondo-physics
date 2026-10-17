@@ -1,0 +1,42 @@
+# P5R baseline — files captured BEFORE the HF-import repair
+# date 2026-10-11, reason: tests/test_p4_hartree_fock.py::test_the_ct_hyb_solver_does_not_import_hartree_fock FAILED
+
+4b3ea7192a0b39746bca4d37f16cc4631efd6879f75d973988885d52e5c9b664 *src/phase_scan.py
+d82fed97386ad4ba8d059ac0cf5488bd4e8dc0a7393aee703c1930a78623919c *tools/p5_run.py
+700b88d39b0dfc4dc052c8ed2fb86fda21d5c4231697764b5d8a4ecb14755770 *tools/p5_figures.py
+580bd1b5d66e8cfe8efb9b08e728504f99b4baee66a1001b1662233c0a06fbaa *tests/test_p5_phase_scan.py
+6b2eb35f9158460b65ca43a918f75d8ddefe7e3dd9e7fd095ea6d1fa1996d014 *src/hartree_fock.py
+
+# ---------------------------------------------------------------------------
+# POST-REPAIR hashes, 2026-10-11, after the Hartree-Fock relocation.
+# The four files that changed are listed with both hashes so the edit is identifiable;
+# hartree_fock.py is re-listed unchanged, as the control.
+
+# changed:
+f91d2f66f460b19b24bf62a9ac9f4e499528f958d8e756ac19618fa66cb9339d *src/phase_scan.py
+84238cb52eb82b386c9030f1eacc81ea66fa32500692097a741a8d54e019a288 *tools/p5_figures.py
+8c976c8c28a1af06166a788da74e09e4b21b2b8bc4d9cf1d6d5395e83db31d91 *tests/test_p5_phase_scan.py
+
+# new:
+6111266bbcc487bc6b24dc20d113534764a4d15a146dbfa4daf5b018d17c5490 *tools/p5_hf.py
+2e1f657e25398b5f8cf6479303f946350a2f8132f8fc90aaf1e92db2e236091e *tests/test_p5_hf.py
+7d339a34e367241c7150cf604f5e220eeddee3eef5e14fdc0a815ab30258931b *docs/P5R2_reproducibility_check.py
+
+# unchanged control:
+6b2eb35f9158460b65ca43a918f75d8ddefe7e3dd9e7fd095ea6d1fa1996d014 *src/hartree_fock.py
+9c06bf1677f596ec7257dabc5c0de9d9b8bedc14baa81aef554a71a83fae9452 *src/local_weight.py
+8551d2a1192d4320bbcae49c71e76d5dae157f301329543512af938f41e22e89 *src/updates.py
+0ce57c8d8bef04f49a76eefa094cbd52f4350f62a80712e47876876a2eaddf70 *src/sampler.py
+205fb0055fafe205f0455a3b3f405b35e96256c21b6972fc02e658dd5ef9fa56 *src/observables.py
+7e61e8a9f653c8c8e023f741c6558d74c940d7c4a21b5455585ccd6c14d3ac9f *src/statistics.py
+
+# regenerated artifacts:
+01f747ae4f665c5290fafc19db9ce3685d1d0bd8fe6a0059f24dd4b149f133d5 *results/p5_coarse.jsonl
+9e61d20394b55722170f1f04d8dedd71420649ee1695ed0d333e0554e0580424 *results/p5_hf.json
+abbb9357eaac8585a6c2bd5fae4502ad618888b60d4f5aaf1f226535c18807fe *results/p5_coarse_shard0.jsonl
+12eb26ea11e7ba5bfdb4bb27225f3a0286a43bc3bcb6c4c9635bbfa9865e0f47 *results/p5_coarse_shard1.jsonl
+
+# pre-repair artifacts preserved for the bitwise check:
+b2b5584e57d21be9751acba6609a49408c1071fba3ff787e6c3e23b02a2fe7b9 *checkpoints/P5R_baseline/pre_repair_artifacts/p5_coarse.jsonl
+196e0221592852c20f61c8e3a1d15bc564983d20a5118ab545293f88ba5e06ae *checkpoints/P5R_baseline/pre_repair_artifacts/p5_coarse_shard0.jsonl
+efa413626e6fe15a2e19918e5712ebf3c340c0c43ce0ff92643f1b9b771736fd *checkpoints/P5R_baseline/pre_repair_artifacts/p5_coarse_shard1.jsonl

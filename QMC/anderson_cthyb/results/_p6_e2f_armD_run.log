@@ -1,0 +1,25 @@
+point (x, y) = (1.0, 6.0); n_therm=3000 n_meas=16000 seeds=[101, 102]
+
+[1/4] precondition P2(a,b): arm C artifact hash + baseline check (no sampling) ...
+  arm C npz unmodified: True
+  baseline check exit 0 ok=True
+  arm A npz unmodified: True
+
+[2/4] precondition P2(c): re-run arm C and compare bitwise with E2's arrays ...
+  ArmC  14 channel comparisons, all bitwise: True  (wall 53.52 s, cpu 52.33 s)
+
+[3/4] arm D: split_merge added to the arm C protocol ...
+
+[4/4] recording provenance ...
+Traceback (most recent call last):
+  File "E:\physics notes\condensed matter physics\Kondo effect\QMC\anderson_cthyb\tools\p6_e2f_arm_d.py", line 241, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "E:\physics notes\condensed matter physics\Kondo effect\QMC\anderson_cthyb\tools\p6_e2f_arm_d.py", line 178, in main
+    pre_sha = e1.sha256_file(json_path)
+  File "E:\physics notes\condensed matter physics\Kondo effect\QMC\anderson_cthyb\tools\p6_e1_run.py", line 129, in sha256_file
+    with open(path, "rb") as fh:
+         ~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'E:\\physics notes\\condensed matter physics\\Kondo effect\\QMC\\anderson_cthyb\\results\\p6_e2f_armD_x1_y6.json'
+
+[exited with code 0]

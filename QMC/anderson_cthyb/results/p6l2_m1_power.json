@@ -1,0 +1,300 @@
+{
+ "stage": "P6-L2",
+ "task": "4 support -- out-of-sample power check for M1'",
+ "created_utc": "2026-10-13T06:09:22.383880+00:00",
+ "new_sampling": false,
+ "why_this_file_exists": "Task 4 forbids using the 72 chains as both calibration and validation evidence.  The 72 chains calibrate the corrected denominator (results/p6l2_m1.json); this file validates the corrected criterion against chains and points it was not fitted to.  It is a POWER sample (two of its ten chains carry the defect), not a size sample.",
+ "recorded_true_positives_source": "docs/P6_K_production_criteria.md line 48 and docs/P6_K_decision_report.md line 339/353",
+ "inputs": {
+  "x0.25_y6": {
+   "path": "results\\p6_e1_x0.25_y6.npz",
+   "sha256": "9e23291ee884bc7148841688c6f13d6b4d7a8c67f41bae9a1d3961478a14563b"
+  },
+  "x0.5_y6": {
+   "path": "results\\p6_e1_x0.5_y6.npz",
+   "sha256": "5f92b4924eaa4bb65fc3307e91c150bad46f4b36b104a7deacb37b14d9bb4116"
+  },
+  "x1_y3": {
+   "path": "results\\p6_e1_x1_y3.npz",
+   "sha256": "d9eaf368303e30a6005cc9c56b05b2002ab8c79261f9aa7bf36072d8a58cc7af"
+  },
+  "x1_y6": {
+   "path": "results\\p6_e1_x1_y6.npz",
+   "sha256": "3a19ce12ea68e9479bd7e45763f1560fe80577894156d1968b409b10444f6c40"
+  },
+  "x0_y1": {
+   "path": "results\\p6_e1_x0_y1.npz",
+   "sha256": "fb017a5fe5439110806c1e5099bd06a3370ca1e2ae70aff5c1ca59e139d01511"
+  }
+ },
+ "points": {
+  "x0.25_y6": {
+   "n_samples": 32000,
+   "n_up": 0.551138671875,
+   "n_dn": 0.40362353515625,
+   "gap": 0.14751513671875,
+   "sigma_hypot": 0.02806670001096237,
+   "sigma_paired": 0.03948690673005698,
+   "rho": 1.4068952429261037,
+   "z_hypot": 5.255877486884212,
+   "z_paired": 3.735798747853378,
+   "tau_int_gap": 33.65071127698004,
+   "tau_int_up": 32.12121739762675,
+   "tau_int_dn": 35.47627717922761,
+   "status_up": "OK",
+   "status_dn": "INSUFFICIENT",
+   "status_gap": "OK",
+   "window_gap": 202,
+   "n_eff_gap": 475.4728620237328,
+   "share_of_variance_from_covariance": 0.4947847193858379,
+   "per_chain": [
+    {
+     "chain": 0,
+     "n_up": 0.58133203125,
+     "n_dn": 0.370306640625,
+     "sigma_hypot": 0.04180131619287499,
+     "sigma_paired": 0.058406807959277315,
+     "rho": 1.3972480600798096,
+     "z_hypot": 5.048295361115187,
+     "z_paired": 3.6130272822327862,
+     "tau_int_gap": 38.14800869899855,
+     "status_gap": "INSUFFICIENT"
+    },
+    {
+     "chain": 1,
+     "n_up": 0.5209453125,
+     "n_dn": 0.4369404296875,
+     "sigma_hypot": 0.037518099161247626,
+     "sigma_paired": 0.052899271919836316,
+     "rho": 1.4099667387860597,
+     "z_hypot": 2.2390495438337252,
+     "z_paired": 1.588015860403545,
+     "tau_int_gap": 29.482720694067282,
+     "status_gap": "OK"
+    }
+   ],
+   "x": 0.25,
+   "y": 6.0
+  },
+  "x0.5_y6": {
+   "n_samples": 32000,
+   "n_up": 0.497568359375,
+   "n_dn": 0.5016142578125,
+   "gap": -0.004045898437500028,
+   "sigma_hypot": 0.005363648872654437,
+   "sigma_paired": 0.007573938028670915,
+   "rho": 1.4120868476840878,
+   "z_hypot": -0.7543182884560707,
+   "z_paired": -0.5341868948734992,
+   "tau_int_gap": 0.9842258542565708,
+   "tau_int_up": 0.9834690663438005,
+   "tau_int_dn": 0.9846133207128142,
+   "status_up": "OK",
+   "status_dn": "OK",
+   "status_gap": "OK",
+   "window_gap": 4,
+   "n_eff_gap": 16256.431316860198,
+   "share_of_variance_from_covariance": 0.49849278662079377,
+   "per_chain": [
+    {
+     "chain": 0,
+     "n_up": 0.4941708984375,
+     "n_dn": 0.5051240234375,
+     "sigma_hypot": 0.007235188820893962,
+     "sigma_paired": 0.010212883834881113,
+     "rho": 1.411557332876799,
+     "z_hypot": -1.513868576362408,
+     "z_paired": -1.0724811108289138,
+     "tau_int_gap": 0.9850060872964338,
+     "status_gap": "OK"
+    },
+    {
+     "chain": 1,
+     "n_up": 0.5009658203125,
+     "n_dn": 0.4981044921875,
+     "sigma_hypot": 0.007058426027698987,
+     "sigma_paired": 0.009942714008883446,
+     "rho": 1.4086304751039125,
+     "z_hypot": 0.4053776456353664,
+     "z_paired": 0.2877813967537954,
+     "tau_int_gap": 1.0184433201048315,
+     "status_gap": "OK"
+    }
+   ],
+   "x": 0.5,
+   "y": 6.0
+  },
+  "x1_y3": {
+   "n_samples": 32000,
+   "n_up": 0.80940966796875,
+   "n_dn": 0.76924658203125,
+   "gap": 0.040163085937500065,
+   "sigma_hypot": 0.030115086916265802,
+   "sigma_paired": 0.04986929640990151,
+   "rho": 1.6559572465642143,
+   "z_hypot": 1.333653329614238,
+   "z_paired": 0.805367005930441,
+   "tau_int_gap": 187.28912345591053,
+   "tau_int_up": 111.11004406837807,
+   "tau_int_dn": 73.31259296250641,
+   "status_up": "INSUFFICIENT",
+   "status_dn": "INSUFFICIENT",
+   "status_gap": "INSUFFICIENT",
+   "window_gap": 1124,
+   "n_eff_gap": 85.42941365074272,
+   "share_of_variance_from_covariance": 0.6353285532538868,
+   "per_chain": [
+    {
+     "chain": 0,
+     "n_up": 0.8284345703125,
+     "n_dn": 0.7676708984375,
+     "sigma_hypot": 0.042436089878360395,
+     "sigma_paired": 0.06623304901517972,
+     "rho": 1.5607717206045932,
+     "z_hypot": 1.4318866806337274,
+     "z_paired": 0.9174222352510718,
+     "tau_int_gap": 215.37450038904979,
+     "status_gap": "INSUFFICIENT"
+    },
+    {
+     "chain": 1,
+     "n_up": 0.790384765625,
+     "n_dn": 0.770822265625,
+     "sigma_hypot": 0.042609385571895066,
+     "sigma_paired": 0.07374246808719061,
+     "rho": 1.730662554679755,
+     "z_hypot": 0.45911246401317185,
+     "z_paired": 0.26528132984198466,
+     "tau_int_gap": 166.59453221633814,
+     "status_gap": "INSUFFICIENT"
+    }
+   ],
+   "x": 1.0,
+   "y": 3.0
+  },
+  "x1_y6": {
+   "n_samples": 32000,
+   "n_up": 0.71944384765625,
+   "n_dn": 0.91196142578125,
+   "gap": -0.19251757812499992,
+   "sigma_hypot": 0.03413756977538796,
+   "sigma_paired": 0.049923597815391414,
+   "rho": 1.462423896717588,
+   "z_hypot": -5.639463482365362,
+   "z_paired": -3.856244071929585,
+   "tau_int_gap": 272.5947529949557,
+   "tau_int_up": 140.9624971283269,
+   "tau_int_dn": 213.8321286323935,
+   "status_up": "INSUFFICIENT",
+   "status_dn": "INSUFFICIENT",
+   "status_gap": "INSUFFICIENT",
+   "window_gap": 1636,
+   "n_eff_gap": 58.69518699171762,
+   "share_of_variance_from_covariance": 0.532422666496593,
+   "per_chain": [
+    {
+     "chain": 0,
+     "n_up": 0.6894853515625,
+     "n_dn": 0.927076171875,
+     "sigma_hypot": 0.036463570221555885,
+     "sigma_paired": 0.05673650857444603,
+     "rho": 1.5559778768154071,
+     "z_hypot": -6.515840847971746,
+     "z_paired": -4.187617925074619,
+     "tau_int_gap": 155.73441372278273,
+     "status_gap": "INSUFFICIENT"
+    },
+    {
+     "chain": 1,
+     "n_up": 0.74940234375,
+     "n_dn": 0.8968466796875,
+     "sigma_hypot": 0.05904029688176789,
+     "sigma_paired": 0.07949617521389378,
+     "rho": 1.3464731617642463,
+     "z_hypot": -2.4973508556836532,
+     "z_paired": -1.8547349673211784,
+     "tau_int_gap": 410.48172895223365,
+     "status_gap": "INSUFFICIENT"
+    }
+   ],
+   "x": 1.0,
+   "y": 6.0
+  },
+  "x0_y1": {
+   "n_samples": 32000,
+   "n_up": 0.2940576171875,
+   "n_dn": 0.29272607421875,
+   "gap": 0.001331542968749988,
+   "sigma_hypot": 0.00759641112062397,
+   "sigma_paired": 0.010194575393880422,
+   "rho": 1.3420252316521593,
+   "z_hypot": 0.17528579583257403,
+   "z_paired": 0.13061289139607363,
+   "tau_int_gap": 1.7848100601530095,
+   "tau_int_up": 1.473869885892816,
+   "tau_int_dn": 1.486163582685893,
+   "status_up": "INSUFFICIENT",
+   "status_dn": "INSUFFICIENT",
+   "status_gap": "INSUFFICIENT",
+   "window_gap": 11,
+   "n_eff_gap": 8964.539340745503,
+   "share_of_variance_from_covariance": 0.4447626948666902,
+   "per_chain": [
+    {
+     "chain": 0,
+     "n_up": 0.2865341796875,
+     "n_dn": 0.302623046875,
+     "sigma_hypot": 0.010072107355224028,
+     "sigma_paired": 0.013394390249860878,
+     "rho": 1.3298498295804706,
+     "z_hypot": -1.597368516843233,
+     "z_paired": -1.2011645836335947,
+     "tau_int_gap": 1.5852038249333043,
+     "status_gap": "INSUFFICIENT"
+    },
+    {
+     "chain": 1,
+     "n_up": 0.3015810546875,
+     "n_dn": 0.2828291015625,
+     "sigma_hypot": 0.010941972143961462,
+     "sigma_paired": 0.014769640770334479,
+     "rho": 1.349815241348918,
+     "z_hypot": 1.7137635590992273,
+     "z_paired": 1.269628247334504,
+     "tau_int_gap": 1.9840868459766503,
+     "status_gap": "INSUFFICIENT"
+    }
+   ],
+   "x": 0.0,
+   "y": 1.0
+  }
+ },
+ "true_positive_tie_out": {
+  "(0.25,6.0)": {
+   "recorded_z_hypot": 5.26,
+   "reproduced_z_hypot": 5.255877486884212,
+   "difference": -0.004122513115787818,
+   "reproduced": true,
+   "corrected_z_paired": 3.735798747853378,
+   "survives_a_3_sigma_cut": true
+  },
+  "(1.0,6.0)": {
+   "recorded_z_hypot": -5.64,
+   "reproduced_z_hypot": -5.639463482365362,
+   "difference": 0.0005365176346376899,
+   "reproduced": true,
+   "corrected_z_paired": -3.856244071929585,
+   "survives_a_3_sigma_cut": true
+  }
+ },
+ "rho_across_e1_points": {
+  "min": 1.3420252316521593,
+  "median": 1.4120868476840878,
+  "max": 1.6559572465642143,
+  "n_points": 5
+ },
+ "tau_int_gap_dynamic_range": {
+  "min": 0.9842258542565708,
+  "max": 272.5947529949557
+ }
+}

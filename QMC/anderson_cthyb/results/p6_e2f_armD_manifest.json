@@ -1,0 +1,90 @@
+{
+  "arm_c_reference": {
+    "note": "measured first in this process, so it carries the warm-up; the comparative timing uses the second-pass figure from the instrumentation run",
+    "npz": "results/p6_e2_armC_x1_y6.npz",
+    "npz_sha256": "b3e908dc17bd019185e1f76575f20fd210d5f3213516c1904c19b408bcaacca0",
+    "wall_seconds_this_process_first_pass": 53.52
+  },
+  "arm_d": {
+    "arm": "D",
+    "cpu_seconds": 71.83,
+    "json": "results/p6_e2_armD_x1_y6.json",
+    "json_sha256": "5788858c9558bb681fc758dd4ce39e0376de3b361efb7435ce7c719ef3d9a744",
+    "key": "x=1.000000,y=6.000000",
+    "mean_sign": 1.0,
+    "n_meas_per_chain": 16000,
+    "npz": "results/p6_e2_armD_x1_y6.npz",
+    "npz_sha256": "c43c21a38c9627e6d9fcae948b47ee9b76a238c4b64367c0e6f645240830fb9e",
+    "order_dn_pooled": 3.2835625,
+    "order_up_pooled": 3.407375,
+    "proposal_modification": {
+      "insert_remove_attempts_per_spin_per_sweep": 3,
+      "move_added": "split_merge (M4), one attempt per spin per sweep, appended last",
+      "n_meas": "unchanged (16000 per chain)",
+      "rng": "own substreams m4_up/m4_dn; M1/M2/M3 streams unperturbed"
+    },
+    "safe_key": "x1_y6",
+    "sampler_class": "SplitMergeSampler",
+    "source_digest": "0667ac58cab4e9bed604e8b86103e2f267f4dac36dc8d6d9e4c8a06ad097ca01",
+    "wall_seconds": 73.5
+  },
+  "arm_d_acceptance_keys_with_split_merge": [
+    "split_merge/dn",
+    "split_merge/up"
+  ],
+  "arm_d_json_sha256_after_patch": "5788858c9558bb681fc758dd4ce39e0376de3b361efb7435ce7c719ef3d9a744",
+  "arm_d_json_sha256_before_patch": "bc2fd315d6330214cffdfb56985788536442ad8bd4a0b46e235059de9e9bf660",
+  "arm_d_json_sha256_patched": "5788858c9558bb681fc758dd4ce39e0376de3b361efb7435ce7c719ef3d9a744",
+  "arm_d_json_sha256_unpatched": "bc2fd315d6330214cffdfb56985788536442ad8bd4a0b46e235059de9e9bf660",
+  "arm_d_payload_as_written_by_e2_builder": {
+    "criteria": "docs/P6_E2_criteria.md (written before this run)",
+    "experiment": "P6-C/E2"
+  },
+  "arm_d_run_log": {
+    "path": "results/_p6_e2f_armD_run.log",
+    "sha256": "a00710c955331243e5bc7e72a8e93aa12c7d8b9bea6ae6fe6d01078c58b95cbb"
+  },
+  "completed_by": "tools/p6_e2f_finalize_arm_d.py",
+  "completion_note": "arm D's sampling and both artifacts were written by tools/p6_e2f_arm_d.py, which then crashed in its step 4 on a path it had built itself.  This manifest was written by the completion tool, without re-sampling.  Step 4 of p6_e2f_arm_d.py is fixed; both paths call the same patch_provenance/build_manifest.",
+  "created_utc": "2026-10-12T07:26:13.575983+00:00",
+  "criteria": "docs/P6_E2F_criteria.md (written before this run)",
+  "experiment": "P6-C/E2-F",
+  "point": {
+    "U": 6.0,
+    "beta": 10.0,
+    "eps_d": -6.0,
+    "n_tau": 64,
+    "x": 1.0,
+    "y": 6.0
+  },
+  "preconditions": {
+    "P2_arm_c_bitwise_rerun": {
+      "all_bitwise": true,
+      "class": "ArmC",
+      "cpu_seconds": 52.33,
+      "n_compared": 14,
+      "note": "executed by the crashed arm D run, not by this tool: it is sampler time and is not spent twice.  The per-channel booleans are not in the log and are reported as the aggregate verdict the run printed.",
+      "source": "results/_p6_e2f_armD_run.log",
+      "source_sha256": "a00710c955331243e5bc7e72a8e93aa12c7d8b9bea6ae6fe6d01078c58b95cbb",
+      "wall_seconds": 53.52
+    },
+    "P2_artifact_and_baseline": {
+      "arm_a_npz_sha256_actual": "3a19ce12ea68e9479bd7e45763f1560fe80577894156d1968b409b10444f6c40",
+      "arm_a_npz_sha256_recorded": "3a19ce12ea68e9479bd7e45763f1560fe80577894156d1968b409b10444f6c40",
+      "arm_a_npz_unmodified": true,
+      "arm_c_npz_sha256_actual": "b3e908dc17bd019185e1f76575f20fd210d5f3213516c1904c19b408bcaacca0",
+      "arm_c_npz_sha256_recorded": "b3e908dc17bd019185e1f76575f20fd210d5f3213516c1904c19b408bcaacca0",
+      "arm_c_npz_unmodified": true,
+      "baseline_check_exit_code": 0,
+      "baseline_check_ok": true,
+      "baseline_check_tail": [
+        "    results/_p6_e2f_instrument_legacy.json",
+        "",
+        "VERDICT: P5 baseline intact  (133/133 files bit-identical, 42 P6 files added)"
+      ]
+    }
+  },
+  "source_digest": "0667ac58cab4e9bed604e8b86103e2f267f4dac36dc8d6d9e4c8a06ad097ca01",
+  "source_digest_equals_arm_c": true,
+  "task": "2 and 3"
+}

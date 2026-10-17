@@ -1,0 +1,22 @@
+{
+  "stage": "P6-M",
+  "created_utc": "2026-10-13T07:23:24.876268+00:00",
+  "manifest": "checkpoints\\P6_M_manifest\\p6m_artifacts_sha256_v1.txt",
+  "n_files": 528,
+  "n_in_p5_baseline": 133,
+  "n_previously_uncovered": 395,
+  "checkpoint_v1": {
+    "self_check": {
+      "recorded": 528,
+      "ok": 528,
+      "changed": [],
+      "missing": [],
+      "clean": true
+    }
+  },
+  "deliverables": {
+    "docs/P6_M_independent_validation.md": "v1",
+    "docs/P6_M_statistical_results.md": "v1",
+    "docs/P6_M_decision_report.md": "v1"
+  }
+}

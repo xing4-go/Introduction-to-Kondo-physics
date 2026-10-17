@@ -1,0 +1,6 @@
+﻿    pilot: 6/7 artifacts byte-identical, manifest 538/538 OK, record ABSENT -> PRESERVED
+checkpoint manifest: 547 recorded, 0 changed, 0 missing -> clean
+P5 baseline: 133/133 OK
+frozen deliverables unchanged: True; pins present: True
+pilot preserved: True (record absent)
+ALL CHECKS PASS: True

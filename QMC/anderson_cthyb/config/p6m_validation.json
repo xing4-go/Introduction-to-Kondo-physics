@@ -1,0 +1,23 @@
+{
+  "_stage": "P6-M",
+  "_what": "Independent validation of the frozen corrected criteria M1' and M2' at one previously unmeasured Tier-1 point, both arms, 12 chains each at n_tau=128.",
+  "_unchanged_from": "config/p6l1_tier1.json (which is NOT modified): beta, gamma, D, n_bath, amplitude, p_complement, n_therm, n_meas, measure_every, rng, seeds.  The only differences are the rung field (128, the production rung, not the 64 reference rung) and the x/y fields (the point of this stage).",
+  "_point": "x0_y6 = (0.0, 6.0), i.e. eps_d = 0, U = 6 -- the exact particle-hole partner of the production point x1_y6.  It is the preferred candidate named in the P6-M authorization and it IS the pre-registered x0_y6 of docs/P6_L1_design.md section 4; docs/P6_M_design.md section 2 records the verification.  It is not in the M1'/M2' calibration set (the P6-C/E1 five-point run did not include it).",
+  "_n_tau": "128.  The authorization fixes n_tau = 128, and P6-G/P6-L1 both require the production rung to be at least 96 (the rung-64 bias is +4.5 %).",
+  "_seeds": "101-112, identical to the frozen P6-L1 list: 12 independent chains, i.e. the same sampler at the same point with different root seeds -- never the same chain run longer (P6-J S5').",
+  "_x_y": "required by tools/p5_run.config_from_json; the point actually sampled comes from the pre-declared POINTS tuple in tools/p6m_run.py, which is this point and no other.",
+  "beta": 10.0,
+  "n_tau": 128,
+  "gamma": 1.0,
+  "D": 10.0,
+  "n_bath": 4,
+  "amplitude": 2.0,
+  "p_complement": 1.0,
+  "seeds": [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112],
+  "n_therm": 3000,
+  "n_meas": 16000,
+  "measure_every": 1,
+  "rng": "numpy.random.PCG64(SeedSequence(seed).spawn(n))",
+  "x": [0.0],
+  "y": [6.0]
+}

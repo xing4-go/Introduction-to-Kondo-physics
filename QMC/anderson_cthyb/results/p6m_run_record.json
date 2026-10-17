@@ -1,0 +1,58 @@
+{
+  "stage": "P6-M",
+  "kind": "run record",
+  "created_utc": "2026-10-13T07:11:25.112332+00:00",
+  "design_sha256": "a30bd56271c2c8900e8c6d3523dc536a1c813b6507d1cb28cb8387b9ab4642b9",
+  "config": "config/p6m_validation.json",
+  "cells": [
+    "x0_y6_ntau128_D",
+    "x0_y6_ntau128_E"
+  ],
+  "chains_per_cell": 12,
+  "sweeps_per_chain": 19000,
+  "cost": {
+    "cells": [
+      {
+        "cell": "x0_y6_ntau128_D",
+        "projected_seconds": 568.2,
+        "measured_seconds": 1358.3,
+        "ratio": 2.391,
+        "stop_threshold_ratio": 3.0
+      },
+      {
+        "cell": "x0_y6_ntau128_E",
+        "projected_seconds": 403.3,
+        "measured_seconds": 677.7,
+        "ratio": 1.68,
+        "stop_threshold_ratio": 3.0
+      }
+    ],
+    "projected_total_seconds": 971.5,
+    "basis": "P6-L1 settled medians at n_tau=128: {\"D\": 2.492, \"E\": 1.769}"
+  },
+  "cpu_seconds_single_core": 2035.985,
+  "p6m_budget_seconds": 13124.808999999997,
+  "wall_seconds_this_invocation": 2263.29,
+  "status": {
+    "stage": "P6-M",
+    "cells": [
+      {
+        "cell": "x0_y6_ntau128_D",
+        "chains": 12,
+        "complete": true,
+        "sidecar": true
+      },
+      {
+        "cell": "x0_y6_ntau128_E",
+        "chains": 12,
+        "complete": true,
+        "sidecar": true
+      }
+    ],
+    "cells_complete": 2,
+    "chains_done": 24,
+    "chains_total": 24,
+    "cpu_seconds_single_core": 2035.985,
+    "p6m_budget_seconds": 13124.808999999997
+  }
+}

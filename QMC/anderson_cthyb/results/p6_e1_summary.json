@@ -1,0 +1,82 @@
+{
+  "a1": {
+    "x=0.000000,y=1.000000": {
+      "bitwise_identical": false,
+      "keys_only_in_recomputed": [],
+      "max_abs": 0.0,
+      "max_abs_at": "<none>",
+      "max_rel": 0.0,
+      "max_rel_at": "<none>",
+      "n_bitwise_identical": 163,
+      "n_compared": 188,
+      "n_violations": 0,
+      "pass": true
+    },
+    "x=0.250000,y=6.000000": {
+      "bitwise_identical": false,
+      "keys_only_in_recomputed": [],
+      "max_abs": 0.0,
+      "max_abs_at": "<none>",
+      "max_rel": 0.0,
+      "max_rel_at": "<none>",
+      "n_bitwise_identical": 156,
+      "n_compared": 181,
+      "n_violations": 0,
+      "pass": true
+    },
+    "x=0.500000,y=6.000000": {
+      "bitwise_identical": false,
+      "keys_only_in_recomputed": [],
+      "max_abs": 0.0,
+      "max_abs_at": "<none>",
+      "max_rel": 0.0,
+      "max_rel_at": "<none>",
+      "n_bitwise_identical": 160,
+      "n_compared": 185,
+      "n_violations": 0,
+      "pass": true
+    },
+    "x=1.000000,y=3.000000": {
+      "bitwise_identical": false,
+      "keys_only_in_recomputed": [],
+      "max_abs": 0.0,
+      "max_abs_at": "<none>",
+      "max_rel": 0.0,
+      "max_rel_at": "<none>",
+      "n_bitwise_identical": 161,
+      "n_compared": 186,
+      "n_violations": 0,
+      "pass": true
+    },
+    "x=1.000000,y=6.000000": {
+      "bitwise_identical": false,
+      "keys_only_in_recomputed": [],
+      "max_abs": 0.0,
+      "max_abs_at": "<none>",
+      "max_rel": 0.0,
+      "max_rel_at": "<none>",
+      "n_bitwise_identical": 158,
+      "n_compared": 183,
+      "n_violations": 0,
+      "pass": true
+    }
+  },
+  "a1_pass": true,
+  "a2_pass": true,
+  "a3": {
+    "n_binning_plateau_span_zero": 34,
+    "n_binning_rising_at_top": 33,
+    "n_error_lt_binning": 3,
+    "n_estimator_branch": 28,
+    "n_flagged": 28,
+    "n_max_of_two_holds": 5,
+    "n_rows": 40,
+    "n_thermalisation_drift_3sigma": 0,
+    "n_thermalisation_rows": 40,
+    "n_window_branch": 1
+  },
+  "manifest": {
+    "points": 5,
+    "total_wall_seconds": 320.2
+  }
+}

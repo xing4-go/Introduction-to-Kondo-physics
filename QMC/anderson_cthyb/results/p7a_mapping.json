@@ -1,0 +1,701 @@
+{
+  "A_coordinate_mapping": {
+    "code_read": "src/phase_scan.py::point_of -> U = y*gamma, eps_d = -x*U",
+    "conclusion": "X = eps_d/U = -x_P5 exactly; Y_nominal = Gamma/U = 1/y_P5",
+    "particle_hole_symmetry": "X = -1/2 <-> x_P5 = 1/2 (eps_d = -U/2).  Verified below by the exact diagonalisation identity n_up = n_dn = 1/2, D_occ = 1/4, M_loc^2 = 1/2.",
+    "rows": [
+      {
+        "D_over_U": 1.6666666666666667,
+        "U": 6.0,
+        "X = eps_d/U": -0.0,
+        "X agrees with -x": true,
+        "Y_nominal = Gamma/U": 0.16666666666666666,
+        "beta_times_U": 60.0,
+        "eps_d": -0.0,
+        "n_bath": 4,
+        "particle_hole_symmetric": false,
+        "x_P5": 0.0,
+        "y_P5": 6.0,
+        "y_P5 * Y_nominal": 1.0
+      },
+      {
+        "D_over_U": 1.6666666666666667,
+        "U": 6.0,
+        "X = eps_d/U": -0.5,
+        "X agrees with -x": true,
+        "Y_nominal = Gamma/U": 0.16666666666666666,
+        "beta_times_U": 60.0,
+        "eps_d": -3.0,
+        "n_bath": 4,
+        "particle_hole_symmetric": true,
+        "x_P5": 0.5,
+        "y_P5": 6.0,
+        "y_P5 * Y_nominal": 1.0
+      },
+      {
+        "D_over_U": 1.6666666666666667,
+        "U": 6.0,
+        "X = eps_d/U": -1.0,
+        "X agrees with -x": true,
+        "Y_nominal = Gamma/U": 0.16666666666666666,
+        "beta_times_U": 60.0,
+        "eps_d": -6.0,
+        "n_bath": 4,
+        "particle_hole_symmetric": false,
+        "x_P5": 1.0,
+        "y_P5": 6.0,
+        "y_P5 * Y_nominal": 1.0
+      },
+      {
+        "D_over_U": 3.3333333333333335,
+        "U": 3.0,
+        "X = eps_d/U": -0.0,
+        "X agrees with -x": true,
+        "Y_nominal = Gamma/U": 0.3333333333333333,
+        "beta_times_U": 30.0,
+        "eps_d": -0.0,
+        "n_bath": 4,
+        "particle_hole_symmetric": false,
+        "x_P5": 0.0,
+        "y_P5": 3.0,
+        "y_P5 * Y_nominal": 1.0
+      },
+      {
+        "D_over_U": 3.3333333333333335,
+        "U": 3.0,
+        "X = eps_d/U": -0.5,
+        "X agrees with -x": true,
+        "Y_nominal = Gamma/U": 0.3333333333333333,
+        "beta_times_U": 30.0,
+        "eps_d": -1.5,
+        "n_bath": 4,
+        "particle_hole_symmetric": true,
+        "x_P5": 0.5,
+        "y_P5": 3.0,
+        "y_P5 * Y_nominal": 1.0
+      },
+      {
+        "D_over_U": 3.3333333333333335,
+        "U": 3.0,
+        "X = eps_d/U": -1.0,
+        "X agrees with -x": true,
+        "Y_nominal = Gamma/U": 0.3333333333333333,
+        "beta_times_U": 30.0,
+        "eps_d": -3.0,
+        "n_bath": 4,
+        "particle_hole_symmetric": false,
+        "x_P5": 1.0,
+        "y_P5": 3.0,
+        "y_P5 * Y_nominal": 1.0
+      },
+      {
+        "D_over_U": 10.0,
+        "U": 1.0,
+        "X = eps_d/U": -0.5,
+        "X agrees with -x": true,
+        "Y_nominal = Gamma/U": 1.0,
+        "beta_times_U": 10.0,
+        "eps_d": -0.5,
+        "n_bath": 4,
+        "particle_hole_symmetric": true,
+        "x_P5": 0.5,
+        "y_P5": 1.0,
+        "y_P5 * Y_nominal": 1.0
+      }
+    ]
+  },
+  "B_gamma": {
+    "D_BAND": 10.0,
+    "GAMMA_constant_in_phase_scan": 1.0,
+    "N_BATH": 4,
+    "appears_as": [
+      "Parameters(gamma=point.gamma)            -- the Hamiltonian's Gamma (energy unit)",
+      "flat_band_discretisation(D, gamma, n_bath) -> |V_k|^2 = (gamma/pi) w_k",
+      "Hybridization(beta, gamma, D)             -- the kernel's Gamma"
+    ],
+    "continuation_check": {
+      "omega=0.0": {
+        "Delta_R": [
+          6.3661977236758144e-27,
+          -0.9999999999999364
+        ],
+        "inside_band": true,
+        "minus_Im_over_Gamma": 0.9999999999999364,
+        "z": [
+          0.0,
+          1e-12
+        ]
+      },
+      "omega=0.5": {
+        "Delta_R": [
+          0.03185755430215321,
+          -0.9999999999999363
+        ],
+        "inside_band": true,
+        "minus_Im_over_Gamma": 0.9999999999999363,
+        "z": [
+          0.5,
+          1e-12
+        ]
+      },
+      "omega=10.5": {
+        "Delta_R": [
+          1.1820667018879527,
+          -6.210924608464208e-13
+        ],
+        "inside_band": false,
+        "minus_Im_over_Gamma": 6.210924608464208e-13,
+        "z": [
+          10.5,
+          1e-12
+        ]
+      },
+      "omega=2.0": {
+        "Delta_R": [
+          0.1290635524134082,
+          -0.9999999999999337
+        ],
+        "inside_band": true,
+        "minus_Im_over_Gamma": 0.9999999999999337,
+        "z": [
+          2.0,
+          1e-12
+        ]
+      },
+      "omega=20.0": {
+        "Delta_R": [
+          0.3496991525660598,
+          -2.1220659078919385e-14
+        ],
+        "inside_band": false,
+        "minus_Im_over_Gamma": 2.1220659078919385e-14,
+        "z": [
+          20.0,
+          1e-12
+        ]
+      },
+      "omega=9.0": {
+        "Delta_R": [
+          0.9372440363335864,
+          -0.999999999999665
+        ],
+        "inside_band": true,
+        "minus_Im_over_Gamma": 0.999999999999665,
+        "z": [
+          9.0,
+          1e-12
+        ]
+      }
+    },
+    "matsubara_closed_form": "Delta(i w_n) = -i Gamma sgn(w_n) [1 - (2/pi) arctan(|w_n|/D)]",
+    "matsubara_generic": "Delta(z) = (Gamma/pi) log((z + D)/(z - D))",
+    "source_definition": "src/hybridization.py module docstring: 'Gamma = pi rho_0 |V|^2', flat band rho(eps) = rho_0 on |eps| <= D, mu = 0",
+    "tau_kernel": "Delta(tau) = -(Gamma/pi) int_-D^D d eps e^{-eps tau}/(1 + e^{-beta eps})"
+  },
+  "C_discrete_bath": {
+    "2": {
+      "Delta_disc_at_Fermi_level": 0.0,
+      "V_k_squared": [
+        3.183098861837907,
+        3.183098861837907
+      ],
+      "continuum_moments": {
+        "m_0": 6.366197723675814,
+        "m_2": 212.2065907891938,
+        "m_4": 12732.395447351628
+      },
+      "discrete_moments": {
+        "m_0": 6.366197723675814,
+        "m_2": 212.20659078919377,
+        "m_4": 7073.553026306458
+      },
+      "eps_k": [
+        -5.773502691896257,
+        5.773502691896257
+      ],
+      "lowest_pole_pair": {
+        "eps": -5.773502691896257,
+        "weight_each": 3.183098861837907
+      },
+      "moment_relative_difference": {
+        "m_0": 0.0,
+        "m_2": -1.3393415032353146e-16,
+        "m_4": -0.4444444444444446
+      },
+      "n_bath": 2,
+      "small_omega_slope_dDelta_domega": -0.19098593171027445,
+      "total_weight_sum_V_k_squared": 6.366197723675814
+    },
+    "4": {
+      "Delta_disc_at_Fermi_level": 0.0,
+      "V_k_squared": [
+        1.1072563616418298,
+        2.075842500196077,
+        2.075842500196077,
+        1.1072563616418298
+      ],
+      "continuum_moments": {
+        "m_0": 6.366197723675814,
+        "m_2": 212.2065907891938,
+        "m_4": 12732.395447351628
+      },
+      "discrete_moments": {
+        "m_0": 6.366197723675814,
+        "m_2": 212.20659078919368,
+        "m_4": 12732.395447351617
+      },
+      "eps_k": [
+        -8.611363115940526,
+        -3.3998104358485626,
+        3.3998104358485626,
+        8.611363115940526
+      ],
+      "lowest_pole_pair": {
+        "eps": -3.3998104358485626,
+        "weight_each": 2.075842500196077
+      },
+      "moment_relative_difference": {
+        "m_0": 0.0,
+        "m_2": -5.357366012941258e-16,
+        "m_4": -8.571785620706013e-16
+      },
+      "n_bath": 4,
+      "small_omega_slope_dDelta_domega": -0.3890454164468555,
+      "total_weight_sum_V_k_squared": 6.366197723675814
+    },
+    "6": {
+      "Delta_disc_at_Fermi_level": 0.0,
+      "V_k_squared": [
+        0.5453427966970941,
+        1.1483397525643835,
+        1.4894163125764297,
+        1.4894163125764297,
+        1.1483397525643835,
+        0.5453427966970941
+      ],
+      "continuum_moments": {
+        "m_0": 6.366197723675814,
+        "m_2": 212.2065907891938,
+        "m_4": 12732.395447351628
+      },
+      "discrete_moments": {
+        "m_0": 6.366197723675814,
+        "m_2": 212.2065907891938,
+        "m_4": 12732.395447351624
+      },
+      "eps_k": [
+        -9.32469514203152,
+        -6.612093864662645,
+        -2.386191860831969,
+        2.386191860831969,
+        6.612093864662645,
+        9.32469514203152
+      ],
+      "lowest_pole_pair": {
+        "eps": -2.386191860831969,
+        "weight_each": 1.4894163125764297
+      },
+      "moment_relative_difference": {
+        "m_0": 0.0,
+        "m_2": 0.0,
+        "m_4": -2.857261873568671e-16
+      },
+      "n_bath": 6,
+      "small_omega_slope_dDelta_domega": -0.5882366696676453,
+      "total_weight_sum_V_k_squared": 6.366197723675814
+    },
+    "8": {
+      "Delta_disc_at_Fermi_level": 0.0,
+      "V_k_squared": [
+        0.32222043865141653,
+        0.7078608176628725,
+        0.9985592674448891,
+        1.1544583380787292,
+        1.1544583380787292,
+        0.9985592674448891,
+        0.7078608176628725,
+        0.32222043865141653
+      ],
+      "continuum_moments": {
+        "m_0": 6.366197723675814,
+        "m_2": 212.2065907891938,
+        "m_4": 12732.395447351628
+      },
+      "discrete_moments": {
+        "m_0": 6.366197723675814,
+        "m_2": 212.2065907891942,
+        "m_4": 12732.39544735167
+      },
+      "eps_k": [
+        -9.602898564975362,
+        -7.966664774136268,
+        -5.25532409916329,
+        -1.8343464249564978,
+        1.8343464249564978,
+        5.25532409916329,
+        7.966664774136268,
+        9.602898564975362
+      ],
+      "lowest_pole_pair": {
+        "eps": -1.8343464249564978,
+        "weight_each": 1.1544583380787292
+      },
+      "moment_relative_difference": {
+        "m_0": 0.0,
+        "m_2": 1.8750781045294406e-15,
+        "m_4": 3.285851154603972e-15
+      },
+      "n_bath": 8,
+      "small_omega_slope_dDelta_domega": -0.787797479944503,
+      "total_weight_sum_V_k_squared": 6.366197723675814
+    }
+  },
+  "D_finite_bath_control": {
+    "D1_bath_kernel_ladder": {
+      "n_tau=128": {
+        "by_n_bath": {
+          "12": {
+            "max_abs_dev": 0.10666081887717901,
+            "max_abs_dev_over_scale": 0.048276036321266744,
+            "rms_dev_over_scale": 0.041827635948938395,
+            "value_at_tau_beta_over_2": -0.003026408629778261
+          },
+          "16": {
+            "max_abs_dev": 0.08965276852733808,
+            "max_abs_dev_over_scale": 0.04057797751123325,
+            "rms_dev_over_scale": 0.034092172099971875,
+            "value_at_tau_beta_over_2": -0.010428224959051003
+          },
+          "2": {
+            "max_abs_dev": 0.466799152422731,
+            "max_abs_dev_over_scale": 0.21127920331312863,
+            "rms_dev_over_scale": 0.10039447065330931,
+            "value_at_tau_beta_over_2": -1.8487505714653136e-12
+          },
+          "24": {
+            "max_abs_dev": 0.06689210521924559,
+            "max_abs_dev_over_scale": 0.030276213282113003,
+            "rms_dev_over_scale": 0.02273407411414402,
+            "value_at_tau_beta_over_2": -0.03310789478075442
+          },
+          "4": {
+            "max_abs_dev": 0.26429693306700297,
+            "max_abs_dev_over_scale": 0.1196241363478973,
+            "rms_dev_over_scale": 0.0744184188864236,
+            "value_at_tau_beta_over_2": -1.7204015927790658e-07
+          },
+          "6": {
+            "max_abs_dev": 0.18644588287563216,
+            "max_abs_dev_over_scale": 0.08438776589573395,
+            "rms_dev_over_scale": 0.06133119863654215,
+            "value_at_tau_beta_over_2": -1.9610845234885965e-05
+          },
+          "8": {
+            "max_abs_dev": 0.14616726229148694,
+            "max_abs_dev_over_scale": 0.06615715252935975,
+            "rms_dev_over_scale": 0.052901044901702006,
+            "value_at_tau_beta_over_2": -0.0002399803146758431
+          }
+        },
+        "exact_endpoint_Delta_0plus": -3.183098861837907,
+        "h": 0.078125,
+        "n_tau": 128,
+        "scale_max_abs_continuum": 2.2093947019049778
+      },
+      "n_tau=96": {
+        "by_n_bath": {
+          "12": {
+            "max_abs_dev": 0.106648056624775,
+            "max_abs_dev_over_scale": 0.053915997019550084,
+            "rms_dev_over_scale": 0.046781270446471714,
+            "value_at_tau_beta_over_2": -0.003026408629778261
+          },
+          "16": {
+            "max_abs_dev": 0.0896527661957549,
+            "max_abs_dev_over_scale": 0.04532401647046833,
+            "rms_dev_over_scale": 0.03812969791224647,
+            "value_at_tau_beta_over_2": -0.010428224959051003
+          },
+          "2": {
+            "max_abs_dev": 0.46714153297570166,
+            "max_abs_dev_over_scale": 0.23616371734030295,
+            "rms_dev_over_scale": 0.11228356074918619,
+            "value_at_tau_beta_over_2": -1.8487505714653136e-12
+          },
+          "24": {
+            "max_abs_dev": 0.06689210521924559,
+            "max_abs_dev_over_scale": 0.0338173489491833,
+            "rms_dev_over_scale": 0.02542646375669472,
+            "value_at_tau_beta_over_2": -0.03310789478075442
+          },
+          "4": {
+            "max_abs_dev": 0.2640004315580595,
+            "max_abs_dev_over_scale": 0.1334655963879764,
+            "rms_dev_over_scale": 0.08323177010333964,
+            "value_at_tau_beta_over_2": -1.7204015927790658e-07
+          },
+          "6": {
+            "max_abs_dev": 0.18655172796836678,
+            "max_abs_dev_over_scale": 0.09431135200636949,
+            "rms_dev_over_scale": 0.06859463426823534,
+            "value_at_tau_beta_over_2": -1.9610845234885965e-05
+          },
+          "8": {
+            "max_abs_dev": 0.14615329946743022,
+            "max_abs_dev_over_scale": 0.07388789920671471,
+            "rms_dev_over_scale": 0.05916609993136072,
+            "value_at_tau_beta_over_2": -0.0002399803146758431
+          }
+        },
+        "exact_endpoint_Delta_0plus": -3.183098861837907,
+        "h": 0.10416666666666667,
+        "n_tau": 96,
+        "scale_max_abs_continuum": 1.9780410735259915
+      },
+      "normalisation": "max |Delta_continuum| on the lattice, i.e. |Delta(0+)| = Gamma*D/pi"
+    },
+    "D2_ed_n_bath_ladder": {
+      "x0.5_y3": {
+        "U": 3.0,
+        "X": -0.5,
+        "Y_nominal": 0.3333333333333333,
+        "beta": 10.0,
+        "by_n_bath": {
+          "4": {
+            "D_occ": 0.08046375468242853,
+            "M_loc^2": 0.8390724906351411,
+            "beta_times_sz2": 2.0976812265878526,
+            "chi_loc": 1.6643154741663524,
+            "four_sz2": 0.8390724906351411,
+            "half_filling_identity": 0.839072490635143,
+            "n_dn": 0.500000000000006,
+            "n_up": 0.49999999999999223,
+            "sz2": 0.20976812265878528
+          },
+          "5": {
+            "D_occ": 0.19304984885796347,
+            "M_loc^2": 0.6139003022840738,
+            "beta_times_sz2": 1.5347507557101845,
+            "chi_loc": 0.13455313491622028,
+            "four_sz2": 0.6139003022840738,
+            "half_filling_identity": 0.613900302284073,
+            "n_dn": 0.500000000000001,
+            "n_up": 0.4999999999999999,
+            "sz2": 0.15347507557101844
+          }
+        },
+        "eps_d": -1.5,
+        "particle_hole_symmetric": true,
+        "relative_to_n_bath_4": {
+          "D_occ": {
+            "5": 1.399215020724371
+          },
+          "M_loc^2": {
+            "5": -0.26835844443025636
+          },
+          "chi_loc": {
+            "5": -0.9191540684414911
+          },
+          "n_up": {
+            "5": 1.5321077739827397e-14
+          }
+        }
+      },
+      "x0.5_y6": {
+        "U": 6.0,
+        "X": -0.5,
+        "Y_nominal": 0.16666666666666666,
+        "beta": 10.0,
+        "by_n_bath": {
+          "4": {
+            "D_occ": 0.05536052672092418,
+            "M_loc^2": 0.8892789465581515,
+            "beta_times_sz2": 2.223197366395379,
+            "chi_loc": 1.902883023224683,
+            "four_sz2": 0.8892789465581515,
+            "half_filling_identity": 0.8892789465581517,
+            "n_dn": 0.49999999999992195,
+            "n_up": 0.5000000000000777,
+            "sz2": 0.22231973663953788
+          },
+          "5": {
+            "D_occ": 0.1441821765417143,
+            "M_loc^2": 0.7116356469165699,
+            "beta_times_sz2": 1.7790891172914247,
+            "chi_loc": 0.20105500284235708,
+            "four_sz2": 0.7116356469165699,
+            "half_filling_identity": 0.7116356469165714,
+            "n_dn": 0.4999999999999961,
+            "n_up": 0.5000000000000023,
+            "sz2": 0.17790891172914247
+          }
+        },
+        "eps_d": -3.0,
+        "particle_hole_symmetric": true,
+        "relative_to_n_bath_4": {
+          "D_occ": {
+            "5": 1.6044220509054317
+          },
+          "M_loc^2": {
+            "5": -0.19976105397426638
+          },
+          "chi_loc": {
+            "5": -0.894341901005747
+          },
+          "n_up": {
+            "5": -1.5076828674407283e-13
+          }
+        }
+      },
+      "x0_y3": {
+        "U": 3.0,
+        "X": -0.0,
+        "Y_nominal": 0.3333333333333333,
+        "beta": 10.0,
+        "by_n_bath": {
+          "4": {
+            "D_occ": 0.019206492474823134,
+            "M_loc^2": 0.36438521138737406,
+            "beta_times_sz2": 0.9109630284684351,
+            "chi_loc": 0.37640795353231277,
+            "four_sz2": 0.36438521138737406,
+            "half_filling_identity": 0.9615870150503537,
+            "n_dn": 0.20139909816850712,
+            "n_up": 0.20139909816851312,
+            "sz2": 0.09109630284684352
+          },
+          "5": {
+            "D_occ": 0.08202457708460847,
+            "M_loc^2": 0.5395539654315815,
+            "beta_times_sz2": 1.3488849135789538,
+            "chi_loc": 0.10646210305852348,
+            "four_sz2": 0.5395539654315815,
+            "half_filling_identity": 0.835950845830783,
+            "n_dn": 0.3518015598003986,
+            "n_up": 0.3518015598004,
+            "sz2": 0.13488849135789538
+          }
+        },
+        "eps_d": -0.0,
+        "particle_hole_symmetric": false,
+        "relative_to_n_bath_4": {
+          "D_occ": {
+            "5": 3.270669264163175
+          },
+          "M_loc^2": {
+            "5": 0.48072410342138555
+          },
+          "chi_loc": {
+            "5": -0.7171629821860706
+          },
+          "n_up": {
+            "5": 0.7467881584357606
+          }
+        }
+      },
+      "x1_y3": {
+        "U": 3.0,
+        "X": -1.0,
+        "Y_nominal": 0.3333333333333333,
+        "beta": 10.0,
+        "by_n_bath": {
+          "4": {
+            "D_occ": 0.6164082961378178,
+            "M_loc^2": 0.3643852113873591,
+            "beta_times_sz2": 0.9109630284683977,
+            "chi_loc": 0.37640795353227396,
+            "four_sz2": 0.3643852113873591,
+            "half_filling_identity": -0.23281659227563556,
+            "n_dn": 0.7986009018315037,
+            "n_up": 0.7986009018314911,
+            "sz2": 0.09109630284683977
+          },
+          "5": {
+            "D_occ": 0.37842145748381023,
+            "M_loc^2": 0.5395539654315809,
+            "beta_times_sz2": 1.348884913578952,
+            "chi_loc": 0.10646210305851846,
+            "four_sz2": 0.5395539654315809,
+            "half_filling_identity": 0.24315708503237954,
+            "n_dn": 0.6481984401995999,
+            "n_up": 0.6481984401996013,
+            "sz2": 0.1348884913578952
+          }
+        },
+        "eps_d": -3.0,
+        "particle_hole_symmetric": false,
+        "relative_to_n_bath_4": {
+          "D_occ": {
+            "5": -0.38608636539310626
+          },
+          "M_loc^2": {
+            "5": 0.48072410342144467
+          },
+          "chi_loc": {
+            "5": -0.7171629821860548
+          },
+          "n_up": {
+            "5": -0.18833244651610168
+          }
+        }
+      },
+      "x1_y6": {
+        "U": 6.0,
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "beta": 10.0,
+        "by_n_bath": {
+          "4": {
+            "D_occ": 0.6978276889870341,
+            "M_loc^2": 0.2936310544579852,
+            "beta_times_sz2": 0.734077636144963,
+            "chi_loc": 0.2086925967120773,
+            "four_sz2": 0.2936310544579852,
+            "half_filling_identity": -0.39565537797406813,
+            "n_dn": 0.8446432162160279,
+            "n_up": 0.8446432162160257,
+            "sz2": 0.0734077636144963
+          },
+          "5": {
+            "D_occ": 0.4296700139571634,
+            "M_loc^2": 0.5327491791260455,
+            "beta_times_sz2": 1.3318729478151137,
+            "chi_loc": 0.11187485966086051,
+            "four_sz2": 0.5327491791260455,
+            "half_filling_identity": 0.14065997208567316,
+            "n_dn": 0.6960446035201867,
+            "n_up": 0.6960446035201855,
+            "sz2": 0.13318729478151137
+          }
+        },
+        "eps_d": -6.0,
+        "particle_hole_symmetric": false,
+        "relative_to_n_bath_4": {
+          "D_occ": {
+            "5": -0.38427491379587997
+          },
+          "M_loc^2": {
+            "5": 0.8143488947701714
+          },
+          "chi_loc": {
+            "5": -0.4639251155841975
+          },
+          "n_up": {
+            "5": -0.17593062945743787
+          }
+        }
+      }
+    },
+    "D3_feasibility": {
+      "dense_ed_dimension_formula": "2**(2*(n_bath+1))",
+      "n_bath_6_bytes_per_dense_matrix": 2147483648,
+      "n_bath_6_dimension": 16384,
+      "odd_n_bath_caveat": "leggauss(5) contains the node eps = 0 with weight 0.5689, so the discrete hybridization has a pole at the Fermi level; odd n_bath is a structurally different bath, not a finer one",
+      "outcome": "n_bath = 6 raises numpy _ArrayMemoryError in small_bath_ed._annihilation_operators; the ED ladder is truncated at n_bath = 5"
+    }
+  },
+  "generated_utc": "2026-10-13T08:06:53.318598+00:00",
+  "scope": "section 3 (physical parameter mapping) and section 8.C (finite-bath systematic).  No Monte Carlo is run; no parameter point is added.",
+  "stage": "P7-A",
+  "tool": "tools/p7a_mapping.py"
+}

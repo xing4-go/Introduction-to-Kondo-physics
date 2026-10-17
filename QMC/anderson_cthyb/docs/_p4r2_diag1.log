@@ -1,0 +1,31 @@
+====================================================================================================
+P4-R2 diagnostic 1 -- chain vs target A (pi = w) and target B (pi = h^(2k) w)
+====================================================================================================
+  beta = 5.0   n_tau = 6   h = 0.833333   h^2 = 0.694444   h^4 = 0.482253
+  4096 configurations;  sum w = 6.043557658637e+02
+  k histogram: k=0: 4, k=1: 120, k=2: 1020, k=3: 1808, k=4: 1020, k=5: 120, k=6: 4
+  exact-side agreement of the two l_single routes: max |diff| = 4.441e-16 (both exact interval arithmetic; a nonzero value would be ordinary round-off)
+
+  target A: <k> = 0.713004   <n_up> = 0.500000   <D_occ> = 0.057484   <M_loc^2> = 8.850311e-01
+  target B: <k> = 0.494725   <n_up> = 0.500000   <D_occ> = 0.043136   <M_loc^2> = 9.137276e-01
+
+  chain: 160000 measurements over 4 seeds;  <sign> = 1.0000000000  (exactly 1 expected)
+
+  observable      measured (chain)          target A (pi=w)          target B (pi=h^2k w)     pull A     pull B
+  n_up            5.00409375e-01 +- 1.607e-03    5.00000000e-01    5.00000000e-01      +0.25      +0.25
+  D_occ           4.30291667e-02 +- 4.028e-04    5.74844536e-02    4.31361831e-02     -35.88      -0.27
+  M_loc^2         9.14012500e-01 +- 8.767e-04    8.85031093e-01    9.13727634e-01     +33.06      +0.32
+  k_mean          4.90300000e-01 +- 6.014e-03    7.13004445e-01    4.94725168e-01     -37.03      -0.74
+
+  worst |pull| against A: 37.03
+  worst |pull| against B: 0.74
+
+  largest single-configuration probability under A: index 63 (0,63)  p_A = 2.455725e-01  k = 0  cell = 1.0000
+  largest single-configuration probability under B: index 63 (0,63)  p_B = 3.053717e-01  k = 0  cell = 1.0000
+
+====================================================================================================
+  => The chain reproduces target B and not target A.  The reproducer's deviation is
+     a defect of ITS REFERENCE, which omits the lattice cell volume h^(2k).
+     P4's blocker 1 (the measure convention) is therefore closed, and
+     docs/P4_repro_blocked.py must be re-targeted, not the sampler.
+====================================================================================================

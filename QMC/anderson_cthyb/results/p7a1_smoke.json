@@ -1,0 +1,533 @@
+{
+  "record": "p7a1_smoke",
+  "stage": "P7-A1",
+  "purpose": "section 7 controlled smoke test -- runs and is internally consistent; NOT production certification",
+  "config_file": "config\\p7a1_smoke.json",
+  "point": {
+    "X": 0.0,
+    "Y": 0.16666666666666666,
+    "eps_d": 0.0,
+    "U": 6.0,
+    "gamma": 1.0,
+    "D": 10.0,
+    "beta": 10.0,
+    "note": "X = eps_d/U = 0 and Y = Gamma/U = 1/6, i.e. the P5/P6 production cell y = U/Gamma = 6 at x = 0. Chosen because it is a production-relevant point, not because it is easy: X = 0 keeps eps_d away from the U = 0 slice, which is a separate calculation."
+  },
+  "seeds": [
+    20261013,
+    20261014,
+    20261015,
+    20261016
+  ],
+  "sweeps": {
+    "n_therm": 3000,
+    "n_meas": 8000,
+    "measure_every": 2
+  },
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "mpmath": "1.3.0",
+    "mpmath_backend": "python",
+    "mpmath_gmpy": "None"
+  },
+  "preconditions": {
+    "pass": true,
+    "returncode": 0,
+    "tests": [
+      "tests/test_p7a1_kernel.py",
+      "tests/test_p7a1_proposals.py",
+      "tests/test_p7a1_geometry.py",
+      "tests/test_p7a1_regression.py"
+    ],
+    "summary_line": "  File \"<frozen runpy>\", line 198 in _run_module_as_main",
+    "tail": [
+      "  File \"D:\\anaconda\\Lib\\site-packages\\pluggy\\_hooks.py\", line 513 in __call__",
+      "  File \"D:\\anaconda\\Lib\\site-packages\\_pytest\\main.py\", line 342 in _main",
+      "  File \"D:\\anaconda\\Lib\\site-packages\\_pytest\\main.py\", line 289 in wrap_session",
+      "  File \"D:\\anaconda\\Lib\\site-packages\\_pytest\\main.py\", line 336 in pytest_cmdline_main",
+      "  File \"D:\\anaconda\\Lib\\site-packages\\pluggy\\_callers.py\", line 103 in _multicall",
+      "  File \"D:\\anaconda\\Lib\\site-packages\\pluggy\\_manager.py\", line 120 in _hookexec",
+      "  File \"D:\\anaconda\\Lib\\site-packages\\pluggy\\_hooks.py\", line 513 in __call__",
+      "  File \"D:\\anaconda\\Lib\\site-packages\\_pytest\\config\\__init__.py\", line 175 in main",
+      "  File \"D:\\anaconda\\Lib\\site-packages\\_pytest\\config\\__init__.py\", line 201 in console_main",
+      "  File \"D:\\anaconda\\Lib\\site-packages\\pytest\\__main__.py\", line 9 in <module>",
+      "  File \"<frozen runpy>\", line 88 in _run_code",
+      "  File \"<frozen runpy>\", line 198 in _run_module_as_main"
+    ],
+    "wall_seconds": 827.9210469722748
+  },
+  "manifest": {
+    "bath_type": "continuous_flat",
+    "time_domain": "continuous",
+    "beta": 10.0,
+    "gamma": 1.0,
+    "D": 10.0,
+    "U": 6.0,
+    "eps_d": 0.0,
+    "n_bath": null,
+    "n_tau": null,
+    "h": null,
+    "tau_prop": 1.25,
+    "cache_nodes": 4096,
+    "model_key": [
+      "continuous_flat",
+      "continuous",
+      10.0,
+      1.0,
+      10.0,
+      6.0,
+      0.0,
+      null,
+      null
+    ],
+    "kernel": "TauCache(Hybridization(beta=10, Gamma=1, D=10).tau, n_tau=4096)",
+    "bath": "continuous flat band, rho(eps) = rho_0 on |eps| <= D, Gamma = pi rho_0 |V|^2 = 1, D = 10; NO finite orbital set is used",
+    "record": "manifest",
+    "units": "all energies in units of Gamma; beta and tau in 1/Gamma",
+    "convention": "Continuous-bath, continuous-time CT-HYB for the single-orbital Anderson impurity model. The conduction band is a CONTINUOUS flat band, |eps| <= D, rho(eps) = rho_0, Gamma = pi rho_0 |V|^2; no finite set of bath orbitals is used anywhere in the production path. Segment endpoints are real numbers on the imaginary-time circle; nothing is rounded to a hidden time grid. M_loc^2 = <(n_up - n_dn)^2> = l_single / beta is measured from the cancellation-free single-occupancy time, never from l_up + l_dn - 2 l_up_dn and never from a product of impurity Green's functions. <S_z> = 0 identically (h = 0) and is never an order parameter. Any boundary in the (X, Y) plane is a crossover.",
+    "stage": "P7-A1",
+    "tool": "tools/p7a1_smoke.py",
+    "config_file": "config\\p7a1_smoke.json"
+  },
+  "tau_prop_default": 1.25,
+  "no_finite_bath_substitution": {
+    "eps_k_is_none": true,
+    "v_k_is_none": true,
+    "kernel_note": "TauCache (interpolated; error is measured, not assumed)"
+  },
+  "chains": [
+    {
+      "seed": 20261013,
+      "wall_seconds": 168.1320706999977,
+      "n_meas": 8000,
+      "mean_sign": 1.0,
+      "n_negative_sign": 0,
+      "sweeps_after_thermalisation": 15998
+    },
+    {
+      "seed": 20261014,
+      "wall_seconds": 175.62548170000082,
+      "n_meas": 8000,
+      "mean_sign": 1.0,
+      "n_negative_sign": 0,
+      "sweeps_after_thermalisation": 15998
+    },
+    {
+      "seed": 20261015,
+      "wall_seconds": 172.71633290000318,
+      "n_meas": 8000,
+      "mean_sign": 1.0,
+      "n_negative_sign": 0,
+      "sweeps_after_thermalisation": 15998
+    },
+    {
+      "seed": 20261016,
+      "wall_seconds": 168.47755830000096,
+      "n_meas": 8000,
+      "mean_sign": 1.0,
+      "n_negative_sign": 0,
+      "sweeps_after_thermalisation": 15998
+    }
+  ],
+  "aggregate_sampler_wall_seconds": 684.9619364999962,
+  "concurrent_workers": 1,
+  "diagnostics": {
+    "observables": {
+      "n_up": {
+        "value": 0.26528805141214234,
+        "error": 0.002783465298946434,
+        "tau_int": 7.602602932193718,
+        "n_eff": 2104.5423709091733,
+        "status": "OK",
+        "binning_error": 0.0032135658702434518
+      },
+      "n_dn": {
+        "value": 0.25244276930569026,
+        "error": 0.0026758533589279682,
+        "tau_int": 7.818638721694431,
+        "n_eff": 2046.3920344093517,
+        "status": "OK",
+        "binning_error": 0.003179745843100526
+      },
+      "double_occupancy": {
+        "value": 0.02146512509427661,
+        "error": 0.00022767502539459286,
+        "tau_int": 1.493399429023194,
+        "n_eff": 10713.811515560385,
+        "status": "OK",
+        "binning_error": 0.00020807209841123764
+      },
+      "local_moment_squared": {
+        "value": 0.47480057052927943,
+        "error": 0.002273171109323646,
+        "tau_int": 3.368721374748315,
+        "n_eff": 4749.5765366452715,
+        "status": "OK",
+        "binning_error": 0.0019103687735023355
+      },
+      "chi_loc_segments": {
+        "value": 0.19032985166490773,
+        "error": 0.0050666265912954166,
+        "tau_int": 4.952761648378629,
+        "n_eff": 3230.5208964049125,
+        "status": "OK",
+        "binning_error": 0.0043892510502994515
+      },
+      "order_up": {
+        "value": 6.981,
+        "error": 0.050695744079182,
+        "tau_int": 9.29937614810872,
+        "n_eff": 1720.545523180502,
+        "status": "OK",
+        "binning_error": 0.053955559495325676
+      },
+      "order_dn": {
+        "value": 6.92159375,
+        "error": 0.06720939323533939,
+        "tau_int": 9.539305931670349,
+        "n_eff": 1677.2708742761092,
+        "status": "OK",
+        "binning_error": 0.06392536056339676
+      },
+      "mean_sign": {
+        "value": 1.0,
+        "error": 0.0,
+        "tau_int": 0.5,
+        "n_eff": 32000.0,
+        "status": "OK",
+        "binning_error": 0.0
+      }
+    },
+    "n_d": 0.5177308207178326,
+    "c_eff": 0.0761319406659631,
+    "acceptance": {
+      "insert_remove:up": {
+        "attempted": 191976,
+        "proposed": 131200,
+        "accepted": 52571,
+        "void": 60776,
+        "rate_incl_void": 0.2738415218568988,
+        "rate": 0.4006935975609756
+      },
+      "insert_remove:dn": {
+        "attempted": 191976,
+        "proposed": 131819,
+        "accepted": 53262,
+        "void": 60157,
+        "rate_incl_void": 0.27744093011626453,
+        "rate": 0.4040540438024867
+      },
+      "shift:up": {
+        "attempted": 63992,
+        "proposed": 27361,
+        "accepted": 16671,
+        "void": 36631,
+        "rate_incl_void": 0.2605169396174522,
+        "rate": 0.6092979057782976
+      },
+      "shift:dn": {
+        "attempted": 63992,
+        "proposed": 27587,
+        "accepted": 16592,
+        "void": 36405,
+        "rate_incl_void": 0.2592824103012877,
+        "rate": 0.60144270852213
+      },
+      "complement:up": {
+        "attempted": 5185,
+        "proposed": 5185,
+        "accepted": 327,
+        "void": 0,
+        "rate_incl_void": 0.0630665380906461,
+        "rate": 0.0630665380906461
+      },
+      "complement:dn": {
+        "attempted": 5337,
+        "proposed": 5337,
+        "accepted": 306,
+        "void": 0,
+        "rate_incl_void": 0.05733558178752108,
+        "rate": 0.05733558178752108
+      },
+      "pair_complement:both": {
+        "attempted": 5416,
+        "proposed": 5416,
+        "accepted": 4,
+        "void": 0,
+        "rate_incl_void": 0.0007385524372230429,
+        "rate": 0.0007385524372230429
+      },
+      "split_merge:up": {
+        "attempted": 63992,
+        "proposed": 34379,
+        "accepted": 4800,
+        "void": 29613,
+        "rate_incl_void": 0.0750093761720215,
+        "rate": 0.13962011693184792
+      },
+      "split_merge:dn": {
+        "attempted": 63992,
+        "proposed": 34107,
+        "accepted": 4383,
+        "void": 29885,
+        "rate_incl_void": 0.06849293661707713,
+        "rate": 0.12850734453338025
+      }
+    },
+    "sectors": {
+      "up": {
+        "counts": {
+          "empty": 27,
+          "partial": 31973
+        },
+        "fraction": {
+          "empty": 0.00084375,
+          "partial": 0.99915625
+        },
+        "transitions": {
+          "empty->empty": 8,
+          "empty->partial": 19,
+          "empty->full": 0,
+          "partial->empty": 19,
+          "partial->partial": 31950,
+          "partial->full": 0,
+          "full->empty": 0,
+          "full->partial": 0,
+          "full->full": 0
+        },
+        "both_k0_sectors_visited": false
+      },
+      "dn": {
+        "counts": {
+          "empty": 59,
+          "partial": 31941
+        },
+        "fraction": {
+          "empty": 0.00184375,
+          "partial": 0.99815625
+        },
+        "transitions": {
+          "empty->empty": 13,
+          "empty->partial": 46,
+          "empty->full": 0,
+          "partial->empty": 46,
+          "partial->partial": 31891,
+          "partial->full": 0,
+          "full->empty": 0,
+          "full->partial": 0,
+          "full->full": 0
+        },
+        "both_k0_sectors_visited": false
+      }
+    },
+    "chi2_over_chains": {
+      "n_up": {
+        "chi2": 0.8551907831498476,
+        "dof": 3,
+        "ratio": 0.28506359438328255,
+        "p": 0.8362255711135705,
+        "means": [
+          0.26628705917119944,
+          0.26179505567645206,
+          0.2703709542583032,
+          0.26269913654261473
+        ],
+        "errors": [
+          0.005987101266248414,
+          0.008151677257397428,
+          0.007061268647282136,
+          0.007084869391971944
+        ]
+      },
+      "D_occ": {
+        "chi2": 4.048083890765192,
+        "dof": 3,
+        "ratio": 1.3493612969217308,
+        "p": 0.25631853109166536,
+        "means": [
+          0.02110883299761425,
+          0.021261299469909147,
+          0.02205718686935193,
+          0.021433181040231106
+        ],
+        "errors": [
+          0.00030701772128350713,
+          0.0003985879419520503,
+          0.00037652655054949696,
+          0.00041228632470862554
+        ]
+      },
+      "M_loc^2": {
+        "chi2": 7.084327387456547,
+        "dof": 3,
+        "ratio": 2.3614424624855155,
+        "p": 0.06925799247591015,
+        "means": [
+          0.46832067874553057,
+          0.47197115661974315,
+          0.47790563173584877,
+          0.48100481501599507
+        ],
+        "errors": [
+          0.0036423410396221045,
+          0.0038556600231834538,
+          0.003163739871882425,
+          0.00398901777003011
+        ]
+      },
+      "chi_loc": {
+        "chi2": 3.9892385323154764,
+        "dof": 3,
+        "ratio": 1.3297461774384922,
+        "p": 0.26262852122891583,
+        "means": [
+          0.18307933752361685,
+          0.1853422745196532,
+          0.18585577440582102,
+          0.2070420202105398
+        ],
+        "errors": [
+          0.008474594274053641,
+          0.007576112361805873,
+          0.007758085638108805,
+          0.010221968686213452
+        ]
+      }
+    },
+    "notes": [],
+    "spin_symmetry": {
+      "n_gap": 0.012845282106452083,
+      "n_sigma": 0.0038610711297417263,
+      "n_z": 3.326870102833699,
+      "k_gap": 0.05940624999999944,
+      "k_sigma": 0.08418527785072875
+    },
+    "estimator_identity": {
+      "l_single_over_beta": 0.4748005705292794,
+      "l_up_plus_l_dn_minus_2l_updn_over_beta": 0.4748005705292794
+    }
+  },
+  "raw_measurements_file": "results\\p7a1_smoke_chains.npz",
+  "raw_measurements_n": 32000,
+  "gates": {
+    "G7a_sign_is_unity": {
+      "value": {
+        "per_chain": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "n_negative": 0
+      },
+      "pass": true,
+      "criterion": "every chain <sign> = 1 to 1e-12 and no negative weight anywhere"
+    },
+    "G7b_all_measurements_finite": {
+      "value": true,
+      "pass": true,
+      "criterion": "no NaN or Inf in any retained per-measurement array"
+    },
+    "G7c_every_move_fires": {
+      "value": [
+        "complement:dn",
+        "complement:up",
+        "insert_remove:dn",
+        "insert_remove:up",
+        "pair_complement:both",
+        "shift:dn",
+        "shift:up",
+        "split_merge:dn",
+        "split_merge:up"
+      ],
+      "pass": true,
+      "criterion": "every recorded move accepted at least one proposal; at least 6 move:spin streams recorded (insert_remove, shift, complement, pair_complement, split_merge, x up/dn)"
+    },
+    "G7d_both_k0_sectors_visited": {
+      "value": {
+        "up": false,
+        "dn": false
+      },
+      "pass": false,
+      "criterion": "the empty and full sectors are both reached, per spin -- the P6-E2-F bottleneck (0 of 4032 proposals from full) is the failure this detects"
+    },
+    "G7e_sector_transitions_observed": {
+      "value": {
+        "up": {
+          "empty->partial": 19,
+          "partial->empty": 19,
+          "full->partial": 0,
+          "partial->full": 0
+        },
+        "dn": {
+          "empty->partial": 46,
+          "partial->empty": 46,
+          "full->partial": 0,
+          "partial->full": 0
+        }
+      },
+      "pass": false,
+      "criterion": "both k = 0 sectors are reachable from and return to the partial sector"
+    },
+    "G7f_spin_symmetry_within_errors": {
+      "value": {
+        "n_gap": 0.012845282106452083,
+        "n_sigma": 0.0038610711297417263,
+        "n_z": 3.326870102833699,
+        "k_gap": 0.05940624999999944,
+        "k_sigma": 0.08418527785072875
+      },
+      "pass": true,
+      "criterion": "|<n_up> - <n_dn>| < 4 combined binned standard errors (h = 0)"
+    },
+    "G7g_autocorrelation_resolved": {
+      "value": {
+        "n_up": {
+          "tau_int": 7.602602932193718,
+          "n_eff": 2104.5423709091733,
+          "error": 0.002783465298946434,
+          "status": "OK"
+        },
+        "n_dn": {
+          "tau_int": 7.818638721694431,
+          "n_eff": 2046.3920344093517,
+          "error": 0.0026758533589279682,
+          "status": "OK"
+        },
+        "local_moment_squared": {
+          "tau_int": 3.368721374748315,
+          "n_eff": 4749.5765366452715,
+          "error": 0.002273171109323646,
+          "status": "OK"
+        }
+      },
+      "pass": true,
+      "criterion": "binned error > 0 and tau_int finite for the occupation and the direct local-moment estimator"
+    },
+    "G7h_local_moment_estimator_identity": {
+      "value": {
+        "gap": 0.0,
+        "M_loc^2": 0.47480057052927943,
+        "in_range": true
+      },
+      "pass": true,
+      "criterion": "chain-mean <l_single>/beta equals <l_up + l_dn - 2 l_updn>/beta to 1e-12, and M_loc^2 lies in [0, 1]"
+    },
+    "G7i_within_wall_clock_budget": {
+      "value": {
+        "aggregate_sampler_seconds": 684.9619364999962,
+        "budget_seconds": 1200.0
+      },
+      "pass": true,
+      "criterion": "aggregate sampler wall clock <= 1200 s (authorization section 8)"
+    }
+  },
+  "all_gates_pass": false,
+  "decision": "FAIL",
+  "wall_seconds": 1513.8414593999914
+}

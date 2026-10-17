@@ -1,0 +1,31 @@
+P6-L2 task 3 -- reconstruct and calibrate M2 on the frozen 72-chain dataset
+  exact reproduction of P6-L1's frozen M2: True
+  failing cells reproduced: ['x1_y6_ntau128_E', 'x1_y6_ntau64_D', 'x1_y6_ntau64_E', 'x1_y6_ntau96_D', 'x1_y6_ntau96_E']
+  [all  ] n=288  q med=0.0741 p95=0.1775 max=0.2492 | 20% is at p96.9 | per-obs fail 0.0312 | per-cell obs 0.833 pred 0.782
+  [arm_D] n=144  q med=0.0738 p95=0.1757 max=0.2251 | 20% is at p97.2 | per-obs fail 0.0278 | per-cell obs 0.667 pred 0.741
+  [arm_E] n=144  q med=0.0790 p95=0.1820 max=0.2492 | 20% is at p96.5 | per-obs fail 0.0347 | per-cell obs 1.000 pred 0.817
+  block-bootstrapping the null (boot=40), joint over the 4 observables
+    x1_y6_ntau128_D  t_max p95=3.025 p99=3.333 | t_single p95=1.795 | q_single p95=0.1768 | corr(log tau,log bin)=0.6776
+    x1_y6_ntau64_D   t_max p95=3.511 p99=3.843 | t_single p95=1.791 | q_single p95=0.1741 | corr(log tau,log bin)=0.6723
+    x1_y6_ntau96_D   t_max p95=3.522 p99=4.424 | t_single p95=1.795 | q_single p95=0.1752 | corr(log tau,log bin)=0.7413
+    x1_y6_ntau128_E  t_max p95=3.598 p99=3.931 | t_single p95=1.863 | q_single p95=0.1825 | corr(log tau,log bin)=0.6819
+    x1_y6_ntau64_E   t_max p95=3.355 p99=3.665 | t_single p95=1.827 | q_single p95=0.1769 | corr(log tau,log bin)=0.7450
+    x1_y6_ntau96_E   t_max p95=3.338 p99=3.608 | t_single p95=1.734 | q_single p95=0.1712 | corr(log tau,log bin)=0.8050
+  calibrated t_crit (arm D, per-cell FWER 0.05) = 3.5215; Bonferroni-equivalent at alpha=0.05/48 would be 3.0781
+  arm E per-cell p95 (independent check): [3.598, 3.355, 3.338]
+  [D] observed |t| med=0.641 p95=1.704 max=2.188 | bootstrap t med=0.583 p95=1.795
+  [D] observed q med=0.0738 p95=0.1757 | bootstrap q med=0.0572 p95=0.1752
+  [D] per-cell family-wise p (P(t_max* >= t_max_obs), boot=40): D=0.951  D=0.585  D=0.537
+  [E] observed |t| med=0.650 p95=1.780 max=2.431 | bootstrap t med=0.566 p95=1.827
+  [E] observed q med=0.0790 p95=0.1820 | bootstrap q med=0.0560 p95=0.1769
+  [E] per-cell family-wise p (P(t_max* >= t_max_obs), boot=40): E=0.683  E=0.317  E=0.268
+  closed-form check (observed sd of q over 36 same-observable samples vs prediction):
+    D/M_loc2     n= 36 obs_sd=0.0557 pred=0.1020 ratio=0.546
+    D/n_up       n= 36 obs_sd=0.0369 pred=0.1217 ratio=0.303
+    D/n_dn       n= 36 obs_sd=0.0411 pred=0.1224 ratio=0.336
+    D/D_occ      n= 36 obs_sd=0.0535 pred=0.1018 ratio=0.525
+    E/M_loc2     n= 36 obs_sd=0.0538 pred=0.1030 ratio=0.522
+    E/n_up       n= 36 obs_sd=0.0328 pred=0.1247 ratio=0.263
+    E/n_dn       n= 36 obs_sd=0.0340 pred=0.1258 ratio=0.270
+    E/D_occ      n= 36 obs_sd=0.0543 pred=0.1030 ratio=0.527
+  -> results\p6l2_m2.json

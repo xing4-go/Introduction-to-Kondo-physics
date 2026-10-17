@@ -1,0 +1,24 @@
+{
+  "stage": "P7-A1R",
+  "purpose": "identification of the preserved failure, and of the divergence section 2 corrects",
+  "failing_nodeid": "tests/test_p7a1_limits.py::test_u_zero_continuous_time_chain_matches_the_exact_free_fermion_values",
+  "recorded_summary": "1 failed, 203 passed in 1278.67s (0:21:18)",
+  "exit_code": 1,
+  "first_divergent_quantity": {
+    "name": "the reference occupation n_ref used by the test's first assertion",
+    "value_as_recorded": 0.9404396578996268,
+    "what_that_number_is": "the exact U = 0 occupation of the two-level bath E_K = [-1, 1], V_K = [0.5, 0.5] hard-coded in tests/test_p7a1_limits.py as module constants"
+  },
+  "chain_under_test": {
+    "model": "continuous_flat",
+    "time_domain": "continuous",
+    "beta": 10.0,
+    "gamma": 1.0,
+    "D": 10.0,
+    "eps_d": -1.0,
+    "U": 0.0,
+    "the_test_asserts": "a.eps_k is None and a.v_k is None"
+  },
+  "the_two_models_are_different": true,
+  "note": "P7-A1's decision report diagnoses this as the benchmark being the wrong model. P7-A1R re-implements the reference for the model the chain actually samples, from G_d(iw_n) = 1/(iw_n - eps_d - Delta(iw_n)), and does not use the chain's value to calibrate it."
+}

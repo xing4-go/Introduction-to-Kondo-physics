@@ -1,0 +1,43 @@
+====================================================================================================
+P4-R2 diagnostic 2 -- why single-spin complement is 5.1% and pair complement 100%
+====================================================================================================
+  beta = 5.0, eps_d = -1.0, U = 2.0, Gamma = 1.0, D = 10.0, n_tau = 6
+  particle-hole symmetric point?  eps_d = -1.0 vs -U/2 = -1.0  ->  YES
+
+  --- k preservation (decides whether the cell volume h^(2k) cancels in the ratio)
+      single complement: max |k' - k| = 0.0
+      pair   complement: max |k' - k| = 0.0
+
+  --- particle-hole symmetry test: is w(pair-complement) == w(C) IDENTICALLY?
+      max relative deviation over all 4096 configurations: 1.056e-14
+      (a symmetry makes this exactly 0 up to round-off; the 100.0% acceptance rate
+       is then a theorem, not a measurement)
+
+  --- the single-spin move's exponent ln(w'/w) under the chain's measure
+      <ln(w'/w)>   = -4.137276
+      atomic prediction -U beta/2 = -5.000000  (leading term; the
+      hybridization determinant and the 2U l_up_dn term shift it)
+      fraction of configurations with w' >= w: 0.029104
+
+  --- EXACT acceptance rates, from the enumerated weights alone
+      target                A_single (up)    A_pair (both)
+      pi = w                     0.078848         1.000000
+      pi = h^(2k) w              0.055581         1.000000
+
+      chain measured (docs/P3R_stage_report.md section 4.1): single 0.0510, pair 1.0000
+      exact under the sampler's own measure h^(2k)w:  single 0.0556, pair 1.0000
+  --- the same acceptance measured OFF THE CHAIN, per configuration
+      single: 0.053969 +- 0.001700 (tau_int 1.65, N_eff 12092), exact 0.055581  ->  pull -0.95
+      pair:   1.000000 (spread 9.6e-18 = round-off), exact 1.000000  ->  deviation unresolvable: the two agree to round-off, 0.0000000
+      accounting check: chain.accept has (13326, 13326, 740) for
+      ('complement','up') -> rate 0.055531
+
+====================================================================================================
+  => ATTRIBUTED.  The both-spin complement is the particle-hole transformation at a
+     particle-hole symmetric parameter point: w(complement) == w(C) identically, so
+     its acceptance is exactly 1 -- a symmetry, not a coincidence.  The single-spin
+     complement is NOT a symmetry; its ratio has a negative mean exponent of order
+     -U beta/2 = -5.000, which is why it is rejected most of the time.
+     The exact enumeration reproduces the chain's 0.0510 to within its
+     statistical error.  No discrepancy remains, and no code change is implied.
+====================================================================================================

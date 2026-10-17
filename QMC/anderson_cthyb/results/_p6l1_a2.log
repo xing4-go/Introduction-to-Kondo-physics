@@ -1,0 +1,30 @@
+worker None/1: 2 cells, expected 65.4 min single-core
+[03:05:56] cell x1_y6_ntau96_D
+    chain0 seed=101: 47.9 s wall, 46.0 s cpu (2.52 ms/sweep), mean_sign=1.000, written
+    chain1 seed=102: 43.2 s wall, 41.9 s cpu (2.27 ms/sweep), mean_sign=1.000, written
+    chain2 seed=103: 40.4 s wall, 39.0 s cpu (2.12 ms/sweep), mean_sign=1.000, written
+    chain3 seed=104: 42.5 s wall, 41.2 s cpu (2.23 ms/sweep), mean_sign=1.000, written
+    chain4 seed=105: 47.9 s wall, 46.3 s cpu (2.52 ms/sweep), mean_sign=1.000, written
+    chain5 seed=106: 45.7 s wall, 43.8 s cpu (2.41 ms/sweep), mean_sign=1.000, written
+    chain6 seed=107: 47.6 s wall, 45.9 s cpu (2.50 ms/sweep), mean_sign=1.000, written
+    chain7 seed=108: 42.0 s wall, 40.7 s cpu (2.21 ms/sweep), mean_sign=1.000, written
+    chain8 seed=109: 42.0 s wall, 40.4 s cpu (2.21 ms/sweep), mean_sign=1.000, written
+    chain9 seed=110: 46.3 s wall, 44.6 s cpu (2.44 ms/sweep), mean_sign=1.000, written
+    chain10 seed=111: 37.8 s wall, 36.7 s cpu (1.99 ms/sweep), mean_sign=1.000, written
+    chain11 seed=112: 44.5 s wall, 42.8 s cpu (2.34 ms/sweep), mean_sign=1.000, written
+    cell complete: 12/12 chains
+[03:14:44] cell x1_y6_ntau64_E
+    chain0 seed=101: 28.8 s wall, 27.8 s cpu (1.51 ms/sweep), mean_sign=1.000, written
+    chain1 seed=102: 29.9 s wall, 29.1 s cpu (1.58 ms/sweep), mean_sign=1.000, written
+    chain2 seed=103: 24.9 s wall, 24.3 s cpu (1.31 ms/sweep), mean_sign=1.000, written
+    chain3 seed=104: 27.5 s wall, 26.8 s cpu (1.45 ms/sweep), mean_sign=1.000, written
+    chain4 seed=105: 28.6 s wall, 27.9 s cpu (1.50 ms/sweep), mean_sign=1.000, written
+    chain5 seed=106: 42.5 s wall, 40.3 s cpu (2.24 ms/sweep), mean_sign=1.000, written
+    chain6 seed=107: 25.3 s wall, 24.7 s cpu (1.33 ms/sweep), mean_sign=1.000, written
+    chain7 seed=108: 28.0 s wall, 27.0 s cpu (1.47 ms/sweep), mean_sign=1.000, written
+    chain8 seed=109: 27.8 s wall, 27.1 s cpu (1.47 ms/sweep), mean_sign=1.000, written
+    chain9 seed=110: 30.5 s wall, 29.7 s cpu (1.61 ms/sweep), mean_sign=1.000, written
+    chain10 seed=111: 25.7 s wall, 24.7 s cpu (1.35 ms/sweep), mean_sign=1.000, written
+    chain11 seed=112: 29.9 s wall, 29.0 s cpu (1.57 ms/sweep), mean_sign=1.000, written
+    cell complete: 12/12 chains
+done

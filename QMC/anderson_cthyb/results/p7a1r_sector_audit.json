@@ -1,0 +1,1017 @@
+{
+  "stage": "P7-A1R",
+  "section": "3 -- smoke-gate audit (G7d, G7e)",
+  "created_utc": "2026-10-13T14:44:54.850615+00:00",
+  "point": {
+    "X": 0.0,
+    "Y": 0.16666666666666666,
+    "eps_d": 0.0,
+    "U": 6.0,
+    "gamma": 1.0,
+    "D": 10.0,
+    "beta": 10.0,
+    "note": "X = eps_d/U = 0 and Y = Gamma/U = 1/6, i.e. the P5/P6 production cell y = U/Gamma = 6 at x = 0. Chosen because it is a production-relevant point, not because it is easy: X = 0 keeps eps_d away from the U = 0 slice, which is a separate calculation."
+  },
+  "spec": {
+    "bath_type": "continuous_flat",
+    "time_domain": "continuous",
+    "tau_prop": 1.25,
+    "cache_nodes": 4096
+  },
+  "sample_used": {
+    "file": "results/p7a1_smoke_chains.npz",
+    "n_measurements": 32000,
+    "n_chains": 4,
+    "new_sampling": false
+  },
+  "config_hashes": {
+    "config/p7a1_smoke.json": "35e76f1a42f637d32ba43f367d7ae2c8e3e61ca74b5cf16abc0aad22bf6041bc",
+    "legacy/p7a1/original_config/p7a1_smoke.json": "35e76f1a42f637d32ba43f367d7ae2c8e3e61ca74b5cf16abc0aad22bf6041bc"
+  },
+  "config_unchanged_since_preservation": true,
+  "original_g7_failures_preserved_verbatim": {
+    "G7d_both_k0_sectors_visited": {
+      "value": {
+        "up": false,
+        "dn": false
+      },
+      "pass": false,
+      "criterion": "the empty and full sectors are both reached, per spin -- the P6-E2-F bottleneck (0 of 4032 proposals from full) is the failure this detects"
+    },
+    "G7e_sector_transitions_observed": {
+      "value": {
+        "up": {
+          "empty->partial": 19,
+          "partial->empty": 19,
+          "full->partial": 0,
+          "partial->full": 0
+        },
+        "dn": {
+          "empty->partial": 46,
+          "partial->empty": 46,
+          "full->partial": 0,
+          "partial->full": 0
+        }
+      },
+      "pass": false,
+      "criterion": "both k = 0 sectors are reachable from and return to the partial sector"
+    }
+  },
+  "gates": {
+    "S0_recomputation_reproduces_the_record": {
+      "per_spin": {
+        "up": {
+          "n_measurements": 32000,
+          "counts_recomputed": {
+            "empty": 27,
+            "partial": 31973,
+            "full": 0
+          },
+          "counts_recorded": {
+            "empty": 27,
+            "partial": 31973
+          },
+          "counts_match": true,
+          "transitions_recomputed_per_chain": {
+            "empty->empty": 8,
+            "empty->partial": 19,
+            "empty->full": 0,
+            "partial->empty": 19,
+            "partial->partial": 31950,
+            "partial->full": 0,
+            "full->empty": 0,
+            "full->partial": 0,
+            "full->full": 0
+          },
+          "transitions_recomputed_concatenated": {
+            "empty->empty": 8,
+            "empty->partial": 19,
+            "empty->full": 0,
+            "partial->empty": 19,
+            "partial->partial": 31953,
+            "partial->full": 0,
+            "full->empty": 0,
+            "full->partial": 0,
+            "full->full": 0
+          },
+          "transitions_recorded": {
+            "empty->empty": 8,
+            "empty->partial": 19,
+            "empty->full": 0,
+            "partial->empty": 19,
+            "partial->partial": 31950,
+            "partial->full": 0,
+            "full->empty": 0,
+            "full->partial": 0,
+            "full->full": 0
+          },
+          "transitions_match": true,
+          "recorded_table_ssum": 31996,
+          "boundary_transitions_dropped_by_the_record": 3,
+          "spectrum": {
+            "n_at_zero_exactly": 27,
+            "smallest_nonzero_length": 1.454158122804472e-05,
+            "largest_length": 9.998051284218839,
+            "gap_to_full_threshold": 0.00194871578116107,
+            "n_within_tol_of_zero": 27,
+            "n_within_tol_of_beta": 0
+          },
+          "runs_consistency": {
+            "empty_entries": 19,
+            "consistent": true
+          }
+        },
+        "dn": {
+          "n_measurements": 32000,
+          "counts_recomputed": {
+            "empty": 59,
+            "partial": 31941,
+            "full": 0
+          },
+          "counts_recorded": {
+            "empty": 59,
+            "partial": 31941
+          },
+          "counts_match": true,
+          "transitions_recomputed_per_chain": {
+            "empty->empty": 13,
+            "empty->partial": 46,
+            "empty->full": 0,
+            "partial->empty": 46,
+            "partial->partial": 31891,
+            "partial->full": 0,
+            "full->empty": 0,
+            "full->partial": 0,
+            "full->full": 0
+          },
+          "transitions_recomputed_concatenated": {
+            "empty->empty": 13,
+            "empty->partial": 46,
+            "empty->full": 0,
+            "partial->empty": 46,
+            "partial->partial": 31894,
+            "partial->full": 0,
+            "full->empty": 0,
+            "full->partial": 0,
+            "full->full": 0
+          },
+          "transitions_recorded": {
+            "empty->empty": 13,
+            "empty->partial": 46,
+            "empty->full": 0,
+            "partial->empty": 46,
+            "partial->partial": 31891,
+            "partial->full": 0,
+            "full->empty": 0,
+            "full->partial": 0,
+            "full->full": 0
+          },
+          "transitions_match": true,
+          "recorded_table_ssum": 31996,
+          "boundary_transitions_dropped_by_the_record": 3,
+          "spectrum": {
+            "n_at_zero_exactly": 59,
+            "smallest_nonzero_length": 0.005328889712087559,
+            "largest_length": 9.594367543702107,
+            "gap_to_full_threshold": 0.4056324562978926,
+            "n_within_tol_of_zero": 59,
+            "n_within_tol_of_beta": 0
+          },
+          "runs_consistency": {
+            "empty_entries": 46,
+            "consistent": true
+          }
+        }
+      },
+      "pass": true
+    },
+    "S1_structural_accessibility": {
+      "full_entries_in_table": [
+        {
+          "move": "M3_complement",
+          "from_sector": "empty",
+          "spin": "up",
+          "n_full_destinations": 1
+        },
+        {
+          "move": "M3_complement",
+          "from_sector": "empty",
+          "spin": "dn",
+          "n_full_destinations": 1
+        },
+        {
+          "move": "M3_complement",
+          "from_sector": "k=1",
+          "spin": "dn",
+          "n_full_destinations": 1
+        },
+        {
+          "move": "M3_complement",
+          "from_sector": "k=2",
+          "spin": "dn",
+          "n_full_destinations": 1
+        },
+        {
+          "move": "M3_complement",
+          "from_sector": "full",
+          "spin": "dn",
+          "n_full_destinations": 1
+        },
+        {
+          "move": "M4_split_merge",
+          "from_sector": "k=1",
+          "spin": "up",
+          "n_full_destinations": 1
+        }
+      ],
+      "full_reachable_by_enumeration": true,
+      "empty_reachable_by_enumeration": true,
+      "k0_determinant": {
+        "empty": [
+          0.0,
+          1.0
+        ],
+        "full": [
+          0.0,
+          1.0
+        ],
+        "identical": true
+      },
+      "M3_up_from_joint_empty": {
+        "acceptance": 1.0,
+        "reverse_acceptance": 1.0
+      },
+      "M3b_from_joint_empty": {
+        "acceptance": 8.75651076269652e-27
+      },
+      "M4_merge_k1_to_full": [
+        {
+          "segment_length": 0.3125,
+          "kind": "merge",
+          "acceptance_on_the_enumeration_lattice": 3.5337588436859695e-05,
+          "decomposition": {
+            "log_rho_to_minus_from": 0.02482979308735015,
+            "log_q_reverse_minus_forward": -10.275393125400178,
+            "log_position_density_lattice": -2.302585092994046,
+            "implied_log_abs_det_of_the_source": -0.02482979308735015,
+            "log_acceptance": -10.250563332312828
+          },
+          "production_grid_correction_factor": 0.9999999999999996
+        },
+        {
+          "segment_length": 0.625,
+          "kind": "merge",
+          "acceptance_on_the_enumeration_lattice": 8.651603767806216e-05,
+          "decomposition": {
+            "log_rho_to_minus_from": 0.6702123708708431,
+            "log_q_reverse_minus_forward": -10.025393125400178,
+            "log_position_density_lattice": -2.302585092994046,
+            "implied_log_abs_det_of_the_source": -0.6702123708708431,
+            "log_acceptance": -9.355180754529336
+          },
+          "production_grid_correction_factor": 0.9999999999999996
+        },
+        {
+          "segment_length": 1.25,
+          "kind": "merge",
+          "acceptance_on_the_enumeration_lattice": 0.00027926439299785007,
+          "decomposition": {
+            "log_rho_to_minus_from": 1.3420415456786559,
+            "log_q_reverse_minus_forward": -9.525393125400178,
+            "log_position_density_lattice": -2.302585092994046,
+            "implied_log_abs_det_of_the_source": -1.3420415456786559,
+            "log_acceptance": -8.183351579721522
+          },
+          "production_grid_correction_factor": 0.9999999999999996
+        },
+        {
+          "segment_length": 2.5,
+          "kind": "merge",
+          "acceptance_on_the_enumeration_lattice": 0.0014026645199453629,
+          "decomposition": {
+            "log_rho_to_minus_from": 1.9560115027269656,
+            "log_q_reverse_minus_forward": -8.525393125400178,
+            "log_position_density_lattice": -2.302585092994046,
+            "implied_log_abs_det_of_the_source": -1.9560115027269656,
+            "log_acceptance": -6.5693816226732125
+          },
+          "production_grid_correction_factor": 0.9999999999999996
+        },
+        {
+          "segment_length": 3.75,
+          "kind": "merge",
+          "acceptance_on_the_enumeration_lattice": 0.004981712237248952,
+          "decomposition": {
+            "log_rho_to_minus_from": 2.223411501101863,
+            "log_q_reverse_minus_forward": -7.5253931254001785,
+            "log_position_density_lattice": -2.302585092994046,
+            "implied_log_abs_det_of_the_source": -2.223411501101863,
+            "log_acceptance": -5.301981624298316
+          },
+          "production_grid_correction_factor": 0.9999999999999996
+        },
+        {
+          "segment_length": 5.0,
+          "kind": "merge",
+          "acceptance_on_the_enumeration_lattice": 0.014657428130346236,
+          "decomposition": {
+            "log_rho_to_minus_from": 2.3025850929940455,
+            "log_q_reverse_minus_forward": -6.5253931254001785,
+            "log_position_density_lattice": -2.302585092994046,
+            "implied_log_abs_det_of_the_source": -2.3025850929940455,
+            "log_acceptance": -4.2228080324061334
+          },
+          "production_grid_correction_factor": 0.9999999999999996
+        },
+        {
+          "segment_length": 6.25,
+          "kind": "merge",
+          "acceptance_on_the_enumeration_lattice": 0.036810151189761844,
+          "decomposition": {
+            "log_rho_to_minus_from": 2.223411501101863,
+            "log_q_reverse_minus_forward": -5.5253931254001785,
+            "log_position_density_lattice": -2.302585092994046,
+            "implied_log_abs_det_of_the_source": -2.223411501101863,
+            "log_acceptance": -3.3019816242983153
+          },
+          "production_grid_correction_factor": 0.9999999999999996
+        }
+      ],
+      "max_acceptance_into_full": 0.036810151189761844,
+      "k0_inert_moves": {
+        "M1_from_empty": {
+          "n_valid": 4032,
+          "destinations": [
+            "partial"
+          ],
+          "invalid_mass": 0.5
+        },
+        "M1_from_full": {
+          "n_valid": 0,
+          "destinations": [],
+          "invalid_mass": 1.0
+        },
+        "M4_from_empty": {
+          "n_valid": 0,
+          "destinations": [],
+          "invalid_mass": 1.0
+        },
+        "M4_from_full": {
+          "n_valid": 4032,
+          "destinations": [
+            "partial"
+          ],
+          "invalid_mass": 0.5
+        }
+      },
+      "complement_preserves_the_determinant": [
+        {
+          "l": 0.5,
+          "l_complement": 9.5,
+          "log_abs_det": -0.45419987016604385,
+          "log_abs_det_complement": -0.45419987016604363
+        },
+        {
+          "l": 1.0,
+          "l_complement": 9.0,
+          "log_abs_det": -1.1282707452475387,
+          "log_abs_det_complement": -1.1282707452475387
+        },
+        {
+          "l": 2.0,
+          "l_complement": 8.0,
+          "log_abs_det": -1.7711914800056467,
+          "log_abs_det_complement": -1.7711914800056465
+        },
+        {
+          "l": 3.0,
+          "l_complement": 7.0,
+          "log_abs_det": -2.0906497375630675,
+          "log_abs_det_complement": -2.0906497375630675
+        },
+        {
+          "l": 3.75,
+          "l_complement": 6.25,
+          "log_abs_det": -2.223411501101863,
+          "log_abs_det_complement": -2.223411501101863
+        },
+        {
+          "l": 5.0,
+          "l_complement": 5.0,
+          "log_abs_det": -2.3025850929940455,
+          "log_abs_det_complement": -2.3025850929940455
+        },
+        {
+          "l": 6.25,
+          "l_complement": 3.75,
+          "log_abs_det": -2.223411501101863,
+          "log_abs_det_complement": -2.223411501101863
+        },
+        {
+          "l": 7.5,
+          "l_complement": 2.5,
+          "log_abs_det": -1.9560115027269656,
+          "log_abs_det_complement": -1.9560115027269656
+        },
+        {
+          "l": 9.0,
+          "l_complement": 1.0,
+          "log_abs_det": -1.1282707452475387,
+          "log_abs_det_complement": -1.1282707452475387
+        }
+      ],
+      "complement_invariance_max_gap": 2.220446049250313e-16,
+      "pass": true,
+      "move_table": {
+        "M1_insert_remove": {
+          "empty": {
+            "up": {
+              "destinations": {
+                "partial": 4032
+              },
+              "n_valid": 4032,
+              "invalid_mass": 0.5
+            },
+            "dn": {
+              "destinations": {
+                "partial": 4032
+              },
+              "n_valid": 4032,
+              "invalid_mass": 0.5
+            }
+          },
+          "k=1": {
+            "up": {
+              "destinations": {
+                "partial": 1081,
+                "empty": 1
+              },
+              "n_valid": 1082,
+              "invalid_mass": 0.36594742063492064
+            },
+            "dn": {
+              "destinations": {
+                "partial": 4032
+              },
+              "n_valid": 4032,
+              "invalid_mass": 0.5
+            }
+          },
+          "k=2": {
+            "up": {
+              "destinations": {
+                "partial": 426
+              },
+              "n_valid": 426,
+              "invalid_mass": 0.44742063492063494
+            },
+            "dn": {
+              "destinations": {
+                "partial": 4032
+              },
+              "n_valid": 4032,
+              "invalid_mass": 0.5
+            }
+          },
+          "full": {
+            "up": {
+              "destinations": {},
+              "n_valid": 0,
+              "invalid_mass": 1.0
+            },
+            "dn": {
+              "destinations": {
+                "partial": 4032
+              },
+              "n_valid": 4032,
+              "invalid_mass": 0.5
+            }
+          }
+        },
+        "M2_shift": {
+          "empty": {
+            "up": {
+              "destinations": {},
+              "n_valid": 0,
+              "invalid_mass": 1.0
+            },
+            "dn": {
+              "destinations": {},
+              "n_valid": 0,
+              "invalid_mass": 1.0
+            }
+          },
+          "k=1": {
+            "up": {
+              "destinations": {
+                "partial": 34
+              },
+              "n_valid": 34,
+              "invalid_mass": 0.0
+            },
+            "dn": {
+              "destinations": {},
+              "n_valid": 0,
+              "invalid_mass": 1.0
+            }
+          },
+          "k=2": {
+            "up": {
+              "destinations": {
+                "partial": 66
+              },
+              "n_valid": 66,
+              "invalid_mass": 0.029411764705882353
+            },
+            "dn": {
+              "destinations": {},
+              "n_valid": 0,
+              "invalid_mass": 1.0
+            }
+          },
+          "full": {
+            "up": {
+              "destinations": {},
+              "n_valid": 0,
+              "invalid_mass": 1.0
+            },
+            "dn": {
+              "destinations": {},
+              "n_valid": 0,
+              "invalid_mass": 1.0
+            }
+          }
+        },
+        "M3_complement": {
+          "empty": {
+            "up": {
+              "destinations": {
+                "full": 1
+              },
+              "n_valid": 1,
+              "invalid_mass": 0.0
+            },
+            "dn": {
+              "destinations": {
+                "full": 1
+              },
+              "n_valid": 1,
+              "invalid_mass": 0.0
+            }
+          },
+          "k=1": {
+            "up": {
+              "destinations": {
+                "partial": 1
+              },
+              "n_valid": 1,
+              "invalid_mass": 0.0
+            },
+            "dn": {
+              "destinations": {
+                "full": 1
+              },
+              "n_valid": 1,
+              "invalid_mass": 0.0
+            }
+          },
+          "k=2": {
+            "up": {
+              "destinations": {
+                "partial": 1
+              },
+              "n_valid": 1,
+              "invalid_mass": 0.0
+            },
+            "dn": {
+              "destinations": {
+                "full": 1
+              },
+              "n_valid": 1,
+              "invalid_mass": 0.0
+            }
+          },
+          "full": {
+            "up": {
+              "destinations": {
+                "empty": 1
+              },
+              "n_valid": 1,
+              "invalid_mass": 0.0
+            },
+            "dn": {
+              "destinations": {
+                "full": 1
+              },
+              "n_valid": 1,
+              "invalid_mass": 0.0
+            }
+          }
+        },
+        "M3b_pair_complement": {
+          "empty": {
+            "both": {
+              "destinations": {
+                "full+full": 1
+              },
+              "n_valid": 1,
+              "invalid_mass": 0.0
+            }
+          },
+          "k=1": {
+            "both": {
+              "destinations": {
+                "partial+full": 1
+              },
+              "n_valid": 1,
+              "invalid_mass": 0.0
+            }
+          },
+          "k=2": {
+            "both": {
+              "destinations": {
+                "partial+full": 1
+              },
+              "n_valid": 1,
+              "invalid_mass": 0.0
+            }
+          },
+          "full": {
+            "both": {
+              "destinations": {
+                "empty+full": 1
+              },
+              "n_valid": 1,
+              "invalid_mass": 0.0
+            }
+          }
+        },
+        "M4_split_merge": {
+          "empty": {
+            "up": {
+              "destinations": {},
+              "n_valid": 0,
+              "invalid_mass": 1.0
+            },
+            "dn": {
+              "destinations": {},
+              "n_valid": 0,
+              "invalid_mass": 1.0
+            }
+          },
+          "k=1": {
+            "up": {
+              "destinations": {
+                "partial": 105,
+                "full": 1
+              },
+              "n_valid": 106,
+              "invalid_mass": 0.4869791666666667
+            },
+            "dn": {
+              "destinations": {},
+              "n_valid": 0,
+              "invalid_mass": 1.0
+            }
+          },
+          "k=2": {
+            "up": {
+              "destinations": {
+                "partial": 78
+              },
+              "n_valid": 78,
+              "invalid_mass": 0.4905753968253968
+            },
+            "dn": {
+              "destinations": {},
+              "n_valid": 0,
+              "invalid_mass": 1.0
+            }
+          },
+          "full": {
+            "up": {
+              "destinations": {
+                "partial": 4032
+              },
+              "n_valid": 4032,
+              "invalid_mass": 0.5
+            },
+            "dn": {
+              "destinations": {},
+              "n_valid": 0,
+              "invalid_mass": 1.0
+            }
+          }
+        }
+      }
+    },
+    "S2_equilibrium_sector_probability": {
+      "joint_k0_weights": {
+        "empty_empty": {
+          "log_w": 0.0,
+          "w_relative_to_empty_empty": 1.0
+        },
+        "full_empty": {
+          "log_w": 0.0,
+          "w_relative_to_empty_empty": 1.0
+        },
+        "empty_full": {
+          "log_w": 0.0,
+          "w_relative_to_empty_empty": 1.0
+        },
+        "full_full": {
+          "log_w": -60.0,
+          "w_relative_to_empty_empty": 8.75651076269652e-27
+        }
+      },
+      "joint_full_full_over_empty_empty": 8.75651076269652e-27,
+      "exp_minus_beta_U": 8.75651076269652e-27,
+      "per_spin": {
+        "up": {
+          "n_samples_with_this_spin_empty": 27,
+          "n_samples_with_this_spin_full": 0,
+          "ratio_estimator": 1.2190039910666964e-08,
+          "largest_single_contribution": 3.1430699583861367e-07,
+          "largest_contribution_share": 0.9549599452654832,
+          "other_spin_lengths": [
+            2.4954826058193094,
+            3.0277915387349443,
+            3.381260035632396,
+            3.7044868489694975,
+            3.8580038225784206,
+            4.039451684855714
+          ],
+          "pi_full_over_pi_empty": 1.2190039910666964e-08,
+          "pi_empty_per_measurement": 0.00084375,
+          "expected_full_count": 3.29131077588008e-07
+        },
+        "dn": {
+          "n_samples_with_this_spin_empty": 59,
+          "n_samples_with_this_spin_full": 0,
+          "ratio_estimator": 5.8949173448586385e-06,
+          "largest_single_contribution": 0.00032315552896152025,
+          "largest_contribution_share": 0.9291415018833228,
+          "other_spin_lengths": [
+            1.339562806136573,
+            1.8662177716989208,
+            1.9479333385031765,
+            2.2251118097226463,
+            2.4368711687736173,
+            2.5638882584553
+          ],
+          "pi_full_over_pi_empty": 5.8949173448586385e-06,
+          "pi_empty_per_measurement": 0.00184375,
+          "expected_full_count": 0.00034780012334665965
+        }
+      },
+      "expected_full_count_range": [
+        3.29131077588008e-07,
+        0.00034780012334665965
+      ],
+      "expected_full_count_upper_of_the_two_directions": 0.00034780012334665965,
+      "estimator_spread_up_vs_dn": 1056.722221114655,
+      "estimator_note": "the two directions estimate one number by spin symmetry; they differ by 1.06e+03x, which bounds how well this estimator is determined at 27-59 empty samples. What survives the spread is the order of magnitude: the expectation is 1e-4 or below, not 1",
+      "rule_of_three": {
+        "observed_full_count": 0,
+        "n_measurements": 32000,
+        "lambda_upper_95_from_data_alone": 3.0,
+        "note": "zero observed bounds the expectation only below 3.0; the observation is not by itself what makes the criterion unattainable, the exact weight is"
+      },
+      "pass": true
+    },
+    "S3_p7a1_expected_count_arithmetic": {
+      "unconditional_average": {
+        "up": 0.013339599016964073,
+        "dn": 0.01628931742931572
+      },
+      "conditional_average": {
+        "up": 1.2190039910666964e-08,
+        "dn": 5.8949173448586385e-06
+      },
+      "recorded_by_p7a1": 0.0163,
+      "closest_unconditional": {
+        "which": "dn",
+        "value": 0.01628931742931572
+      },
+      "ratio_conditional_to_unconditional": {
+        "up": 9.138235635992351e-07,
+        "dn": 0.0003618885426254642
+      },
+      "p7a1_expected_count": 0.36,
+      "p7a1_count_arithmetic": "27 * ~0.3 * 1.6e-2 + 59 * ~0.3 * 1.3e-2 ~ 0.36 -- a per-proposal acceptance ~0.3 multiplied by a state-averaged exp(-U l), summed over the two sectors' empty visits",
+      "corrected_expected_count": {
+        "up": 3.29131077588008e-07,
+        "dn": 0.00034780012334665965
+      },
+      "divergence_factor": 1337157.229955957,
+      "pass": true
+    },
+    "S4_observed_transitions": {
+      "per_spin": {
+        "up": {
+          "transitions": {
+            "empty->empty": 8,
+            "empty->partial": 19,
+            "empty->full": 0,
+            "partial->empty": 19,
+            "partial->partial": 31950,
+            "partial->full": 0,
+            "full->empty": 0,
+            "full->partial": 0,
+            "full->full": 0
+          },
+          "counts": {
+            "empty": 27,
+            "partial": 31973,
+            "full": 0
+          },
+          "matches_the_record": true
+        },
+        "dn": {
+          "transitions": {
+            "empty->empty": 13,
+            "empty->partial": 46,
+            "empty->full": 0,
+            "partial->empty": 46,
+            "partial->partial": 31891,
+            "partial->full": 0,
+            "full->empty": 0,
+            "full->partial": 0,
+            "full->full": 0
+          },
+          "counts": {
+            "empty": 59,
+            "partial": 31941,
+            "full": 0
+          },
+          "matches_the_record": true
+        }
+      },
+      "empty_side_clauses_satisfied": true,
+      "full_side_clauses_unattainable": "the destination's equilibrium probability is 3.48e-04 visits per run",
+      "pass": true
+    },
+    "S5_spin_symmetry_of_sector_counts": {
+      "n_chains": 4,
+      "per_chain": [
+        {
+          "chain": 0,
+          "empty_up": 9,
+          "empty_dn": 21,
+          "dn_minus_up": 12,
+          "exact_binomial_p": 0.042773945257067694
+        },
+        {
+          "chain": 1,
+          "empty_up": 3,
+          "empty_dn": 10,
+          "dn_minus_up": 7,
+          "exact_binomial_p": 0.09228515625
+        },
+        {
+          "chain": 2,
+          "empty_up": 4,
+          "empty_dn": 11,
+          "dn_minus_up": 7,
+          "exact_binomial_p": 0.11846923828124999
+        },
+        {
+          "chain": 3,
+          "empty_up": 11,
+          "empty_dn": 17,
+          "dn_minus_up": 6,
+          "exact_binomial_p": 0.34492845088243484
+        }
+      ],
+      "pooled_empty_up": 27,
+      "pooled_empty_dn": 59,
+      "pooled_exact_binomial_p_independence_assumed": 0.0007317100653124087,
+      "fisher_chi2": 17.464436610825373,
+      "fisher_dof": 8,
+      "fisher_p": 0.025620332525951067,
+      "sign_consistency": {
+        "n_chains_dn_above_up": 4,
+        "n_chains": 4,
+        "exact_sign_p": 0.125
+      },
+      "reading": "the sector counts lean the same way as the recorded 3.33-sigma occupation offset and are consistent with it in every chain, but at these counts the pooled p-value is not independent evidence: the chain is the independent unit and there are four of them",
+      "pass": true
+    },
+    "S6_statistical_power": {
+      "rows": [
+        {
+          "what": "P7-A1's own claimed expectation",
+          "lambda": 0.36,
+          "power": 0.302323673928969,
+          "n_measurements_for_95pct": 266666.6666666667,
+          "multiplier_over_this_run": 8.333333333333334
+        },
+        {
+          "what": "the state-averaged route it used",
+          "lambda": 0.3,
+          "power": 0.2591817793182821,
+          "n_measurements_for_95pct": 320000.0,
+          "multiplier_over_this_run": 10.0
+        },
+        {
+          "what": "exact identity, the better direction",
+          "lambda": 3.29131077588008e-07,
+          "power": 3.291310234354583e-07,
+          "n_measurements_for_95pct": 291677105375.5326,
+          "multiplier_over_this_run": 9114909.542985393
+        },
+        {
+          "what": "exact identity, the worse direction",
+          "lambda": 0.00034780012334665965,
+          "power": 0.00034773964789514,
+          "n_measurements_for_95pct": 276020603.66239375,
+          "multiplier_over_this_run": 8625.643864449805
+        },
+        {
+          "what": "100x the worse direction",
+          "lambda": 0.03478001233466597,
+          "power": 0.034182139094532826,
+          "n_measurements_for_95pct": 2760206.036623937,
+          "multiplier_over_this_run": 86.25643864449803
+        },
+        {
+          "what": "1000x the worse direction",
+          "lambda": 0.34780012334665966,
+          "power": 0.2937599769998068,
+          "n_measurements_for_95pct": 276020.60366239375,
+          "multiplier_over_this_run": 8.625643864449804
+        }
+      ],
+      "observed_count": 0,
+      "p_value_of_observing_zero_at_the_estimate": 0.00034773964789514,
+      "conclusion": "a criterion requiring the full sector to be observed had power 3.48e-04 at this point; P7-A1's documents claimed approximately 0.30.  Even read as 100x below its own estimate, the criterion would have needed 86.3x this run's exposure",
+      "pass": true
+    }
+  },
+  "revised_criteria": {
+    "record": "p7a1r_smoke_criteria",
+    "stage": "P7-A1R",
+    "authorization": "section 3 -- revised smoke criteria, frozen before section 6",
+    "supersedes": "the G7d and G7e of config/p7a1_smoke.json, whose full-sector clauses are preserved verbatim in results/p7a1r_sector_audit.json",
+    "min_expected_count": 1.0,
+    "expected_count_bounds": {
+      "full_sector_visits": 0.00034780012334665965,
+      "full_sector_entries_upper_bound": 0.00034780012334665965,
+      "empty_sector_visits_up": 27.0,
+      "empty_sector_visits_dn": 59.0
+    },
+    "criteria": {
+      "G7d1_structural_accessibility": {
+        "kind": "deterministic -- no sampling, evaluated by tools/p7a1r_sector_audit.py",
+        "criterion": "the enumerated move table must show at least one move whose destination sector is `full`, its acceptance must be > 0 from at least one source sector the chain visits, and both k = 0 sectors must use the same determinant branch",
+        "why": "this is the claim G7d was making. Reachability is a property of the move set and the weight, not of the exposure, so it must be checked without reference to a count"
+      },
+      "G7d2_k0_count_consistency": {
+        "kind": "statistical -- one-sided Poisson tail against the exact weight",
+        "criterion": "for each spin, P(N >= n_observed | lambda = N_meas * pi_exact(sector)) >= 0.05 must hold for BOTH k = 0 sectors; a deficit is a failure, an excess is a failure, absence is not",
+        "power_statement": "at this point the full sector's expectation is 3.48e-04, so this clause cannot detect a full-sector defect. It is retained as a consistency check and must be reported with its power",
+        "requires_observation": false
+      },
+      "G7e1_transitions_with_support": {
+        "kind": "statistical",
+        "criterion": "every transition whose rigorous upper bound on the expected count exceeds min_expected_count must be observed at least once, per spin: empty->partial >= 1, partial->empty >= 1",
+        "expected_counts": {
+          "empty->partial": "<= empty visits",
+          "partial->empty": "<= empty visits"
+        }
+      },
+      "G7e2_transitions_without_support": {
+        "kind": "structural, not observational",
+        "criterion": "transitions whose expected count is below min_expected_count (partial->full, full->partial, and every empty<->full pair) must NOT be required to be observed. Their destinations' structural reachability is carried by G7d1; the observed counts are reported with their exact predictions and no pass/fail is attached",
+        "why": "AGENTS.md: do not require frequent observation of an event whose expected count is substantially below one"
+      },
+      "G7f_spin_symmetry_paired": {
+        "kind": "statistical -- owned by section 4",
+        "criterion": "|<n_up> - <n_dn>| < 4 sigma_paired, with sigma_paired the binned standard error of the per-measurement difference d_i = n_up,i - n_dn,i (so the covariance is inside the error), plus a chi2/ndf consistency across independent chains",
+        "why": "the recorded 3.33 sigma used the unpaired combination hypot(sigma_up, sigma_dn), which assumes the two occupations are independent. They are not: they share the configuration's double-occupation length"
+      },
+      "G7a_G7b_G7c_G7g_G7h_G7i": {
+        "kind": "unchanged from config/p7a1_smoke.json",
+        "criterion": "carried forward verbatim"
+      }
+    },
+    "protocol": {
+      "point": "unchanged -- X = 0, Y = 1/6, beta = 10, D = 10",
+      "arms": "the same sampler, the same move set",
+      "n_meas_per_chain": 8000,
+      "measure_every": 2,
+      "n_therm": 3000,
+      "seeds": [
+        20261017,
+        20261018,
+        20261019,
+        20261020
+      ],
+      "workers": 2,
+      "wall_clock_cap_seconds": 900,
+      "note": "seeds are new so the run is an independent chain set rather than the same chains re-read; the protocol is otherwise byte-identical to P7-A1's, so a difference in any criterion is a difference in the criteria and not in the sampling"
+    },
+    "pass": true
+  },
+  "all_gates_pass": true
+}

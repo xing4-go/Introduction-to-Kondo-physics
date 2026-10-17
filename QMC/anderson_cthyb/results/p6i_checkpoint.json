@@ -1,0 +1,89 @@
+{
+  "checkpoint": {
+    "created_utc": "2026-10-12T14:01:36.078583+00:00",
+    "files": 326,
+    "in_p5_baseline": 133,
+    "path": "checkpoints/P6_I_manifest/p6i_artifacts_sha256_v1.txt",
+    "previously_uncovered": 193
+  },
+  "created_utc": "2026-10-12T14:01:36.065960+00:00",
+  "frozen_criterion_sections": {
+    "extraction": "each '## ' section, heading line included, up to the next '## '",
+    "note": "C1..C7 and the decision-rule table, hashed individually so a later edit to any one criterion is locatable, not merely detectable.  These are the rules P6-H was judged by; P6-I neither edits nor reinterprets them.",
+    "sections": {
+      "## C1 \u2014 Detailed balance and reversibility": "073799f4cba5f2b901f68ed67143dbfb697a670f3834edb8c0239fe9c45145fb",
+      "## C2 \u2014 Sector accessibility": "a37aa1f18a6b3168991f732f4e55dcbb45a4ecc2e919a6050cf1ebfddd7e3e69",
+      "## C3 \u2014 Independent-chain consistency": "b66180e4b4ef7a68511f7c607d2ea92493c59227e8dc8b51f7f20745be25562c",
+      "## C4 \u2014 Spin symmetry": "ca35cb2710a7f96c3622fbc6c3155376fa388b5856bb5dc19ff7ed0f8769556c",
+      "## C5 \u2014 Local-moment accuracy against the matched ED oracle": "c6df206a7d672bdd5624a097caf94de7d3af59999fee91407c8519b19a7f1bd6",
+      "## C6 \u2014 Effective sample size": "d52769560e0c9462a4467b3b9067e6d81f78a036189f1fbaacda6f04affc613c",
+      "## C7 \u2014 Computational efficiency": "b8c8573273982f66d593f9618a025037d8566277a6d6e328af05c19e2d335842",
+      "## Overall verdict (Task 4)": "50ed864354700a20dd427478b8bd8b3d5bc17d65773a19253c336c91fb477bb6"
+    },
+    "source": "docs/P6_H_criteria.md"
+  },
+  "frozen_p6h_verdict": {
+    "extraction": "each '## ' section plus the pre-heading preamble, hashed individually",
+    "note": "P6-H returned FAIL at C2, mechanism chain0:A1_enters_full.  P6-I preserves that verdict.  Nothing in P6-I relabels it PASS; docs/P6_I_revised_criteria.md is an additional criterion set, not a replacement.",
+    "preamble_sha256": "1bb1d6f6c4b997cc68f1678a1debf6d5b7c6cb0068b1605a1f840398dba915ef",
+    "sections": {
+      "## 1. The six conditions of Task 4": "c0be399c2e38e3f172e2a5301c92b5def02cc9069e1bce8b586c65b509e25ed7",
+      "## 2. The first failure mechanism": "ba6d0176b33be7ae84f90367555cbf17659386542c3b49f7025a409b2e341624",
+      "## 3. Two findings that are not about Arm E": "343f478ce003485e433d2515231faf633ba9cd2b98be250fc3b17c14192ee792",
+      "## 4. Condition 6 \u2014 is Arm E the default candidate for the 2D map?": "cf81745d234314218d41c34c9f5b277c7c7debe555348e8894d321093359d160",
+      "## 5. The smallest discriminating experiment": "30edc039b4af72575609b65fbd2bd2eaee89a4000073c1de5c679118ac572055",
+      "## 6. Budget and provenance": "cf416ed16a95440683f1585b52fef52bb940cac439021438567e3058e9ea6941",
+      "## 7. Decision": "f85d73ddcd657d97a14ff8299bdd24c008d8198407b3110b0ad0ed50de414e95"
+    },
+    "source": "docs/P6_H_decision_report.md",
+    "verdict_is_FAIL": true,
+    "verdict_line": "**Verdict: FAIL.** First failing criterion: **C2, sector accessibility**, mechanism",
+    "verdict_line_sha256": "1d6990838e611ab880b0476490c90effc49958955507ed735b328862b8a7a5c0"
+  },
+  "p5_baseline": {
+    "changed": [],
+    "intact": true,
+    "missing": [],
+    "ok": 133,
+    "path": "checkpoints/P6_baseline/p5_baseline_sha256.txt",
+    "recorded": 133,
+    "sha256": "4c19e4afcf3d182f664f097014759f1754c89f87f9e583c3231e956cfa1b9dcf"
+  },
+  "p6h_manifests": {
+    "v1": {
+      "changed": [],
+      "intact": true,
+      "missing": [],
+      "ok": 308,
+      "path": "checkpoints/P6_H_manifest/p6_artifacts_sha256.txt",
+      "recorded": 308,
+      "sha256": "deba4302594952e19dfd7b244818aa748f00abc525893aba88ded2ae7a1c6ab7"
+    },
+    "v2": {
+      "changed": [],
+      "intact": true,
+      "missing": [],
+      "ok": 319,
+      "path": "checkpoints/P6_H_manifest/p6_artifacts_sha256_v2.txt",
+      "recorded": 319,
+      "sha256": "d569b77105101b6d6df2a8eadf974cc162f8bb23985f10978bea8542f428c459"
+    }
+  },
+  "preregistration": {
+    "exists": true,
+    "frozen_before_data": true,
+    "path": "docs/P6_I_revised_criteria.md",
+    "section4_result_exists_at_freeze": false,
+    "section4_result_file": "results/p6i_return_time.json",
+    "sha256": "fb5dc931fad0c46e4b5f2f6c291b4548920ad4e0c5b5672dddab85effc183deb"
+  },
+  "preserved_documents": {
+    "docs/P6_H_arm_e_comparison.md": "2732222f9ae48a8b2ad17e23dafea392b91716583d95e03680bd3b23fc0b5638",
+    "docs/P6_H_arm_e_protocol.md": "6446f12aafc473a3f8273b9207e2206b3004d93df809d5bf38e30babbb4120b8",
+    "docs/P6_H_criteria.md": "5f8d274d57a5c98264d7cf6efcf7bd0ab81221a29b84467409b3a8497a5751c6",
+    "docs/P6_H_decision_report.md": "c5ada3d4bcda870142ec7880243084e9967695bcc3cdc5193135296abad280aa",
+    "docs/P6_H_provenance_report.md": "c5a90099656ac3261622c3c2e33192e45caf68e8e56602e7aba2a9e6822a7f9c"
+  },
+  "section": "2 -- provenance preservation",
+  "stage": "P6-I"
+}

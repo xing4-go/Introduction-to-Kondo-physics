@@ -1,0 +1,12 @@
+E2 arm C: x=1.000000,y=6.000000  (worst case: tau_int(order_dn)=1664, N_eff~10, insert_remove rate 0.003, largest measured chain gap (+1.29, +3.8 sigma))
+  config           : config/p5_coarse.json
+  modification     : {'insert_remove_attempts_per_spin_per_sweep': 3, 'other_moves': 'unchanged', 'n_meas': 'unchanged (16000 per chain)'}
+  n_meas per chain : 16000
+  seeds            : [101, 102]
+  wall             : 190.38 s
+  <k_up>=3.5136 <k_dn>=3.3055 <sign>=1.000000000000
+  npz              : results/p6_e2_armC_x1_y6.npz  sha256 b3e908dc17bd0191
+  json             : results/p6_e2_armC_x1_y6.json  sha256 1c0e8abfa155b305
+  arm A (E1)       : results/p6_e1_x1_y6.json  sha256 26fe9b0dc7ea888f
+  manifest         : results/p6_e2_manifest_armC.json
+armC exit=0

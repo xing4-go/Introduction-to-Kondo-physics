@@ -1,0 +1,46 @@
+============================================================================================
+F8-C -- sampler sector ratios vs the exact Hamiltonian coefficients (F8-E oracle)
+============================================================================================
+  beta = 2.0   eps_d = -0.5   U = 1.2   eps_k = [-0.7, 0.6]   V_k = [0.4, 0.3]
+  reference sector for every ratio: (1, 0)
+
+  exact, F8-E oracle (Legendre reconstruction resid 4.66e-15):
+    c_(1, 0) = 1.970653571134766e-01   c_(0,0) = 1.000000000000001e+00 (must be 1)
+
+     sector           c_sector   c/c_ref (= target ratio)
+     (0, 0) 1.000000000000e+00         5.074458619453e+00
+     (0, 1) 1.970653571127e-01         9.999999999960e-01
+     (1, 1) 4.213504770963e-02         2.138125560312e-01
+     (2, 0) 1.450232309746e-02         7.359143844402e-02
+     (0, 2) 1.450232316630e-02         7.359143879332e-02
+
+  samples per lattice: 8 seeds x 30000 measurements (therm 2000, measurement every 1 sweeps)
+
+   n_tau        h  tau_int  chi2_red   <sign> | R(0, 0)  R(0, 1)  R(1, 1)  R(2, 0)  R(0, 2)
+                                               |    exact=5.07446     exact=1.00000     exact=0.21381     exact=0.07359     exact=0.07359
+       8   0.2500     1.14      0.01  1.00000 | 6.08423  1.00932  0.18867  0.03620  0.03474
+      12   0.1667     1.12      0.01  1.00000 | 5.71888  1.02238  0.19777  0.04821  0.04665
+      16   0.1250     1.09      0.01  1.00000 | 5.50654  1.00529  0.20778  0.05260  0.05013
+      20   0.1000     1.07      0.01  1.00000 | 5.49701  1.00307  0.20118  0.05407  0.05303
+      24   0.0833     1.11      0.01  1.00000 | 5.42183  1.01943  0.20670  0.06208  0.05598
+      32   0.0625     1.11      0.01  1.00000 | 5.32558  1.00415  0.20900  0.06269  0.06017
+
+  chi2_red = seed scatter of the ratios against the quoted block error; O(1) expected.
+  <sign> must be exactly 1 (AGENTS.md: <sign> < 1 here is a bug, not physics).
+
+  h -> 0 extrapolation (weighted least squares, last 4 points, linear + quadratic):
+     sector       R_sampled(0)          +-        R_exact (B)     R_cand C    R/R_B   pull_B
+     (0, 0) 4.711028075251e+00   4.571e-01 5.074458619453e+00     5.074459  0.92838    -0.80
+     (0, 1) 9.411600625415e-01   1.085e-01 9.999999999960e-01     1.000000  0.94116    -0.54
+     (1, 1) 2.530955819196e-01   4.294e-02 2.138125560312e-01     0.213813  1.18373     0.91
+     (2, 0) 7.299047335628e-02   2.010e-02 7.359143844402e-02     0.036796  0.99183    -0.03
+     (0, 2) 7.871902442296e-02   1.956e-02 7.359143879332e-02     0.036796  1.06968     0.26
+
+  The (0,0), (0,1), (1,1) rows are degenerate between B and C (all factorials are 1!); they test the
+  sampler against the Hamiltonian but cannot discriminate the two hypotheses.  The discriminating
+  rows are (2,0) and (0,2), where C predicts exactly half -- the factor 2 of the original defect.
+
+  worst |pull| vs candidate B = 0.91
+  => F8-C: every sampled sector ratio agrees with the exact Hamiltonian coefficient
+     within 4 sigma after the h -> 0 extrapolation.  The chain samples the physical
+     target, not merely its own stationary distribution.

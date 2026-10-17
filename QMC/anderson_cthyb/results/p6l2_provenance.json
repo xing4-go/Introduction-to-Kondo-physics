@@ -1,0 +1,693 @@
+{
+  "stage": "P6-L2",
+  "section": "task 1 -- preserve historical evidence, freeze the dataset, record provenance",
+  "kind": "pre-analysis provenance record (written before any estimator is run)",
+  "created_utc": "2026-10-13T05:44:21.742261+00:00",
+  "new_sampling": false,
+  "note": "P6-L2 diagnoses and re-specifies the two frozen gates M1 and M2 whose sizes P6-L1 measured, using ONLY the 72 chains P6-L1 already produced.  No Monte Carlo sampling is performed.  Nothing here edits the frozen P6-K criteria or any accepted verdict: the ORIGINAL M1/M2 text is preserved and hashed, and P6-L1 remains FAIL for its executed scope.  The revised criteria this stage proposes are frozen in a separate artifact, docs/P6_L2_revised_criteria.md, together with the data split that keeps their calibration evidence separate from their validation evidence.",
+  "authorization_constraints": {
+    "no_new_monte_carlo_sampling": true,
+    "not_executed": [
+      "the 12 remaining Tier-1 cells",
+      "Tier-2 validation",
+      "P7 phase-map production"
+    ],
+    "calibration_data": "arm D chains (the accepted reference arm), 3 rungs x 12 chains",
+    "validation_data": "arm E chains (the sampler under test), withheld from calibration",
+    "does_not_relabel": "P6-L1 remains FAIL for the executed scope; no cell is relabelled PASS by this stage"
+  },
+  "frozen_pins": {
+    "p6k_criteria": {
+      "path": "docs/P6_K_production_criteria.md",
+      "sha256": "42ce41ae4bb24a5a966ec84bd8b5846b8b9e244f07b08eecca31ac1db411ecb9",
+      "bytes": 25973
+    },
+    "p6l1_design": {
+      "path": "docs/P6_L1_design.md",
+      "sha256": "a861569434837e584e6c89410aa40a1b1b5de1f4acecd2dab3703a486acddebc",
+      "bytes": 24410
+    },
+    "p6l1_decision": {
+      "path": "docs/P6_L1_decision_report.md",
+      "sha256": "9436084887ee9c9d8cac2beb3f0db2f6a0f178c1a2e52135bb3574390990363f",
+      "bytes": 13214
+    },
+    "p6l1_validation": {
+      "path": "docs/P6_L1_statistical_validation.md",
+      "sha256": "829a23a559bfb667453621be1523e3d1442aabe6d58906875b046f2b785613e1",
+      "bytes": 20416
+    },
+    "p6l1_analysis": {
+      "path": "results/p6l1_analysis.json",
+      "sha256": "d8b23eec1e481ffd979e9c9d858f2c19321f02914ace9bd4ba602bba394fd798",
+      "bytes": 1163973
+    },
+    "config": {
+      "path": "config/p6l1_tier1.json",
+      "sha256": "20ce35eeaf5278c7be06affd31f99f1f0049d895c987f19341fc9071dd3129b2",
+      "bytes": 1473
+    },
+    "ed_oracle": {
+      "path": "docs/P6_L1_ed_oracle.json",
+      "sha256": "3aa0834ec287bd07769f8ce875e8373d71f2e5a8fe7c09dcb3a0888609e557f6",
+      "bytes": 7721
+    },
+    "analyzer": {
+      "path": "tools/p6l1_analyze.py",
+      "sha256": "e80419aa9e68aff06bb2a85e08197832633b0776d99def8509535425200ecf96",
+      "bytes": 64851
+    }
+  },
+  "prior_manifests": {
+    "p5_baseline": {
+      "path": "checkpoints/P6_baseline/p5_baseline_sha256.txt",
+      "sha256": "4c19e4afcf3d182f664f097014759f1754c89f87f9e583c3231e956cfa1b9dcf",
+      "recorded": 133,
+      "ok": 133,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6h_v1": {
+      "path": "checkpoints/P6_H_manifest/p6_artifacts_sha256.txt",
+      "sha256": "deba4302594952e19dfd7b244818aa748f00abc525893aba88ded2ae7a1c6ab7",
+      "recorded": 308,
+      "ok": 308,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6h_v2": {
+      "path": "checkpoints/P6_H_manifest/p6_artifacts_sha256_v2.txt",
+      "sha256": "d569b77105101b6d6df2a8eadf974cc162f8bb23985f10978bea8542f428c459",
+      "recorded": 319,
+      "ok": 319,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6i_v1": {
+      "path": "checkpoints/P6_I_manifest/p6i_artifacts_sha256_v1.txt",
+      "sha256": "7c7c6f45b5ac96e81306174e040350399a9f8c9713dcd862542e0f51faacac76",
+      "recorded": 326,
+      "ok": 324,
+      "changed": [
+        {
+          "path": "tools/p6i_checkpoint.py",
+          "recorded": "78fd47ff64949ce33032bfa3a9f1e4d2dab002878146035da95f82126b734e23",
+          "now": "6a51cc3e68f895ad073618b4db2d897cb5261fbe46965ea12799d14e76d24047"
+        },
+        {
+          "path": "tools/p6i_return_time.py",
+          "recorded": "790b9406ef78a35d6b7b52c6490e8fd8017e68b9594cc7040af91b0abb07b1f0",
+          "now": "caad5a499f39f93f208ab31dd9cac26c4622fe7cdd1e36e21af85482ac80100a"
+        }
+      ],
+      "missing": [],
+      "declared_changes": [
+        {
+          "path": "tools/p6i_checkpoint.py",
+          "recorded": "78fd47ff64949ce33032bfa3a9f1e4d2dab002878146035da95f82126b734e23",
+          "now": "6a51cc3e68f895ad073618b4db2d897cb5261fbe46965ea12799d14e76d24047",
+          "declared_by": "p6i_v1",
+          "reason": "this tool itself.  The v2 verification mode was added after the v1 run because the v1 manifest cannot contain a hash of the checker's final state; hashing the checker is self-referential.  Its final hash is in the v2 manifest."
+        },
+        {
+          "path": "tools/p6i_return_time.py",
+          "recorded": "790b9406ef78a35d6b7b52c6490e8fd8017e68b9594cc7040af91b0abb07b1f0",
+          "now": "caad5a499f39f93f208ab31dd9cac26c4622fe7cdd1e36e21af85482ac80100a",
+          "declared_by": "p6i_v1",
+          "reason": "instrument repair, made before the experiment ran and recorded in the artifact it produced (results/p6i_return_time.json -> instrument_repair: run_replicated gained a mode='exit' branch, data_seen_before_repair = none), plus the sector-label pre-flight comparison fixed before the successful launch (the failed launch bv94joqn9 consumed zero sweeps).  Section 5 freezes the *criteria* before data -- verified separately below -- it does not freeze the instrument."
+        }
+      ],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6i_v2": {
+      "path": "checkpoints/P6_I_manifest/p6i_artifacts_sha256_v2.txt",
+      "sha256": "c1fccb7eff741abc1ebcf5e67179fce8f3559d26ea6510138bcc87d6b7520971",
+      "recorded": 336,
+      "ok": 336,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6j_v1": {
+      "path": "checkpoints/P6_J_manifest/p6j_artifacts_sha256_v1.txt",
+      "sha256": "dc8e583b6085f46c103051ff980fa45297edc47757d5a92ba6de0beab13ce58d",
+      "recorded": 339,
+      "ok": 338,
+      "changed": [
+        {
+          "path": "tools/p6j_checkpoint.py",
+          "recorded": "15be818cfed9bbcf9db27b14dd0e8ae8ee497982c4a66a1b4f797ecdeb5e23ea",
+          "now": "a9a241e3058d81f676c33a3b34909175a2f77f6672c219bb5a1bf19681cb7286"
+        }
+      ],
+      "missing": [],
+      "declared_changes": [
+        {
+          "path": "tools/p6j_checkpoint.py",
+          "recorded": "15be818cfed9bbcf9db27b14dd0e8ae8ee497982c4a66a1b4f797ecdeb5e23ea",
+          "now": "a9a241e3058d81f676c33a3b34909175a2f77f6672c219bb5a1bf19681cb7286",
+          "declared_by": "p6j_v1",
+          "reason": "this tool itself: the --v2 mode was added after the v1 run, because a manifest cannot contain a hash of the checker's final state.  Its final hash is in the v2 manifest."
+        }
+      ],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6j_v2": {
+      "path": "checkpoints/P6_J_manifest/p6j_artifacts_sha256_v2.txt",
+      "sha256": "ab6c3a31c2d8bcb16b8db72aecb2760f1e7b5e373ea7d39e27863563f278d70c",
+      "recorded": 345,
+      "ok": 345,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6k_v1": {
+      "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v1.txt",
+      "sha256": "9c8d8c46489e15fff2899dd0c77b32d158525f260f7bab0d08b5cfab6b8a47c3",
+      "recorded": 356,
+      "ok": 354,
+      "changed": [
+        {
+          "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+          "recorded": "f06e087362b1ff7b188c037af0c99ad9d2ba3c41bc9aedac5f10036397f19bd7",
+          "now": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6"
+        },
+        {
+          "path": "results/p6k_checkpoint_v2.json",
+          "recorded": "3008bc4b271c717acbefd1c734ed1b292a25d6dc573e479545da1a70ea0dfe2a",
+          "now": "bf824eb075421cc22cc453b6b819717e54e014d99262120d8f9e615da8f14662"
+        }
+      ],
+      "missing": [],
+      "declared_changes": [
+        {
+          "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+          "recorded": "f06e087362b1ff7b188c037af0c99ad9d2ba3c41bc9aedac5f10036397f19bd7",
+          "now": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6",
+          "declared_by": "p6k_v1",
+          "reason": "written by P6-K's own --v2 run, after the v1 manifest that recorded its earlier state. Its final content is the P6-K v2 manifest, which verifies clean."
+        },
+        {
+          "path": "results/p6k_checkpoint_v2.json",
+          "recorded": "3008bc4b271c717acbefd1c734ed1b292a25d6dc573e479545da1a70ea0dfe2a",
+          "now": "bf824eb075421cc22cc453b6b819717e54e014d99262120d8f9e615da8f14662",
+          "declared_by": "p6k_v1",
+          "reason": "the P6-K v2 record, rewritten by the run that produced it, after the v1 manifest recorded its earlier state.  Attested by p6k_artifacts_sha256_v2.txt, which verifies clean."
+        }
+      ],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {
+        "record": "results/p6k_checkpoint_v2.json",
+        "manifest": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+        "manifest_sha256": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6",
+        "all_checks_pass": true,
+        "manifest_verified_clean_in_that_record": true,
+        "holds": true
+      },
+      "intact": true
+    },
+    "p6k_v2": {
+      "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+      "sha256": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6",
+      "recorded": 355,
+      "ok": 355,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6l1_v1": {
+      "path": "checkpoints/P6_L1_manifest/p6l1_artifacts_sha256_v1.txt",
+      "sha256": "13e457b2c641a18e29e6327ff40d405fd6b5aba8e75ab57db36646df78cc2170",
+      "recorded": 456,
+      "ok": 456,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    },
+    "p6l1_v2": {
+      "path": "checkpoints/P6_L1_manifest/p6l1_artifacts_sha256_v2.txt",
+      "sha256": "46467972eca4d7d5381f1b3adb4c51f4a7207289cf29a78b884fec6b37654014",
+      "recorded": 457,
+      "ok": 457,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "successor_artifacts_evidence": {},
+      "intact": true
+    }
+  },
+  "frozen_accepted_text": {
+    "docs/P6_K_production_criteria.md": {
+      "why": "the ORIGINAL M1 and M2 definitions this stage diagnoses.  They are hashed so that the statement 'M1 and M2 as written are miscalibrated' can be checked against the text that was actually applied, and so that a later edit to them is locatable.",
+      "sha256": "42ce41ae4bb24a5a966ec84bd8b5846b8b9e244f07b08eecca31ac1db411ecb9",
+      "n_sections": 7,
+      "sections": {
+        "## 1. The gate set at a glance": "119a0364531df1b2590b403cc865a5635fbd914b437b0e037a597e32d7a04b4b",
+        "## 2. Mandatory gates": "821c710153608203497f68ce31dd7291f1d53203d87034d6d16ed6c185d18a0f",
+        "## 3. Optional diagnostic checks": "b56056c377b3dd5762e710e1c67d5ca67c6ff47675192290a6e77ffbe71e1139",
+        "## 4. What the gates deliberately exclude": "02d63e463862e5ba9e310cbdd06e5ccb4225e804e312430b3be7ada8c2723275",
+        "## 5. Two-tier application, and the resulting budget": "71e69d03c43ed1258659397c3bef0f5a334e473495968bcb574f7fdf524a888d",
+        "## 6. Failure handling": "ce01b2f8b962f6796ec2a5f45f8e742dd0c8ac9d21584f9e0434d5a548774955",
+        "## 7. Sources": "79534b35db32ffe216a632dd2c053f6691901d567d0502141d557df4a86d31a5"
+      }
+    },
+    "docs/P6_K_decision_report.md": {
+      "why": "the P6-K STOP decision and its preserved FAIL verdicts",
+      "sha256": "6e7f9edaa9d94ab0a5e8c3793ce3762e47860b4ead8707f048de7c861da6d4b3",
+      "n_sections": 7,
+      "sections": {
+        "## 1. Files created / modified": "09753eab7951a82383523a40832f703e68414b9854d31f80662af60599d79ddf",
+        "## 2. Formulas implemented / used": "dc00992063c74e58a497529629ede367d7a9fb3ca192cbe2f1418ed71cd377b9",
+        "## 3. Tests executed": "fd78a8d35ed94ad1b6bbbc6d2c876edeaae1cb1e69998c25fad4c46df3741cc9",
+        "## 4. Numerical results and discrepancies": "43d4fba4cadfb9370a402552763bbdf40b3ec6a13aeffff7cd2673315779a324",
+        "## 5. Known limitations": "256efb0570c0fc1f8ab973de45e943e647742dcf647551b4616197115871fdc8",
+        "## 6. Decision: PASS or STOP": "c0247437097257ddabc04d5f39e3444e031b446879b3a981013ec7b58ab0d845",
+        "## 7. Provenance": "28bd4abfbabe0eb6bcfbc2261136588f1a5b47c18c33fb5df5d17bb02f7c14d4"
+      }
+    },
+    "docs/P6_L1_design.md": {
+      "why": "the P6-L1 pre-registration, including the rung resolution A2 and the M4(b) adjudication A8",
+      "sha256": "a861569434837e584e6c89410aa40a1b1b5de1f4acecd2dab3703a486acddebc",
+      "n_sections": 13,
+      "sections": {
+        "## 1. Authority, and what this stage may not do": "a2e9b08f9c13e98850790bbfbf9fd028af8daf612473051f5bd929c29efb7823",
+        "## 2. The record this stage inherits and must verify": "b8f9d6aa494a3e79a0fc90aca4b148d795f321c994979ee2831f41ce53df368c",
+        "## 3. Ambiguities in the frozen text, and the resolutions adopted before sampling": "aa8dc3841ca535eeba7683c288678091ad770ca5f1b64a9a1ef17f03d6725dfd",
+        "## 4. The three Tier-1 points": "81255ff109ce18f09afc7eef0b4e5470681d36e797f7e23a4b786124689b3ca7",
+        "## 5. Ladder": "d1e1bd92764e3585aee9153d6868b38dcf7d9bb1b9d1c371a72965e7b87bd0d5",
+        "## 6. Chains, seeds and exposure": "9497a799cec295d965146225a3de51f3bfb4c5186a7a8cda8767e13f0fa80b38",
+        "## 7. Arms": "923cdd070850e6468d9461035206832da2e29e505249da7ac3dcf45c4ddc0ee3",
+        "## 8. Anchor precondition (no analysis before it passes)": "98b615cb1d3d9733e6f7fdafbaba99419b773c7c2102a3fc08c3b3166186011c",
+        "## 9. L1-pH \u2014 the exact cross-point check (reported separately from M1\u2013M7)": "4a5a7482e1d4cec9018a90e8d7c7463b8b2a9a4e8060852c75b7cc64ac143828",
+        "## 10. Gate operationalisation": "67e040ec103614b9179ca73ca9d5b112f8b3ada845da8595a5e4bf0d05ed9e63",
+        "## 11. Analysis plan": "8156d3e3b9e2f7c43a5a31671c5a06a0033f047461d7c5dff3d58dd52a41c2ed",
+        "## 12. Budget: the record, the re-price, the measurement, and the pre-declared rule": "33db75ef0a214aeab66f801baaca20f7eca054621e72c7a2d35930b4d71d20b2",
+        "## 13. Ordering and the hash pin": "c250d56570f51e0c4054e91e70eb611a061b8ac78e228c1f73ab300678ff62c2"
+      }
+    },
+    "docs/P6_L1_experiment_report.md": {
+      "why": "the P6-L1 record of what was executed: 6 of 18 cells, the cost-instrument defect and the NOT EXECUTED status of the 12 remaining Tier-1 cells",
+      "sha256": "b6f6227d113d28b9db90ef2121a7d78d70b5ed08d52d8ab9aed6ab44c6678725",
+      "n_sections": 10,
+      "sections": {
+        "## 1. Scope executed, and the scope that was not": "177abbe9e93f62fe5d0037df9a7f8d6441e2829d84c62e9a9ed8cb4716d053bc",
+        "## 2. Why the scope was reduced": "715c9f95d2004f076f3bcbbefd8300ff633c14f796e5bd62af1ea69efc076447",
+        "## 3. Provenance and integrity": "479aae90db8683bba9bf2456a5ab7b4a9a963e83020a8f70a827b6c06437bf83",
+        "## 4. Results \u2014 `M_loc\u00b2` per cell": "5d4629b79e5129efca3c275635b76c09b323d6856b4c5a180c68fc7ed55ada3e",
+        "## 5. Per-chain diagnostics retained": "9a1854500b0e7ec257443de048d63e4055d05195888e2e8649ff9187246c8458",
+        "## 6. Budget accounting": "02a1b7a23144aa492fa8c16ea856191599c450faa15cc3bb6698fa9abca74839",
+        "## 7. Deviations and defects found during execution": "9595c47b339e81745e0f9eb3dd86e32d69367c6cf1087b4b06767a2310c1b1cd",
+        "## 8. Files created / modified": "a2ed35046c9d79f54f6d25b3e1059040005176561acdd113c246d1ee993b609c",
+        "## 9. Known limitations": "77b8ad92bf6b9fa9666c487829d318721cd2fa9c98683f2d13a9bfaaf2433924",
+        "## 10. Decision": "f2cf3da529446e3d9c8e74895b9a4eccefaa7164194e48f0223b14cb3af9558a"
+      }
+    },
+    "docs/P6_L1_statistical_validation.md": {
+      "why": "the P6-L1 gate-by-gate adjudication and its measured gate sizes -- the primary input to P6-L2's calibration",
+      "sha256": "829a23a559bfb667453621be1523e3d1442aabe6d58906875b046f2b785613e1",
+      "n_sections": 11,
+      "sections": {
+        "## 1. The gate table": "d01f441f9e2508fe58eb47beced073840d3e989b44e8f29549ca390c618d830e",
+        "## 2. M1 \u2014 spin symmetry. **FAIL** at three of six cells.": "93d1b8bc3a209bc345b5073899e6afcc430fc31c671db451b72f67d906ba6a67",
+        "## 3. M2 \u2014 autocorrelation-aware uncertainty. **FAIL** at five of six cells.": "2a168680d6f4c7dff8bf00ef1d2d5c872635da8c0afb6bf074e3165d5fee89fc",
+        "## 4. M3 \u2014 chain-to-chain consistency. **PASS** at five of six cells.": "673589a113221f0266407568d4060a40becfefa74c8d1e0bd26309e2e24c4740",
+        "## 5. M4 \u2014 matched ED benchmark. **PASS** at every cell.": "1295e1a7583a879f997e4c07ba1ccc57d05132066995402908bd8f4d344b1e67",
+        "## 6. M5 \u2014 sector accessibility and residence. **FAIL** at both rung-64 cells; PASS at 96 and 128.": "616beaebedc01e2dbb94d2a500f309e7863c78af146e88a68788fa3983745836",
+        "## 7. M6 \u2014 imaginary-time lattice convergence. **PASS** for both arms.": "69db1fd4f616a50cf5b4d11c26451e0b7fd3fe99084ec36c936098ef20680747",
+        "## 8. M7 \u2014 provenance and reproducibility. **PASS** at every cell.": "93df2187c0832e295368aa5861eec959950200be177035ab7df57849ac522140",
+        "## 9. Accepted-reference calibration": "e2be3e0f34f05b2ee25f0cf1db7d3cb264710cebd4329c97115135c73827c325",
+        "## 10. Sign, and the AGENTS.md hard rules": "7244d6b1705a4cf88549600d44fb038fc8311ff2b5d0134a8397e8eef2596769",
+        "## 11. What the evidence does and does not establish": "fcd7f4d334a54322f28a439c63a39adf2746e4313c5a158c508c97a2620977c2"
+      }
+    },
+    "docs/P6_L1_decision_report.md": {
+      "why": "the P6-L1 FAIL verdict, preserved verbatim.  P6-L2 does NOT relabel it.",
+      "sha256": "9436084887ee9c9d8cac2beb3f0db2f6a0f178c1a2e52135bb3574390990363f",
+      "n_sections": 5,
+      "sections": {
+        "## 1. Classification": "cea8a591bcc8cd69164b223f7f9c6476f9e95f739342b15a440ded7496f8055e",
+        "## 2. The eight decision-gate questions": "6793d346ca84abc18f8f2a7b6e8c2feb92948cbab84cdd55cd3deb2e98fa0540",
+        "## 3. What the stage established, in one paragraph": "c7c4332011e55b2e6cdc216bd8cf04f781d85ba94cec4b443063058eb43972b9",
+        "## 4. Recommended next actions, none of which this stage may take": "36bb35ee867374636549c237f1cce93ae818157026a33d2d63cfb67fb9855942",
+        "## 5. Status": "348d0bd780eb695ead5947c6356d2f86fef2df14838d63c69c8279fde23fe166"
+      }
+    }
+  },
+  "required_substrings_missing": [],
+  "required_substrings_present": true,
+  "dataset_freeze": {
+    "n_files_recorded": 78,
+    "n_npz": 72,
+    "n_sidecars": 6,
+    "expected_npz": 72,
+    "missing": [],
+    "sidecar_mismatches": [],
+    "files": {
+      "results/p6l1_x1_y6_ntau64_D.json": {
+        "sha256": "6fd51da07cd3d09bf56aa8116184aa3edc3c69b47dc2cf01efcef4f2593f39f4",
+        "bytes": 68787
+      },
+      "results/p6l1_x1_y6_ntau64_D_ch00.npz": {
+        "sha256": "7c6757cda0616acd9116c217adec97da5fdd6230daa6de7b7d6dc0bbb7ce0964",
+        "bytes": 41859
+      },
+      "results/p6l1_x1_y6_ntau64_D_ch01.npz": {
+        "sha256": "78a6464f865790f5ed0d56add252158975469059d7ef12e698fd0d13b3ffdfb1",
+        "bytes": 43644
+      },
+      "results/p6l1_x1_y6_ntau64_D_ch02.npz": {
+        "sha256": "dd702df6f1b0ca9b4e0c3149797bfc79569ac0d5b0508bf336f793e5f1635ffe",
+        "bytes": 42276
+      },
+      "results/p6l1_x1_y6_ntau64_D_ch03.npz": {
+        "sha256": "af0bf51c6b72e93c3d7f170e157ca8a3616a71d37c0f44b5b2f8919e07e5d667",
+        "bytes": 42096
+      },
+      "results/p6l1_x1_y6_ntau64_D_ch04.npz": {
+        "sha256": "2833958b1eff868a2b1b43d20fe5e1d1104462fbe7006c06e0015f8184969973",
+        "bytes": 40933
+      },
+      "results/p6l1_x1_y6_ntau64_D_ch05.npz": {
+        "sha256": "430e84467b7eb35cae1032ffef151490ccc92f3c7ca5be5eb81687c8a24bfb7e",
+        "bytes": 42804
+      },
+      "results/p6l1_x1_y6_ntau64_D_ch06.npz": {
+        "sha256": "6410c65bb450a4eb44640909f6779bb87e062bcde2bc4fcca54f3126dfc91de5",
+        "bytes": 42493
+      },
+      "results/p6l1_x1_y6_ntau64_D_ch07.npz": {
+        "sha256": "9449967835a3d52cb3fafb4b4bdf90497a56d8cb7e1f1aa9648d8b9fd859d061",
+        "bytes": 41532
+      },
+      "results/p6l1_x1_y6_ntau64_D_ch08.npz": {
+        "sha256": "079415bf68f4e060c7f28120aeb61e4caf55ef44b13b9de962dfdf73aa4e0c5d",
+        "bytes": 41488
+      },
+      "results/p6l1_x1_y6_ntau64_D_ch09.npz": {
+        "sha256": "fd434a0a83862cf8702b3d3726589cbb96106808acef636a32292d156bfc466f",
+        "bytes": 41895
+      },
+      "results/p6l1_x1_y6_ntau64_D_ch10.npz": {
+        "sha256": "a0ee181e11e67677819765a7c4af40d9cd8c0509d4b50b0f02250d6804465f52",
+        "bytes": 42329
+      },
+      "results/p6l1_x1_y6_ntau64_D_ch11.npz": {
+        "sha256": "cd9044eeb4e7c79f0d5f83d1a0bf3a94cd54a66937f610dabea67a9a517a9e50",
+        "bytes": 43684
+      },
+      "results/p6l1_x1_y6_ntau64_E.json": {
+        "sha256": "2eec763bf78763846d9f623ac3474060f517cb8ad3ae216803ea8ce41e1e6ba7",
+        "bytes": 68332
+      },
+      "results/p6l1_x1_y6_ntau64_E_ch00.npz": {
+        "sha256": "e713382cb5f52f79c13c9357c136b86e040cf8fae86bbadfcd48a864baf94952",
+        "bytes": 40011
+      },
+      "results/p6l1_x1_y6_ntau64_E_ch01.npz": {
+        "sha256": "16f13e24bcf3131586e6cc29486bcbe85a361cb2f200cecf056dc930fac20f4b",
+        "bytes": 39866
+      },
+      "results/p6l1_x1_y6_ntau64_E_ch02.npz": {
+        "sha256": "945b153565f3cf949ce793526571725336a2d6d87369e9fb5a1ffb03f4c07469",
+        "bytes": 40103
+      },
+      "results/p6l1_x1_y6_ntau64_E_ch03.npz": {
+        "sha256": "902e9f925f25eda51467b75f6b3fe050f437136b38f30eb9f4f97d9165638505",
+        "bytes": 40511
+      },
+      "results/p6l1_x1_y6_ntau64_E_ch04.npz": {
+        "sha256": "72a56554ff3cecb011df26fb9492420f7a0b5f6af374dccc7d3d9e2d584887f2",
+        "bytes": 39982
+      },
+      "results/p6l1_x1_y6_ntau64_E_ch05.npz": {
+        "sha256": "81c71d0bdba3ed01116b2d974a286af7eaf9030d10bc0d3e0ed19dcdf8cbae80",
+        "bytes": 41602
+      },
+      "results/p6l1_x1_y6_ntau64_E_ch06.npz": {
+        "sha256": "360e9073a45b902c9e155e1d1033f25793b33fa83873fa472e64e052bd234a4b",
+        "bytes": 40104
+      },
+      "results/p6l1_x1_y6_ntau64_E_ch07.npz": {
+        "sha256": "bd4fcc0a2c46cedcc1eb0995cb8602b9eaf54c61463354814054aec0728fcfbb",
+        "bytes": 40647
+      },
+      "results/p6l1_x1_y6_ntau64_E_ch08.npz": {
+        "sha256": "bce73aacbaf22d2295a5390d65d70d21aa53e615a7e12c9d3ad8e22cd69bc4d7",
+        "bytes": 41182
+      },
+      "results/p6l1_x1_y6_ntau64_E_ch09.npz": {
+        "sha256": "614c01fa93f3617612efeb455a716a2c53e25ab293c425e6e8e755f55ef512fd",
+        "bytes": 40995
+      },
+      "results/p6l1_x1_y6_ntau64_E_ch10.npz": {
+        "sha256": "a87181b36c164f1b984ee0eb0674cdf9acd5e17f2edaad95558db951fca88f47",
+        "bytes": 41574
+      },
+      "results/p6l1_x1_y6_ntau64_E_ch11.npz": {
+        "sha256": "09ae3cc660167477d8ca7acd2cdd6c900829032d8aea84c9f5576402f6c13bc0",
+        "bytes": 41097
+      },
+      "results/p6l1_x1_y6_ntau96_D.json": {
+        "sha256": "2be4307b800bfbcdef1eb40d9fc427bb9b74189b52643ba9f75ce886662bc8b3",
+        "bytes": 69102
+      },
+      "results/p6l1_x1_y6_ntau96_D_ch00.npz": {
+        "sha256": "fa170533e7b92abd6331a3df3b487fc57b8c11e2c58fb29898f57af8d324593c",
+        "bytes": 63499
+      },
+      "results/p6l1_x1_y6_ntau96_D_ch01.npz": {
+        "sha256": "34828667fa74cae97c80f91375087546729643f3f90c6b84867ef6eff79dbb4a",
+        "bytes": 67828
+      },
+      "results/p6l1_x1_y6_ntau96_D_ch02.npz": {
+        "sha256": "2813f5c664cece399648546bbfc0ae0b2398164ae71382ac60ac0befce78dfd0",
+        "bytes": 64796
+      },
+      "results/p6l1_x1_y6_ntau96_D_ch03.npz": {
+        "sha256": "55131f5b32ecda20c35b38539bf9c267a46fe720318a9e655ec206cbdca8f3f5",
+        "bytes": 64067
+      },
+      "results/p6l1_x1_y6_ntau96_D_ch04.npz": {
+        "sha256": "128e2ace87bac48c688c8c230b65a263d0717190511f9f075f0860e53d6f19db",
+        "bytes": 63539
+      },
+      "results/p6l1_x1_y6_ntau96_D_ch05.npz": {
+        "sha256": "d61a409236842558896b1845c62cb7cadd6c62285f20bdfe1c48b5fd52a39063",
+        "bytes": 64789
+      },
+      "results/p6l1_x1_y6_ntau96_D_ch06.npz": {
+        "sha256": "826324aa1570f4e435df5a983096a2940203b201a2cd0887391c87dc85e716b0",
+        "bytes": 64409
+      },
+      "results/p6l1_x1_y6_ntau96_D_ch07.npz": {
+        "sha256": "4b460059f740843a8b56a987eb881580198e6d6076f6426e02a5772596e4c674",
+        "bytes": 65093
+      },
+      "results/p6l1_x1_y6_ntau96_D_ch08.npz": {
+        "sha256": "8e6588f43191d0fcc126a1beb78895f1852347d33a3d34cae65f1ecf1f9ffc69",
+        "bytes": 65113
+      },
+      "results/p6l1_x1_y6_ntau96_D_ch09.npz": {
+        "sha256": "8f0416fc8006036fec2cfc061a2fbbe6033fae57ff040791c82e8b94e23b2a77",
+        "bytes": 64879
+      },
+      "results/p6l1_x1_y6_ntau96_D_ch10.npz": {
+        "sha256": "376ae2922d379960f4dc8e2ae03c42bf905b50c27ba9c8c0dde47cf28c3a2ba4",
+        "bytes": 67009
+      },
+      "results/p6l1_x1_y6_ntau96_D_ch11.npz": {
+        "sha256": "9a50ceab290a2208e6db0fdb4b988c27e8ad8ac89c2eccff3f9d03ea1d743a71",
+        "bytes": 66513
+      },
+      "results/p6l1_x1_y6_ntau96_E.json": {
+        "sha256": "9b4fe58374480f9c6f57db983bf6bc803551562b34d04bec37451bf587766329",
+        "bytes": 68796
+      },
+      "results/p6l1_x1_y6_ntau96_E_ch00.npz": {
+        "sha256": "0846b9aa36364a40b96f78073ad754effb52b7f88938f69c71f098e8726cf59f",
+        "bytes": 61119
+      },
+      "results/p6l1_x1_y6_ntau96_E_ch01.npz": {
+        "sha256": "eb6491165e065ea4b8578691348023d896256fb46f75cc8ec42c33aa3f8c1834",
+        "bytes": 61579
+      },
+      "results/p6l1_x1_y6_ntau96_E_ch02.npz": {
+        "sha256": "a081f63f1d2441dbd09e19c868e9424e7f490d152cb3ebadea3923306e4489bf",
+        "bytes": 59111
+      },
+      "results/p6l1_x1_y6_ntau96_E_ch03.npz": {
+        "sha256": "3b126c17d216bc65e7d4be087bd513454f7936998048dbd7bd7d20fbfc55862f",
+        "bytes": 61240
+      },
+      "results/p6l1_x1_y6_ntau96_E_ch04.npz": {
+        "sha256": "4dcda6503e872977b1351c483cc73cba2d0eb2ae6e22de64980165c1828b258a",
+        "bytes": 62307
+      },
+      "results/p6l1_x1_y6_ntau96_E_ch05.npz": {
+        "sha256": "d45dd340bd8082196a56d956ac4fe4290f4c13735837c967d3c26142b499903a",
+        "bytes": 60397
+      },
+      "results/p6l1_x1_y6_ntau96_E_ch06.npz": {
+        "sha256": "7ab88f6d510a048bebd3bf22ae238a004aed8833f55ac0266679aa9545671a82",
+        "bytes": 61078
+      },
+      "results/p6l1_x1_y6_ntau96_E_ch07.npz": {
+        "sha256": "e946805ce1fad57cda5828b3ff9c717ed3ec9e72189eb5c6c110bed1886668bd",
+        "bytes": 62785
+      },
+      "results/p6l1_x1_y6_ntau96_E_ch08.npz": {
+        "sha256": "4089732fec3826e483c7cba6362bb066380312a61b32a45754f940e33578e8d0",
+        "bytes": 60894
+      },
+      "results/p6l1_x1_y6_ntau96_E_ch09.npz": {
+        "sha256": "18401247d8fc34c75fcb6ed8a8162268badb6698512faa0f397966665f08d22b",
+        "bytes": 63443
+      },
+      "results/p6l1_x1_y6_ntau96_E_ch10.npz": {
+        "sha256": "01027b8da0d6a1405daf417bf10d02eb5f209aba03c058034596af1f87371566",
+        "bytes": 64380
+      },
+      "results/p6l1_x1_y6_ntau96_E_ch11.npz": {
+        "sha256": "1885ab62dd9c22b018ad9b18b24ecb33a38ec2c5ad250b4b0b81212230dce96e",
+        "bytes": 65403
+      },
+      "results/p6l1_x1_y6_ntau128_D.json": {
+        "sha256": "b0ffe1f76e35e479bcdb3334880544dd56473a552055cdb570d9f4a2dafabfcf",
+        "bytes": 69313
+      },
+      "results/p6l1_x1_y6_ntau128_D_ch00.npz": {
+        "sha256": "279629ac9288d1395a0fada77ae7ae0616bc187236111274eba92b719f8fa06c",
+        "bytes": 45559
+      },
+      "results/p6l1_x1_y6_ntau128_D_ch01.npz": {
+        "sha256": "bf5d09310fb5321ddf8b4574ea74cc064c65300d6c0667bce1879c728fb6895f",
+        "bytes": 47886
+      },
+      "results/p6l1_x1_y6_ntau128_D_ch02.npz": {
+        "sha256": "ea362ec5f1c6da9bbcc179656971cd06de2d90941bd953d026e3e29099390e4e",
+        "bytes": 46713
+      },
+      "results/p6l1_x1_y6_ntau128_D_ch03.npz": {
+        "sha256": "fe5353c11e92ae3a6274356a4a1f599eee37f200bc81418e60722ae50c981b45",
+        "bytes": 46663
+      },
+      "results/p6l1_x1_y6_ntau128_D_ch04.npz": {
+        "sha256": "5d7ceb7aa43be4e232ad812962aff705c9676111c58b357e2d6f4585dd6d7b78",
+        "bytes": 45799
+      },
+      "results/p6l1_x1_y6_ntau128_D_ch05.npz": {
+        "sha256": "4e3e9f31161a4da4e44299ae5282921af51dca8633ea4caeae187cd80566131c",
+        "bytes": 46405
+      },
+      "results/p6l1_x1_y6_ntau128_D_ch06.npz": {
+        "sha256": "bfb402c90d6f1bda0fb8f48303b0bc7c577adb44bd31c8894d0ad3d76c974787",
+        "bytes": 47927
+      },
+      "results/p6l1_x1_y6_ntau128_D_ch07.npz": {
+        "sha256": "cc0eacbe68609e5dc48e50257457f685dc0add90b68722080bb98d83be206955",
+        "bytes": 47971
+      },
+      "results/p6l1_x1_y6_ntau128_D_ch08.npz": {
+        "sha256": "abb15761651be6d2e96671817685f8ec0024db06417b2de49c4d5f428eb85067",
+        "bytes": 46541
+      },
+      "results/p6l1_x1_y6_ntau128_D_ch09.npz": {
+        "sha256": "be202b30ec8ff56c29d3baab63c411805d6a3b93d2a4cbf7a03606da5ebcc5a7",
+        "bytes": 47085
+      },
+      "results/p6l1_x1_y6_ntau128_D_ch10.npz": {
+        "sha256": "a9d1d35c27e36b52e23404f277ae59d7675c533a3fa909f5f1ed852c6559f6eb",
+        "bytes": 47582
+      },
+      "results/p6l1_x1_y6_ntau128_D_ch11.npz": {
+        "sha256": "90e355c90a8959801042161f5a4216b846db6a7aea3293dfac3fc56f65b42472",
+        "bytes": 46095
+      },
+      "results/p6l1_x1_y6_ntau128_E.json": {
+        "sha256": "5ce2bb7868bb906e20c67c566dd5eeab245e1dda440bb4d9343d812facdb5177",
+        "bytes": 69068
+      },
+      "results/p6l1_x1_y6_ntau128_E_ch00.npz": {
+        "sha256": "19831d356e448b90c5e1f2defd2e512e01d5e2e161c4b0cf6aafc4bb8bcf3cc8",
+        "bytes": 44224
+      },
+      "results/p6l1_x1_y6_ntau128_E_ch01.npz": {
+        "sha256": "e11ba0bd9436388a6e33c6b7de02c3a8b7e4864541465270b412d461294d0f68",
+        "bytes": 44394
+      },
+      "results/p6l1_x1_y6_ntau128_E_ch02.npz": {
+        "sha256": "4c52741a613b159edc10fe8baa79aedfc1c93fd2f90c117dc232094db202febc",
+        "bytes": 44038
+      },
+      "results/p6l1_x1_y6_ntau128_E_ch03.npz": {
+        "sha256": "96fceef1226e5e02e2feb895b879be9e814051ec62857562dce8c3be474cf513",
+        "bytes": 45684
+      },
+      "results/p6l1_x1_y6_ntau128_E_ch04.npz": {
+        "sha256": "60b58e8cda981f4c5123129e3c78d8a151772f6912a3715e023749996e14bc75",
+        "bytes": 44432
+      },
+      "results/p6l1_x1_y6_ntau128_E_ch05.npz": {
+        "sha256": "3edf6d33b83ce61ffd476724d224e43735b0a8e3408c45ba54b2c1ff491dd4dc",
+        "bytes": 45073
+      },
+      "results/p6l1_x1_y6_ntau128_E_ch06.npz": {
+        "sha256": "3831c244bfef987414792664e0f0ce3a167cdd253970437ab385c7bae9f3f79e",
+        "bytes": 44108
+      },
+      "results/p6l1_x1_y6_ntau128_E_ch07.npz": {
+        "sha256": "50ede84d3e9c70ebfd6aefc4d5f8dc18e03a4f79de52028402d3b74ac98beb0c",
+        "bytes": 45953
+      },
+      "results/p6l1_x1_y6_ntau128_E_ch08.npz": {
+        "sha256": "9cfcc9df59ea04be5996834b3e4a739b6d7c238bbfd295e1b459203b45123f32",
+        "bytes": 45311
+      },
+      "results/p6l1_x1_y6_ntau128_E_ch09.npz": {
+        "sha256": "513c0e9f0a2b45cf1122926d7f0dbaa31d522cec14ae945578e3795d1a64f879",
+        "bytes": 44272
+      },
+      "results/p6l1_x1_y6_ntau128_E_ch10.npz": {
+        "sha256": "e043fd084537690cdc42361435f5bd29d4873cbb639b2c40788be93eba19b111",
+        "bytes": 43346
+      },
+      "results/p6l1_x1_y6_ntau128_E_ch11.npz": {
+        "sha256": "dac69fff66c7adaf5b125cdffdbd69daeec5c4fab2929c2400fd151ea2ed7d60",
+        "bytes": 46743
+      }
+    },
+    "frozen": true
+  },
+  "this_stage_declared_edits": {
+    "tools/p6l2_checkpoint.py": "this tool itself: the --v2 mode cannot be hashed by its own v1 run, because the manifest cannot contain a hash of the checker in a state that does not exist yet.  Its final hash is in the v2 manifest."
+  }
+}

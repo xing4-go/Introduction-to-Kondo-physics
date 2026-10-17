@@ -1,0 +1,32 @@
+P6-M: 2 cells, 12 chains each, sweeps/chain 19000; projected 16.2 min (7.4 % of budget)
+[06:33:41] cell x0_y6_ntau128_D
+    chain0 seed=101: 162.5 s wall, 148.5 s cpu (8.55 ms/sweep), mean_sign=1.000, written
+    chain1 seed=102: 165.8 s wall, 141.8 s cpu (8.73 ms/sweep), mean_sign=1.000, written
+    chain2 seed=103: 165.5 s wall, 148.2 s cpu (8.71 ms/sweep), mean_sign=1.000, written
+    chain3 seed=104: 162.9 s wall, 146.0 s cpu (8.58 ms/sweep), mean_sign=1.000, written
+    chain4 seed=105: 180.5 s wall, 159.5 s cpu (9.50 ms/sweep), mean_sign=1.000, written
+    chain5 seed=106: 154.5 s wall, 147.9 s cpu (8.13 ms/sweep), mean_sign=1.000, written
+    chain6 seed=107: 168.4 s wall, 153.2 s cpu (8.86 ms/sweep), mean_sign=1.000, written
+    chain7 seed=108: 179.1 s wall, 153.4 s cpu (9.43 ms/sweep), mean_sign=1.000, written
+    chain8 seed=109: 61.3 s wall, 56.2 s cpu (3.23 ms/sweep), mean_sign=1.000, written
+    chain9 seed=110: 30.9 s wall, 30.5 s cpu (1.63 ms/sweep), mean_sign=1.000, written
+    chain10 seed=111: 30.9 s wall, 30.4 s cpu (1.63 ms/sweep), mean_sign=1.000, written
+    chain11 seed=112: 44.7 s wall, 42.8 s cpu (2.35 ms/sweep), mean_sign=1.000, written
+    cell complete: 12/12 chains
+    cost: 1358 s measured vs 568 s projected (x2.391)
+[06:58:49] cell x0_y6_ntau128_E
+    chain0 seed=101: 101.4 s wall, 85.6 s cpu (5.34 ms/sweep), mean_sign=1.000, written
+    chain1 seed=102: 22.3 s wall, 22.0 s cpu (1.17 ms/sweep), mean_sign=1.000, written
+    chain2 seed=103: 22.4 s wall, 22.0 s cpu (1.18 ms/sweep), mean_sign=1.000, written
+    chain3 seed=104: 22.8 s wall, 22.2 s cpu (1.20 ms/sweep), mean_sign=1.000, written
+    chain4 seed=105: 21.9 s wall, 21.5 s cpu (1.15 ms/sweep), mean_sign=1.000, written
+    chain5 seed=106: 22.0 s wall, 21.6 s cpu (1.16 ms/sweep), mean_sign=1.000, written
+    chain6 seed=107: 22.7 s wall, 22.3 s cpu (1.20 ms/sweep), mean_sign=1.000, written
+    chain7 seed=108: 113.1 s wall, 97.0 s cpu (5.95 ms/sweep), mean_sign=1.000, written
+    chain8 seed=109: 120.0 s wall, 106.3 s cpu (6.32 ms/sweep), mean_sign=1.000, written
+    chain9 seed=110: 135.0 s wall, 121.6 s cpu (7.11 ms/sweep), mean_sign=1.000, written
+    chain10 seed=111: 90.0 s wall, 80.0 s cpu (4.74 ms/sweep), mean_sign=1.000, written
+    chain11 seed=112: 60.9 s wall, 55.7 s cpu (3.21 ms/sweep), mean_sign=1.000, written
+    cell complete: 12/12 chains
+    cost: 678 s measured vs 403 s projected (x1.68)
+done: cpu 2036.0 s of the 13124.8 s P6-M budget (15.51 %)

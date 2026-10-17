@@ -1,0 +1,44 @@
+==============================================================================
+F8-B section 4 -- B-vs-C discriminator (production weight vs F8-E oracle)
+==============================================================================
+  beta = 2.0   eps_d = -0.5   U = 1.2   eps_k = [-0.7, 0.6]   V_k = [0.4, 0.3]
+  exact, F8-E oracle:
+    c_(1, 0) = +1.9706535711318432e-01
+    c_(2, 0) = +1.4502323134470547e-02
+
+  Z_at (production atomic_limit_terms().sum()) = 7.106883702953730e+00
+
+  calibration (k=1) and discriminator (k=2):  c_k ~= h^(2k) * S_k / Z_at
+
+  n_tau       h |     h^2 S_1/Z_at  ratio to c_1 |     h^4 S_2/Z_at      /c_2
+  ---------------------------------------------------------------------------
+      6  0.3333 | 1.567186511399e-01   0.795262310 | 3.764812731846e-03   0.25960
+      8  0.2500 | 1.664890460168e-01   0.844841775 | 5.653192871623e-03   0.38981
+     10  0.2000 | 1.724520396298e-01   0.875100739 | 7.017359609151e-03   0.48388
+     12  0.1667 | 1.764695411112e-01   0.895487384 | 8.031080650496e-03   0.55378
+     14  0.1429 | 1.793598890678e-01   0.910154335 | 8.808828845306e-03   0.60741
+     16  0.1250 | 1.815389880007e-01   0.921212082 | 9.422496633533e-03   0.64972
+     18  0.1111 | 1.832405673582e-01   0.929846676 | 9.918232660066e-03   0.68391
+     20  0.1000 | 1.846060698550e-01   0.936775862 | 1.032665880808e-02   0.71207
+
+  reading the /c_2 column (last column):
+     -> 1  means  rho = w                      (candidate B)
+     -> 2  means  rho = w/(k_up! k_dn!)        (candidate C)
+
+  h -> 0 extrapolation (least squares on the finest points):
+    fit h^0+h^1   over last 4 points:  c_1 ratio -> 0.998871 (resid 1.9e-05)   c_2 ratio -> 0.955456 (resid 7.2e-04)
+    fit h^0+h^1+h^2 over last 5 points:  c_1 ratio -> 0.999998 (resid 1.2e-08)   c_2 ratio -> 0.997107 (resid 1.3e-05)
+
+--- verdict ---
+  n_tau = 20:  c_1 ratio = 0.936776   c_2 ratio = 0.712069
+  extrapolated (h -> 0):  c_1 ratio = 0.999998   c_2 ratio = 0.997107
+
+  calibration OK: the k=1 ratio extrapolates to 0.999998 (exact c_1),
+  so the kernel convention, the sign and the h^(2k) cell-volume ansatz are
+  all verified by an *independent* exact number.
+
+  discriminator (h -> 0): h^4 S_2 / c_2 = 0.997107
+    distance to 1 (candidate B) = 0.002893
+    distance to 2 (candidate C) = 1.002893
+  => CANDIDATE B: the configuration sum carries NO residual 1/(k_up! k_dn!).
+     The spurious factor is the lgamma(k_sigma + 1) in WeightModel.log_rho.

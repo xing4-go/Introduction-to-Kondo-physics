@@ -1,0 +1,88 @@
+{
+  "armE_over_armC_within_session": 6.265,
+  "armE_over_armD_within_session": 2.317,
+  "caveat": "800 measurements per chain leaves N_eff ~ 26; the means are not physics results and are not reported as such.  Only the timings, the proposal counts and the mean order are used.",
+  "created_utc": "2026-10-12T09:37:27.551931+00:00",
+  "experiment": "P6-H",
+  "h": 0.078125,
+  "n_chains": 1,
+  "n_meas": 800,
+  "n_tau": 128,
+  "n_therm": 200,
+  "point": [
+    1.0,
+    6.0
+  ],
+  "rows": [
+    {
+      "arm": "C",
+      "attempts_per_sweep": 8.989,
+      "cpu_seconds": 1.109,
+      "m1_repeats": 3,
+      "max_order": {
+        "dn": 5,
+        "up": 4
+      },
+      "mean_order": {
+        "dn": 3.513,
+        "up": 1.975
+      },
+      "ms_per_sweep_wall": 1.1115,
+      "n_sweeps_timed": 1000,
+      "reference_ms_per_sweep_P6G": 1.1987,
+      "sampler_class": "ArmC",
+      "scored_per_sweep": 5.094,
+      "session_factor": 0.927,
+      "us_per_scored_wall": 272.77,
+      "wall_seconds": 1.112
+    },
+    {
+      "arm": "D",
+      "attempts_per_sweep": 10.986,
+      "cpu_seconds": 2.828,
+      "m1_repeats": 3,
+      "max_order": {
+        "dn": 4,
+        "up": 10
+      },
+      "mean_order": {
+        "dn": 2.334,
+        "up": 6.353
+      },
+      "ms_per_sweep_wall": 3.005,
+      "n_sweeps_timed": 1000,
+      "reference_ms_per_sweep_P6G": 1.5526,
+      "sampler_class": "SplitMergeSampler",
+      "scored_per_sweep": 6.133,
+      "session_factor": 1.935,
+      "us_per_scored_wall": 612.52,
+      "wall_seconds": 3.005
+    },
+    {
+      "arm": "E",
+      "attempts_per_sweep": 6.991,
+      "cpu_seconds": 6.031,
+      "m1_repeats": 1,
+      "max_order": {
+        "dn": 6,
+        "up": 10
+      },
+      "mean_order": {
+        "dn": 2.894,
+        "up": 4.803
+      },
+      "ms_per_sweep_wall": 6.963,
+      "n_sweeps_timed": 1000,
+      "reference_ms_per_sweep_P6G": null,
+      "sampler_class": "ArmE",
+      "scored_per_sweep": 4.17,
+      "session_factor": null,
+      "us_per_scored_wall": 2087.22,
+      "wall_seconds": 6.963
+    }
+  ],
+  "seed": 101,
+  "session_factor_armC": 0.927,
+  "session_factor_armD": 1.935,
+  "task": "criterion C7 -- same-session cost calibration"
+}

@@ -1,0 +1,3354 @@
+{
+  "entries": [
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.010263662184603596,
+        "error": 0.016262484765190505,
+        "n_eff": 897.4513034498744,
+        "n_samples": 32000,
+        "ok": null,
+        "recorded_under": "estimates/M_loc^2",
+        "status": "OK",
+        "tau_int": 17.82826537606522,
+        "value": 0.357087890625
+      },
+      "M_loc2_pooled_from_chains": {
+        "max": 0.3741123046875,
+        "min": 0.3400634765625,
+        "n_chains_used": 2,
+        "sem_over_chains": 0.017024414062499993,
+        "value": 0.357087890625
+      },
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": null,
+      "cell_path_in_file": "$",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": {
+          "beta": [
+            null,
+            10.0
+          ]
+        },
+        "hamiltonian_matches_reference": false,
+        "poolable_with_pilot": false,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": null,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": 19000
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": [
+        "INSUFFICIENT",
+        "OK"
+      ],
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "NOT RECORDED (base Sampler per the code path)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p6_e1_x1_y6.json",
+      "source_sha256": "26fe9b0dc7ea888feea28357c7a7baf0c012c9afaf435b4092996ad933010e2d",
+      "source_stage": "P6-C/E1",
+      "wall_seconds": null
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.00653207496111467,
+        "error": 0.009423681084520075,
+        "n_eff": 6007.002443741851,
+        "n_samples": 32000,
+        "ok": null,
+        "recorded_under": "estimates/M_loc^2",
+        "status": "INSUFFICIENT",
+        "tau_int": 2.6635580973783264,
+        "value": 0.3950966796875
+      },
+      "M_loc2_pooled_from_chains": {
+        "max": 0.41553515625,
+        "min": 0.374658203125,
+        "n_chains_used": 2,
+        "sem_over_chains": 0.0204384765625,
+        "value": 0.39509667968749995
+      },
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": null,
+      "cell_path_in_file": "$",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": {
+          "beta": [
+            null,
+            10.0
+          ]
+        },
+        "hamiltonian_matches_reference": false,
+        "poolable_with_pilot": false,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 3.0,
+        "beta": null,
+        "eps_d": -3.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": 19000
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": [
+        "INSUFFICIENT"
+      ],
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.3333333333333333,
+        "x_P5": 1.0,
+        "y_P5": 3.0
+      },
+      "sampler_class": "NOT RECORDED (base Sampler per the code path)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p6_e1_x1_y3.json",
+      "source_sha256": "95caf7e4a437b552cfd19744b39085221b2055fedb4efd216b8c478ff829e4d8",
+      "source_stage": "P6-C/E1",
+      "wall_seconds": null
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.002999331259409211,
+        "error": 0.002897356495604367,
+        "n_eff": 14047.204914802789,
+        "n_samples": 32000,
+        "ok": null,
+        "recorded_under": "estimates/M_loc^2",
+        "status": "OK",
+        "tau_int": 1.1390166297879927,
+        "value": 0.49947021484375
+      },
+      "M_loc2_pooled_from_chains": {
+        "max": 0.4994765625,
+        "min": 0.4994638671875,
+        "n_chains_used": 2,
+        "sem_over_chains": 6.347656249988675e-06,
+        "value": 0.49947021484375
+      },
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": null,
+      "cell_path_in_file": "$",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": {
+          "beta": [
+            null,
+            10.0
+          ]
+        },
+        "hamiltonian_matches_reference": false,
+        "poolable_with_pilot": false,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 1.0,
+        "beta": null,
+        "eps_d": -0.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": 19000
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": [
+        "OK"
+      ],
+      "point": {
+        "X": -0.0,
+        "Y_nominal": 1.0,
+        "x_P5": 0.0,
+        "y_P5": 1.0
+      },
+      "sampler_class": "NOT RECORDED (base Sampler per the code path)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p6_e1_x0_y1.json",
+      "source_sha256": "cddbb2f7e5b8f599b704f53ed4bb835fca7b64373bd196403a541722fc7ea7b1",
+      "source_stage": "P6-C/E1",
+      "wall_seconds": null
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.002943632543543326,
+        "error": 0.003987353109114693,
+        "n_eff": 159.74904724537012,
+        "n_samples": 32000,
+        "ok": null,
+        "recorded_under": "estimates/M_loc^2",
+        "status": "INSUFFICIENT",
+        "tau_int": 100.15709186311729,
+        "value": 0.8939306640625
+      },
+      "M_loc2_pooled_from_chains": {
+        "max": 0.896015625,
+        "min": 0.891845703125,
+        "n_chains_used": 2,
+        "sem_over_chains": 0.0020849609374999907,
+        "value": 0.8939306640625
+      },
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": null,
+      "cell_path_in_file": "$",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": {
+          "beta": [
+            null,
+            10.0
+          ]
+        },
+        "hamiltonian_matches_reference": false,
+        "poolable_with_pilot": false,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": null,
+        "eps_d": -3.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": 19000
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": [
+        "INSUFFICIENT"
+      ],
+      "point": {
+        "X": -0.5,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 0.5,
+        "y_P5": 6.0
+      },
+      "sampler_class": "NOT RECORDED (base Sampler per the code path)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p6_e1_x0.5_y6.json",
+      "source_sha256": "178f490e36b7025168e89fff42d1b97003afe33a3613d829ab5a80937e869e40",
+      "source_stage": "P6-C/E1",
+      "wall_seconds": null
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.003391392059231851,
+        "error": 0.004874921975564464,
+        "n_eff": 104.69771854023595,
+        "n_samples": 32000,
+        "ok": null,
+        "recorded_under": "estimates/M_loc^2",
+        "status": "INSUFFICIENT",
+        "tau_int": 152.82090405676897,
+        "value": 0.89090576171875
+      },
+      "M_loc2_pooled_from_chains": {
+        "max": 0.8930205078125,
+        "min": 0.888791015625,
+        "n_chains_used": 2,
+        "sem_over_chains": 0.0021147460937500084,
+        "value": 0.8909057617187499
+      },
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": null,
+      "cell_path_in_file": "$",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": {
+          "beta": [
+            null,
+            10.0
+          ]
+        },
+        "hamiltonian_matches_reference": false,
+        "poolable_with_pilot": false,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": null,
+        "eps_d": -1.5,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": 19000
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": [
+        "INSUFFICIENT"
+      ],
+      "point": {
+        "X": -0.25,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 0.25,
+        "y_P5": 6.0
+      },
+      "sampler_class": "NOT RECORDED (base Sampler per the code path)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p6_e1_x0.25_y6.json",
+      "source_sha256": "d0cc33016bceb5788c160707d084ac270576bd9a23e58fbf2937e5b7348eca29",
+      "source_stage": "P6-C/E1",
+      "wall_seconds": null
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.006593905765963508,
+        "error": 0.013044180476972363,
+        "n_eff": 2285.8478605223745,
+        "n_samples": 64000,
+        "ok": null,
+        "recorded_under": "estimates/M_loc^2",
+        "status": "OK",
+        "tau_int": 13.999181902109262,
+        "value": 0.327799560546875
+      },
+      "M_loc2_pooled_from_chains": {
+        "max": 0.3524130859375,
+        "min": 0.30318603515625,
+        "n_chains_used": 2,
+        "sem_over_chains": 0.024613525390625,
+        "value": 0.327799560546875
+      },
+      "arm": "B",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": null,
+      "cell_path_in_file": "$",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": {
+          "beta": [
+            null,
+            10.0
+          ]
+        },
+        "hamiltonian_matches_reference": false,
+        "poolable_with_pilot": false,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": null,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 32000,
+        "n_therm": 3000,
+        "sweeps_per_chain": 19000
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": [
+        "INSUFFICIENT",
+        "OK"
+      ],
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "Sampler",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p6_e2_armB_x1_y6.json",
+      "source_sha256": "9735c866bb6328ad64609e9c76529fbfc5f0ad79a9d0f28a6a3972c5740c0965",
+      "source_stage": "P6-C/E2",
+      "wall_seconds": null
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.007119289879091187,
+        "error": 0.009573304485562917,
+        "n_eff": 1377.7579961165657,
+        "n_samples": 32000,
+        "ok": null,
+        "recorded_under": "estimates/M_loc^2",
+        "status": "OK",
+        "tau_int": 11.613069962285536,
+        "value": 0.29150341796875
+      },
+      "M_loc2_pooled_from_chains": {
+        "max": 0.302228515625,
+        "min": 0.2807783203125,
+        "n_chains_used": 2,
+        "sem_over_chains": 0.010725097656250016,
+        "value": 0.29150341796875
+      },
+      "arm": "C",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": null,
+      "cell_path_in_file": "$",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": {
+          "beta": [
+            null,
+            10.0
+          ]
+        },
+        "hamiltonian_matches_reference": false,
+        "poolable_with_pilot": false,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": null,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": 19000
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": [
+        "OK"
+      ],
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "ArmC",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p6_e2_armC_x1_y6.json",
+      "source_sha256": "1c0e8abfa155b30524d2e0afc3aef94090d04b435706206f9eed37395a027de4",
+      "source_stage": "P6-C/E2",
+      "wall_seconds": null
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.004599185862395631,
+        "error": 0.0044568442899993324,
+        "n_eff": 2965.2655224005157,
+        "n_samples": 32000,
+        "ok": null,
+        "recorded_under": "estimates/M_loc^2",
+        "status": "OK",
+        "tau_int": 5.395806843984508,
+        "value": 0.30678564453125
+      },
+      "M_loc2_pooled_from_chains": {
+        "max": 0.3079384765625,
+        "min": 0.3056328125,
+        "n_chains_used": 2,
+        "sem_over_chains": 0.001152832031249995,
+        "value": 0.30678564453125
+      },
+      "arm": "D",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": null,
+      "cell_path_in_file": "$",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": {
+          "beta": [
+            null,
+            10.0
+          ]
+        },
+        "hamiltonian_matches_reference": false,
+        "poolable_with_pilot": false,
+        "sampler_has_m4_split_merge": true
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": null,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": 19000
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": [
+        "OK"
+      ],
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "SplitMergeSampler",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p6_e2_armD_x1_y6.json",
+      "source_sha256": "5788858c9558bb681fc758dd4ce39e0376de3b361efb7435ce7c719ef3d9a744",
+      "source_stage": "P6-C/E2F",
+      "wall_seconds": null
+    },
+    {
+      "M_loc2_as_recorded_pooled": null,
+      "M_loc2_pooled_from_chains": {
+        "max": 0.302228515625,
+        "min": 0.2807783203125,
+        "n_chains_used": 2,
+        "sem_over_chains": 0.010725097656250016,
+        "value": 0.29150341796875
+      },
+      "arm": "C",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": null,
+      "cell_path_in_file": "/rungs[0]/acquisition",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": 42.8,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "ArmC",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p6g_ladder_armC.json",
+      "source_sha256": "e89ea602b2e5f6c85f53ac20b0bf4631d2946d94df1f78798d6ccf93ba11de25",
+      "source_stage": "P6-G",
+      "wall_seconds": 43.48
+    },
+    {
+      "M_loc2_as_recorded_pooled": null,
+      "M_loc2_pooled_from_chains": {
+        "max": 0.31077099609375003,
+        "min": 0.28690234375,
+        "n_chains_used": 2,
+        "sem_over_chains": 0.011934326171875008,
+        "value": 0.298836669921875
+      },
+      "arm": "C",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": null,
+      "cell_path_in_file": "/rungs[1]/acquisition",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": 44.97,
+      "h": 0.078125,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 128,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "ArmC",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p6g_ladder_armC.json",
+      "source_sha256": "e89ea602b2e5f6c85f53ac20b0bf4631d2946d94df1f78798d6ccf93ba11de25",
+      "source_stage": "P6-G",
+      "wall_seconds": 45.55
+    },
+    {
+      "M_loc2_as_recorded_pooled": null,
+      "M_loc2_pooled_from_chains": {
+        "max": 0.3554765625,
+        "min": 0.293828125,
+        "n_chains_used": 2,
+        "sem_over_chains": 0.030824218749999993,
+        "value": 0.32465234374999996
+      },
+      "arm": "C",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": null,
+      "cell_path_in_file": "/rungs[2]/acquisition",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": 37.83,
+      "h": 0.3125,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 32,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "ArmC",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p6g_ladder_armC.json",
+      "source_sha256": "e89ea602b2e5f6c85f53ac20b0bf4631d2946d94df1f78798d6ccf93ba11de25",
+      "source_stage": "P6-G",
+      "wall_seconds": 38.32
+    },
+    {
+      "M_loc2_as_recorded_pooled": null,
+      "M_loc2_pooled_from_chains": {
+        "max": 0.3079384765625,
+        "min": 0.30563281249999996,
+        "n_chains_used": 2,
+        "sem_over_chains": 0.0011528320312500229,
+        "value": 0.30678564453125
+      },
+      "arm": "D",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": null,
+      "cell_path_in_file": "/rungs[0]/acquisition",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": true
+      },
+      "cpu_seconds": 55.3,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "SplitMergeSampler",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p6g_ladder_armD.json",
+      "source_sha256": "3ed8b51cd4c748b06dc7644d7a353790e437918ab9be0c7ce3878125765e610a",
+      "source_stage": "P6-G",
+      "wall_seconds": 56.0
+    },
+    {
+      "M_loc2_as_recorded_pooled": null,
+      "M_loc2_pooled_from_chains": {
+        "max": 0.30215380859374996,
+        "min": 0.283529296875,
+        "n_chains_used": 2,
+        "sem_over_chains": 0.00931225585937498,
+        "value": 0.29284155273437495
+      },
+      "arm": "D",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": null,
+      "cell_path_in_file": "/rungs[1]/acquisition",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": true
+      },
+      "cpu_seconds": 58.08,
+      "h": 0.078125,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 128,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "SplitMergeSampler",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p6g_ladder_armD.json",
+      "source_sha256": "3ed8b51cd4c748b06dc7644d7a353790e437918ab9be0c7ce3878125765e610a",
+      "source_stage": "P6-G",
+      "wall_seconds": 59.0
+    },
+    {
+      "M_loc2_as_recorded_pooled": null,
+      "M_loc2_pooled_from_chains": {
+        "max": 0.34045117187499996,
+        "min": 0.337115234375,
+        "n_chains_used": 2,
+        "sem_over_chains": 0.0016679687499999705,
+        "value": 0.338783203125
+      },
+      "arm": "D",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": null,
+      "cell_path_in_file": "/rungs[2]/acquisition",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": true
+      },
+      "cpu_seconds": 47.88,
+      "h": 0.3125,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 32,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "SplitMergeSampler",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p6g_ladder_armD.json",
+      "source_sha256": "3ed8b51cd4c748b06dc7644d7a353790e437918ab9be0c7ce3878125765e610a",
+      "source_stage": "P6-G",
+      "wall_seconds": 48.49
+    },
+    {
+      "M_loc2_as_recorded_pooled": null,
+      "M_loc2_pooled_from_chains": {
+        "max": 0.29917822265625,
+        "min": 0.29658740234375,
+        "n_chains_used": 2,
+        "sem_over_chains": 0.0012954101562500098,
+        "value": 0.2978828125
+      },
+      "arm": "E",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": null,
+      "cell_path_in_file": "$",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": true
+      },
+      "cpu_seconds": 224.38,
+      "h": 0.078125,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": 1,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 128,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "ArmE",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p6h_arm_e.json",
+      "source_sha256": "bdade9152de8117278e19cc068c3d251c61fe4740bc59e4adc6c92a3f936ab43",
+      "source_stage": "P6-H",
+      "wall_seconds": 259.78
+    },
+    {
+      "M_loc2_as_recorded_pooled": null,
+      "M_loc2_pooled_from_chains": {
+        "max": 0.3181240234375,
+        "min": 0.2976376953125,
+        "n_chains_used": 12,
+        "sem_over_chains": 0.0014788860237162397,
+        "value": 0.30675634765625004
+      },
+      "arm": "D",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x1_y6_ntau64_D",
+      "cell_path_in_file": "$",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": true
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": 19000
+      },
+      "n_chains": 12,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "SplitMergeSampler",
+      "seeds": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "source_file": "results/p6l1_x1_y6_ntau64_D.json",
+      "source_sha256": "6fd51da07cd3d09bf56aa8116184aa3edc3c69b47dc2cf01efcef4f2593f39f4",
+      "source_stage": "P6-L1",
+      "wall_seconds": null
+    },
+    {
+      "M_loc2_as_recorded_pooled": null,
+      "M_loc2_pooled_from_chains": {
+        "max": 0.3213134765625,
+        "min": 0.2934404296875,
+        "n_chains_used": 12,
+        "sem_over_chains": 0.0020523424664150498,
+        "value": 0.3054606119791667
+      },
+      "arm": "E",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x1_y6_ntau64_E",
+      "cell_path_in_file": "$",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": true
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": 19000
+      },
+      "n_chains": 12,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "ArmE",
+      "seeds": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "source_file": "results/p6l1_x1_y6_ntau64_E.json",
+      "source_sha256": "2eec763bf78763846d9f623ac3474060f517cb8ad3ae216803ea8ce41e1e6ba7",
+      "source_stage": "P6-L1",
+      "wall_seconds": null
+    },
+    {
+      "M_loc2_as_recorded_pooled": null,
+      "M_loc2_pooled_from_chains": {
+        "max": 0.30992643229166666,
+        "min": 0.2828522135416666,
+        "n_chains_used": 12,
+        "sem_over_chains": 0.0022894896795230776,
+        "value": 0.2989424370659722
+      },
+      "arm": "D",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x1_y6_ntau96_D",
+      "cell_path_in_file": "$",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": true
+      },
+      "cpu_seconds": null,
+      "h": 0.10416666666666667,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": 19000
+      },
+      "n_chains": 12,
+      "n_tau": 96,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "SplitMergeSampler",
+      "seeds": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "source_file": "results/p6l1_x1_y6_ntau96_D.json",
+      "source_sha256": "2be4307b800bfbcdef1eb40d9fc427bb9b74189b52643ba9f75ce886662bc8b3",
+      "source_stage": "P6-L1",
+      "wall_seconds": null
+    },
+    {
+      "M_loc2_as_recorded_pooled": null,
+      "M_loc2_pooled_from_chains": {
+        "max": 0.32453124999999994,
+        "min": 0.28041796875,
+        "n_chains_used": 12,
+        "sem_over_chains": 0.0034150105508377695,
+        "value": 0.2974416775173611
+      },
+      "arm": "E",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x1_y6_ntau96_E",
+      "cell_path_in_file": "$",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": true
+      },
+      "cpu_seconds": null,
+      "h": 0.10416666666666667,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": 19000
+      },
+      "n_chains": 12,
+      "n_tau": 96,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "ArmE",
+      "seeds": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "source_file": "results/p6l1_x1_y6_ntau96_E.json",
+      "source_sha256": "9b4fe58374480f9c6f57db983bf6bc803551562b34d04bec37451bf587766329",
+      "source_stage": "P6-L1",
+      "wall_seconds": null
+    },
+    {
+      "M_loc2_as_recorded_pooled": null,
+      "M_loc2_pooled_from_chains": {
+        "max": 0.3084765625,
+        "min": 0.283529296875,
+        "n_chains_used": 12,
+        "sem_over_chains": 0.002286191909117926,
+        "value": 0.29534456380208335
+      },
+      "arm": "D",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x1_y6_ntau128_D",
+      "cell_path_in_file": "$",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": true
+      },
+      "cpu_seconds": null,
+      "h": 0.078125,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": 19000
+      },
+      "n_chains": 12,
+      "n_tau": 128,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "SplitMergeSampler",
+      "seeds": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "source_file": "results/p6l1_x1_y6_ntau128_D.json",
+      "source_sha256": "b0ffe1f76e35e479bcdb3334880544dd56473a552055cdb570d9f4a2dafabfcf",
+      "source_stage": "P6-L1",
+      "wall_seconds": null
+    },
+    {
+      "M_loc2_as_recorded_pooled": null,
+      "M_loc2_pooled_from_chains": {
+        "max": 0.30848779296875,
+        "min": 0.28893896484375003,
+        "n_chains_used": 12,
+        "sem_over_chains": 0.0015503186465076855,
+        "value": 0.2978799641927083
+      },
+      "arm": "E",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x1_y6_ntau128_E",
+      "cell_path_in_file": "$",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": true
+      },
+      "cpu_seconds": null,
+      "h": 0.078125,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": 19000
+      },
+      "n_chains": 12,
+      "n_tau": 128,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "ArmE",
+      "seeds": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "source_file": "results/p6l1_x1_y6_ntau128_E.json",
+      "source_sha256": "5ce2bb7868bb906e20c67c566dd5eeab245e1dda440bb4d9343d812facdb5177",
+      "source_stage": "P6-L1",
+      "wall_seconds": null
+    },
+    {
+      "M_loc2_as_recorded_pooled": null,
+      "M_loc2_pooled_from_chains": {
+        "max": 0.30870556640625,
+        "min": 0.28899072265625,
+        "n_chains_used": 12,
+        "sem_over_chains": 0.001609389171031048,
+        "value": 0.29613517252604166
+      },
+      "arm": "D",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x0_y6_ntau128_D",
+      "cell_path_in_file": "$",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": true
+      },
+      "cpu_seconds": null,
+      "h": 0.078125,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -0.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": 19000
+      },
+      "n_chains": 12,
+      "n_tau": 128,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 0.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "SplitMergeSampler",
+      "seeds": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "source_file": "results/p6m_x0_y6_ntau128_D.json",
+      "source_sha256": "c566ebb630ebd86aa86608b8228fced724d1291489c86e00d102f672a8065bc7",
+      "source_stage": "P6-M",
+      "wall_seconds": null
+    },
+    {
+      "M_loc2_as_recorded_pooled": null,
+      "M_loc2_pooled_from_chains": {
+        "max": 0.31297558593749997,
+        "min": 0.28701220703125,
+        "n_chains_used": 12,
+        "sem_over_chains": 0.0024007263659870477,
+        "value": 0.297738525390625
+      },
+      "arm": "E",
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x0_y6_ntau128_E",
+      "cell_path_in_file": "$",
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": true
+      },
+      "cpu_seconds": null,
+      "h": 0.078125,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -0.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": 19000
+      },
+      "n_chains": 12,
+      "n_tau": 128,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 0.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "ArmE",
+      "seeds": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "source_file": "results/p6m_x0_y6_ntau128_E.json",
+      "source_sha256": "a81f590f5e2ae49ba30c366dd6ebc8a493363a5ee02766bb57fb4a753c76c5d0",
+      "source_stage": "P6-M",
+      "wall_seconds": null
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.002999331259409211,
+        "error": 0.002897356495604367,
+        "n_eff": 14047.204914802789,
+        "n_samples": 32000,
+        "status": "OK",
+        "tau_int": 1.1390166297879927,
+        "value": 0.49947021484375
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.000000,y=1.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 1.0,
+        "beta": 10.0,
+        "eps_d": -0.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.0,
+        "Y_nominal": 1.0,
+        "x_P5": 0.0,
+        "y_P5": 1.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 159.32
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.0040255528486120695,
+        "error": 0.0043585086428714415,
+        "n_eff": 8881.505686817034,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 1.8014963412959433,
+        "value": 0.42804150390625
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.000000,y=2.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 2.0,
+        "beta": 10.0,
+        "eps_d": -0.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.0,
+        "Y_nominal": 0.5,
+        "x_P5": 0.0,
+        "y_P5": 2.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 167.66
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.004536871335205978,
+        "error": 0.004988240601101761,
+        "n_eff": 6621.187732952842,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 2.4164848733060316,
+        "value": 0.37077880859375
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.000000,y=3.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 3.0,
+        "beta": 10.0,
+        "eps_d": -0.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.0,
+        "Y_nominal": 0.3333333333333333,
+        "x_P5": 0.0,
+        "y_P5": 3.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 167.36
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.005191915910536735,
+        "error": 0.004852104902946251,
+        "n_eff": 4233.178175831078,
+        "n_samples": 32000,
+        "status": "OK",
+        "tau_int": 3.779666089027496,
+        "value": 0.349046875
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.000000,y=4.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 4.0,
+        "beta": 10.0,
+        "eps_d": -0.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.0,
+        "Y_nominal": 0.25,
+        "x_P5": 0.0,
+        "y_P5": 4.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 161.77
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.005692926104477684,
+        "error": 0.00634926920455478,
+        "n_eff": 2692.6095219557587,
+        "n_samples": 32000,
+        "status": "OK",
+        "tau_int": 5.942190974790325,
+        "value": 0.30683349609375
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.000000,y=6.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -0.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 0.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 162.91
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.004866942024272441,
+        "error": 0.006244856192522435,
+        "n_eff": 5112.25247352297,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 3.129735881172949,
+        "value": 0.71476904296875
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.250000,y=1.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 1.0,
+        "beta": 10.0,
+        "eps_d": -0.25,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.25,
+        "Y_nominal": 1.0,
+        "x_P5": 0.25,
+        "y_P5": 1.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 154.24
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.004533657902366454,
+        "error": 0.006529039161536464,
+        "n_eff": 1360.4073850297732,
+        "n_samples": 32000,
+        "status": "OK",
+        "tau_int": 11.761182845717816,
+        "value": 0.79798095703125
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.250000,y=2.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 2.0,
+        "beta": 10.0,
+        "eps_d": -0.5,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.25,
+        "Y_nominal": 0.5,
+        "x_P5": 0.25,
+        "y_P5": 2.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 165.19
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.004322445800090001,
+        "error": 0.00545401598111641,
+        "n_eff": 381.4995200384175,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 41.93976442850775,
+        "value": 0.83845166015625
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.250000,y=3.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 3.0,
+        "beta": 10.0,
+        "eps_d": -0.75,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.25,
+        "Y_nominal": 0.3333333333333333,
+        "x_P5": 0.25,
+        "y_P5": 3.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 160.13
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.003663185138428457,
+        "error": 0.005217699879213779,
+        "n_eff": 184.46609322572775,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 86.73680740026893,
+        "value": 0.8691201171875
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.250000,y=4.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 4.0,
+        "beta": 10.0,
+        "eps_d": -1.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.25,
+        "Y_nominal": 0.25,
+        "x_P5": 0.25,
+        "y_P5": 4.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 156.61
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.003391392059231851,
+        "error": 0.004874921975564464,
+        "n_eff": 104.69771854023595,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 152.82090405676897,
+        "value": 0.89090576171875
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.250000,y=6.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -1.5,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.25,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 0.25,
+        "y_P5": 6.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 147.25
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.004507904152464412,
+        "error": 0.0051125309516661605,
+        "n_eff": 1436.6344401616666,
+        "n_samples": 32000,
+        "status": "OK",
+        "tau_int": 11.137140773403356,
+        "value": 0.77447900390625
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.500000,y=1.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 1.0,
+        "beta": 10.0,
+        "eps_d": -0.5,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.5,
+        "Y_nominal": 1.0,
+        "x_P5": 0.5,
+        "y_P5": 1.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 164.86
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.003482890113570055,
+        "error": 0.004571973841049127,
+        "n_eff": 355.9218492953905,
+        "n_samples": 32000,
+        "status": "OK",
+        "tau_int": 44.953688658549055,
+        "value": 0.82661181640625
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.500000,y=2.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 2.0,
+        "beta": 10.0,
+        "eps_d": -1.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.5,
+        "Y_nominal": 0.5,
+        "x_P5": 0.5,
+        "y_P5": 2.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 164.93
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.003082226889926521,
+        "error": 0.0042103361718292395,
+        "n_eff": 288.5130136348904,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 55.45677055748965,
+        "value": 0.86160546875
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.500000,y=3.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 3.0,
+        "beta": 10.0,
+        "eps_d": -1.5,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.5,
+        "Y_nominal": 0.3333333333333333,
+        "x_P5": 0.5,
+        "y_P5": 3.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 161.89
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.0029753037881327673,
+        "error": 0.0036259361433130044,
+        "n_eff": 189.2767671856786,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 84.53229753392904,
+        "value": 0.8708798828125
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.500000,y=4.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 4.0,
+        "beta": 10.0,
+        "eps_d": -2.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.5,
+        "Y_nominal": 0.25,
+        "x_P5": 0.5,
+        "y_P5": 4.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 157.15
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.002943632543543326,
+        "error": 0.003987353109114693,
+        "n_eff": 159.74904724537012,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 100.15709186311729,
+        "value": 0.8939306640625
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.500000,y=6.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -3.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.5,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 0.5,
+        "y_P5": 6.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 156.16
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.004623510763248699,
+        "error": 0.0054232926295185195,
+        "n_eff": 6036.754124350048,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 2.650430955182004,
+        "value": 0.7095849609375
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.750000,y=1.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 1.0,
+        "beta": 10.0,
+        "eps_d": -0.75,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.75,
+        "Y_nominal": 1.0,
+        "x_P5": 0.75,
+        "y_P5": 1.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 164.31
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.004654856887387419,
+        "error": 0.006171992194362564,
+        "n_eff": 1045.3236182183273,
+        "n_samples": 32000,
+        "status": "OK",
+        "tau_int": 15.306264702284976,
+        "value": 0.80953125
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.750000,y=2.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 2.0,
+        "beta": 10.0,
+        "eps_d": -1.5,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.75,
+        "Y_nominal": 0.5,
+        "x_P5": 0.75,
+        "y_P5": 2.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 158.77
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.004101782324740867,
+        "error": 0.005398106285574309,
+        "n_eff": 427.12309666085713,
+        "n_samples": 32000,
+        "status": "OK",
+        "tau_int": 37.45992695099855,
+        "value": 0.84389453125
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.750000,y=3.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 3.0,
+        "beta": 10.0,
+        "eps_d": -2.25,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.75,
+        "Y_nominal": 0.3333333333333333,
+        "x_P5": 0.75,
+        "y_P5": 3.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 161.43
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.003381451382155017,
+        "error": 0.003836141101838943,
+        "n_eff": 389.175237216469,
+        "n_samples": 32000,
+        "status": "OK",
+        "tau_int": 41.11258494871913,
+        "value": 0.85921826171875
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.750000,y=4.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 4.0,
+        "beta": 10.0,
+        "eps_d": -3.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.75,
+        "Y_nominal": 0.25,
+        "x_P5": 0.75,
+        "y_P5": 4.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 156.82
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.0031974382331557078,
+        "error": 0.004486841336277711,
+        "n_eff": 141.69850574362565,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 112.91579904835916,
+        "value": 0.89110400390625
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=0.750000,y=6.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -4.5,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -0.75,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 0.75,
+        "y_P5": 6.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 146.4
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.00316519969404198,
+        "error": 0.004075352389259882,
+        "n_eff": 14419.926521209998,
+        "n_samples": 32000,
+        "status": "OK",
+        "tau_int": 1.1095756955811045,
+        "value": 0.4963779296875
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=1.000000,y=1.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 1.0,
+        "beta": 10.0,
+        "eps_d": -1.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 1.0,
+        "x_P5": 1.0,
+        "y_P5": 1.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 166.91
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.005542508207439394,
+        "error": 0.007887799940855922,
+        "n_eff": 8975.597598137516,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 1.7826111102975566,
+        "value": 0.430525390625
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=1.000000,y=2.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 2.0,
+        "beta": 10.0,
+        "eps_d": -2.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.5,
+        "x_P5": 1.0,
+        "y_P5": 2.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 159.07
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.00653207496111467,
+        "error": 0.009423681084520075,
+        "n_eff": 6007.002443741851,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 2.6635580973783264,
+        "value": 0.3950966796875
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=1.000000,y=3.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 3.0,
+        "beta": 10.0,
+        "eps_d": -3.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.3333333333333333,
+        "x_P5": 1.0,
+        "y_P5": 3.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 151.3
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.005836940685253234,
+        "error": 0.007955486897726058,
+        "n_eff": 3228.2938686678017,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 4.956178294450813,
+        "value": 0.34494580078125
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=1.000000,y=4.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 4.0,
+        "beta": 10.0,
+        "eps_d": -4.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.25,
+        "x_P5": 1.0,
+        "y_P5": 4.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 164.52
+    },
+    {
+      "M_loc2_as_recorded_pooled": {
+        "binning_error": 0.010263662184603596,
+        "error": 0.016262484765190505,
+        "n_eff": 897.4513034498744,
+        "n_samples": 32000,
+        "status": "OK",
+        "tau_int": 17.82826537606522,
+        "value": 0.357087890625
+      },
+      "M_loc2_pooled_from_chains": null,
+      "arm": null,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "cell": "x=1.000000,y=6.000000",
+      "cell_path_in_file": null,
+      "compatibility": {
+        "bath_matches_reference": true,
+        "hamiltonian_differences": null,
+        "hamiltonian_matches_reference": true,
+        "poolable_with_pilot": true,
+        "sampler_has_m4_split_merge": false
+      },
+      "cpu_seconds": null,
+      "h": 0.15625,
+      "hamiltonian": {
+        "D": 10.0,
+        "U": 6.0,
+        "beta": 10.0,
+        "eps_d": -6.0,
+        "gamma": 1.0,
+        "n_bath": 4
+      },
+      "m1_repeats": null,
+      "measurement_count": {
+        "measure_every": 1,
+        "n_meas_per_chain": 16000,
+        "n_therm": 3000,
+        "sweeps_per_chain": null
+      },
+      "n_chains": 2,
+      "n_tau": 64,
+      "per_chain_status": null,
+      "point": {
+        "X": -1.0,
+        "Y_nominal": 0.16666666666666666,
+        "x_P5": 1.0,
+        "y_P5": 6.0
+      },
+      "sampler_class": "Sampler (base; inferred from src/phase_scan.py:320 -- not recorded)",
+      "seeds": [
+        101,
+        102
+      ],
+      "source_file": "results/p5_coarse.jsonl",
+      "source_stage": "P5",
+      "wall_seconds": 164.18
+    }
+  ],
+  "generated_utc": "2026-10-13T08:08:35.578504+00:00",
+  "p5_per_point_status": {
+    "x=0.000000,y=1.000000": {
+      "D_occ": "INSUFFICIENT",
+      "M_loc^2": "OK",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "INSUFFICIENT",
+      "n_up": "INSUFFICIENT",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.000000,y=2.000000": {
+      "D_occ": "OK",
+      "M_loc^2": "INSUFFICIENT",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "INSUFFICIENT",
+      "n_up": "INSUFFICIENT",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.000000,y=3.000000": {
+      "D_occ": "OK",
+      "M_loc^2": "INSUFFICIENT",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "OK",
+      "n_up": "OK",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.000000,y=4.000000": {
+      "D_occ": "OK",
+      "M_loc^2": "OK",
+      "chi_loc": "OK",
+      "n_dn": "OK",
+      "n_up": "OK",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.000000,y=6.000000": {
+      "D_occ": "OK",
+      "M_loc^2": "OK",
+      "chi_loc": "OK",
+      "n_dn": "OK",
+      "n_up": "OK",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.250000,y=1.000000": {
+      "D_occ": "INSUFFICIENT",
+      "M_loc^2": "INSUFFICIENT",
+      "chi_loc": "OK",
+      "n_dn": "INSUFFICIENT",
+      "n_up": "INSUFFICIENT",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.250000,y=2.000000": {
+      "D_occ": "OK",
+      "M_loc^2": "OK",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "INSUFFICIENT",
+      "n_up": "INSUFFICIENT",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.250000,y=3.000000": {
+      "D_occ": "OK",
+      "M_loc^2": "INSUFFICIENT",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "INSUFFICIENT",
+      "n_up": "INSUFFICIENT",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.250000,y=4.000000": {
+      "D_occ": "OK",
+      "M_loc^2": "INSUFFICIENT",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "OK",
+      "n_up": "OK",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.250000,y=6.000000": {
+      "D_occ": "OK",
+      "M_loc^2": "INSUFFICIENT",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "INSUFFICIENT",
+      "n_up": "OK",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.500000,y=1.000000": {
+      "D_occ": "INSUFFICIENT",
+      "M_loc^2": "OK",
+      "chi_loc": "OK",
+      "n_dn": "OK",
+      "n_up": "OK",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.500000,y=2.000000": {
+      "D_occ": "OK",
+      "M_loc^2": "OK",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "OK",
+      "n_up": "OK",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.500000,y=3.000000": {
+      "D_occ": "OK",
+      "M_loc^2": "INSUFFICIENT",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "OK",
+      "n_up": "OK",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.500000,y=4.000000": {
+      "D_occ": "OK",
+      "M_loc^2": "INSUFFICIENT",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "OK",
+      "n_up": "OK",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.500000,y=6.000000": {
+      "D_occ": "INSUFFICIENT",
+      "M_loc^2": "INSUFFICIENT",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "OK",
+      "n_up": "OK",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.750000,y=1.000000": {
+      "D_occ": "INSUFFICIENT",
+      "M_loc^2": "INSUFFICIENT",
+      "chi_loc": "OK",
+      "n_dn": "INSUFFICIENT",
+      "n_up": "INSUFFICIENT",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.750000,y=2.000000": {
+      "D_occ": "INSUFFICIENT",
+      "M_loc^2": "OK",
+      "chi_loc": "OK",
+      "n_dn": "INSUFFICIENT",
+      "n_up": "INSUFFICIENT",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.750000,y=3.000000": {
+      "D_occ": "OK",
+      "M_loc^2": "OK",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "INSUFFICIENT",
+      "n_up": "INSUFFICIENT",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.750000,y=4.000000": {
+      "D_occ": "OK",
+      "M_loc^2": "OK",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "OK",
+      "n_up": "OK",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=0.750000,y=6.000000": {
+      "D_occ": "OK",
+      "M_loc^2": "INSUFFICIENT",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "INSUFFICIENT",
+      "n_up": "INSUFFICIENT",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=1.000000,y=1.000000": {
+      "D_occ": "OK",
+      "M_loc^2": "OK",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "INSUFFICIENT",
+      "n_up": "INSUFFICIENT",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=1.000000,y=2.000000": {
+      "D_occ": "INSUFFICIENT",
+      "M_loc^2": "INSUFFICIENT",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "INSUFFICIENT",
+      "n_up": "INSUFFICIENT",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=1.000000,y=3.000000": {
+      "D_occ": "INSUFFICIENT",
+      "M_loc^2": "INSUFFICIENT",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "INSUFFICIENT",
+      "n_up": "INSUFFICIENT",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=1.000000,y=4.000000": {
+      "D_occ": "INSUFFICIENT",
+      "M_loc^2": "INSUFFICIENT",
+      "chi_loc": "OK",
+      "n_dn": "INSUFFICIENT",
+      "n_up": "INSUFFICIENT",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    },
+    "x=1.000000,y=6.000000": {
+      "D_occ": "OK",
+      "M_loc^2": "OK",
+      "chi_loc": "INSUFFICIENT",
+      "n_dn": "INSUFFICIENT",
+      "n_up": "INSUFFICIENT",
+      "order_dn": "INSUFFICIENT",
+      "order_up": "INSUFFICIENT"
+    }
+  },
+  "p5_statistical_caveat": "P5's own report states 23 of 25 points carry an INSUFFICIENT flag and that the error bars are not converged; these are not production-quality measurements (P7-A section 4).",
+  "reference": {
+    "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+    "hamiltonian": {
+      "D": 10.0,
+      "beta": 10.0,
+      "gamma": 1.0,
+      "n_bath": 4
+    },
+    "note": "poolable_with_pilot requires the same Hamiltonian tuple AND the same bath string AND beta.  n_tau is a rung, not a Hamiltonian."
+  },
+  "scope": "section 4 point registry.  Read-only: no sampling, no file in the accepted record is modified.",
+  "sources": {
+    "results/p5_coarse.jsonl": {
+      "n_cells_found": 25,
+      "present": true,
+      "sha256": "01f747ae4f665c5290fafc19db9ce3685d1d0bd8fe6a0059f24dd4b149f133d5",
+      "stage": "P5"
+    },
+    "results/p6_e1_x0.25_y6.json": {
+      "n_cells_found": 1,
+      "present": true,
+      "sha256": "d0cc33016bceb5788c160707d084ac270576bd9a23e58fbf2937e5b7348eca29",
+      "stage": "P6-C/E1"
+    },
+    "results/p6_e1_x0.5_y6.json": {
+      "n_cells_found": 1,
+      "present": true,
+      "sha256": "178f490e36b7025168e89fff42d1b97003afe33a3613d829ab5a80937e869e40",
+      "stage": "P6-C/E1"
+    },
+    "results/p6_e1_x0_y1.json": {
+      "n_cells_found": 1,
+      "present": true,
+      "sha256": "cddbb2f7e5b8f599b704f53ed4bb835fca7b64373bd196403a541722fc7ea7b1",
+      "stage": "P6-C/E1"
+    },
+    "results/p6_e1_x1_y3.json": {
+      "n_cells_found": 1,
+      "present": true,
+      "sha256": "95caf7e4a437b552cfd19744b39085221b2055fedb4efd216b8c478ff829e4d8",
+      "stage": "P6-C/E1"
+    },
+    "results/p6_e1_x1_y6.json": {
+      "n_cells_found": 1,
+      "present": true,
+      "sha256": "26fe9b0dc7ea888feea28357c7a7baf0c012c9afaf435b4092996ad933010e2d",
+      "stage": "P6-C/E1"
+    },
+    "results/p6_e2_armB_x1_y6.json": {
+      "n_cells_found": 1,
+      "present": true,
+      "sha256": "9735c866bb6328ad64609e9c76529fbfc5f0ad79a9d0f28a6a3972c5740c0965",
+      "stage": "P6-C/E2"
+    },
+    "results/p6_e2_armC_x1_y6.json": {
+      "n_cells_found": 1,
+      "present": true,
+      "sha256": "1c0e8abfa155b30524d2e0afc3aef94090d04b435706206f9eed37395a027de4",
+      "stage": "P6-C/E2"
+    },
+    "results/p6_e2_armD_x1_y6.json": {
+      "n_cells_found": 1,
+      "present": true,
+      "sha256": "5788858c9558bb681fc758dd4ce39e0376de3b361efb7435ce7c719ef3d9a744",
+      "stage": "P6-C/E2F"
+    },
+    "results/p6g_ladder_armC.json": {
+      "n_cells_found": 3,
+      "present": true,
+      "sha256": "e89ea602b2e5f6c85f53ac20b0bf4631d2946d94df1f78798d6ccf93ba11de25",
+      "stage": "P6-G"
+    },
+    "results/p6g_ladder_armD.json": {
+      "n_cells_found": 3,
+      "present": true,
+      "sha256": "3ed8b51cd4c748b06dc7644d7a353790e437918ab9be0c7ce3878125765e610a",
+      "stage": "P6-G"
+    },
+    "results/p6h_arm_e.json": {
+      "n_cells_found": 1,
+      "present": true,
+      "sha256": "bdade9152de8117278e19cc068c3d251c61fe4740bc59e4adc6c92a3f936ab43",
+      "stage": "P6-H"
+    },
+    "results/p6l1_x1_y6_ntau128_D.json": {
+      "n_cells_found": 1,
+      "present": true,
+      "sha256": "b0ffe1f76e35e479bcdb3334880544dd56473a552055cdb570d9f4a2dafabfcf",
+      "stage": "P6-L1"
+    },
+    "results/p6l1_x1_y6_ntau128_E.json": {
+      "n_cells_found": 1,
+      "present": true,
+      "sha256": "5ce2bb7868bb906e20c67c566dd5eeab245e1dda440bb4d9343d812facdb5177",
+      "stage": "P6-L1"
+    },
+    "results/p6l1_x1_y6_ntau64_D.json": {
+      "n_cells_found": 1,
+      "present": true,
+      "sha256": "6fd51da07cd3d09bf56aa8116184aa3edc3c69b47dc2cf01efcef4f2593f39f4",
+      "stage": "P6-L1"
+    },
+    "results/p6l1_x1_y6_ntau64_E.json": {
+      "n_cells_found": 1,
+      "present": true,
+      "sha256": "2eec763bf78763846d9f623ac3474060f517cb8ad3ae216803ea8ce41e1e6ba7",
+      "stage": "P6-L1"
+    },
+    "results/p6l1_x1_y6_ntau96_D.json": {
+      "n_cells_found": 1,
+      "present": true,
+      "sha256": "2be4307b800bfbcdef1eb40d9fc427bb9b74189b52643ba9f75ce886662bc8b3",
+      "stage": "P6-L1"
+    },
+    "results/p6l1_x1_y6_ntau96_E.json": {
+      "n_cells_found": 1,
+      "present": true,
+      "sha256": "9b4fe58374480f9c6f57db983bf6bc803551562b34d04bec37451bf587766329",
+      "stage": "P6-L1"
+    },
+    "results/p6m_x0_y6_ntau128_D.json": {
+      "n_cells_found": 1,
+      "present": true,
+      "sha256": "c566ebb630ebd86aa86608b8228fced724d1291489c86e00d102f672a8065bc7",
+      "stage": "P6-M"
+    },
+    "results/p6m_x0_y6_ntau128_E.json": {
+      "n_cells_found": 1,
+      "present": true,
+      "sha256": "a81f590f5e2ae49ba30c366dd6ebc8a493363a5ee02766bb57fb4a753c76c5d0",
+      "stage": "P6-M"
+    }
+  },
+  "stage": "P7-A",
+  "summary": {
+    "X_values_ever_sampled": [
+      -1.0,
+      -0.75,
+      -0.5,
+      -0.25,
+      -0.0
+    ],
+    "n_by_point": {
+      "x0.25_y1": 1,
+      "x0.25_y2": 1,
+      "x0.25_y3": 1,
+      "x0.25_y4": 1,
+      "x0.25_y6": 2,
+      "x0.5_y1": 1,
+      "x0.5_y2": 1,
+      "x0.5_y3": 1,
+      "x0.5_y4": 1,
+      "x0.5_y6": 2,
+      "x0.75_y1": 1,
+      "x0.75_y2": 1,
+      "x0.75_y3": 1,
+      "x0.75_y4": 1,
+      "x0.75_y6": 1,
+      "x0_y1": 2,
+      "x0_y2": 1,
+      "x0_y3": 1,
+      "x0_y4": 1,
+      "x0_y6": 3,
+      "x1_y1": 1,
+      "x1_y2": 1,
+      "x1_y3": 2,
+      "x1_y4": 1,
+      "x1_y6": 18
+    },
+    "n_by_stage": {
+      "P5": 25,
+      "P6-C/E1": 5,
+      "P6-C/E2": 2,
+      "P6-C/E2F": 1,
+      "P6-G": 6,
+      "P6-H": 1,
+      "P6-L1": 6,
+      "P6-M": 2
+    },
+    "n_entries": 48,
+    "n_production_grade_cells": 8,
+    "reference_bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+    "reference_hamiltonian": {
+      "D": 10.0,
+      "beta": 10.0,
+      "gamma": 1.0,
+      "n_bath": 4
+    }
+  },
+  "tool": "tools/p7a_registry.py"
+}

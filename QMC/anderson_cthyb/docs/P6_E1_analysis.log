@@ -1,0 +1,104 @@
+==============================================================================
+P6-C / E1 -- A1: deterministic reproducibility
+  comparison target : results/p5_coarse.jsonl (25 stored points)
+  predeclared rule  : |a - b| <= 1e-12 * max(|a|, |b|), every shared field
+==============================================================================
+  x=0.000000,y=1.000000
+    fields compared          : 188
+    bitwise identical        : 163
+    violations at 1e-12  : 0
+    max |rel|                : 0.000e+00   at <none>
+  x=1.000000,y=3.000000
+    fields compared          : 186
+    bitwise identical        : 161
+    violations at 1e-12  : 0
+    max |rel|                : 0.000e+00   at <none>
+  x=0.250000,y=6.000000
+    fields compared          : 181
+    bitwise identical        : 156
+    violations at 1e-12  : 0
+    max |rel|                : 0.000e+00   at <none>
+  x=0.500000,y=6.000000
+    fields compared          : 185
+    bitwise identical        : 160
+    violations at 1e-12  : 0
+    max |rel|                : 0.000e+00   at <none>
+  x=1.000000,y=6.000000
+    fields compared          : 183
+    bitwise identical        : 158
+    violations at 1e-12  : 0
+    max |rel|                : 0.000e+00   at <none>
+
+  A1 VERDICT: PASS  (923 fields, 798 bitwise identical, 0 violations)
+
+==============================================================================
+P6-C / E1 -- A2: chain discrepancy, measured against the P6-B inference
+==============================================================================
+  x=0.000000,y=1.000000    up  m0=3.716125+-0.1943  m1=3.676687+-0.2202  gap=-0.039438 (-1.1% sym, -1.1% of m0)  2(V-h)=-0.039438  audit=-0.039438  gap/sigma=-0.1  hist==chain0:True
+  x=0.000000,y=1.000000    dn  m0=3.597250+-0.1643  m1=3.497813+-0.1623  gap=-0.099437 (-2.8% sym, -2.8% of m0)  2(V-h)=-0.099437  audit=-0.099437  gap/sigma=-0.4  hist==chain0:True
+  x=1.000000,y=3.000000    up  m0=3.394437+-0.3135  m1=2.477000+-0.2515  gap=-0.917438 (-31.3% sym, -27.0% of m0)  2(V-h)=-0.917438  audit=-0.917438  gap/sigma=-2.3  hist==chain0:True
+  x=1.000000,y=3.000000    dn  m0=4.053000+-0.2783  m1=2.714000+-0.2540  gap=-1.339000 (-39.6% sym, -33.0% of m0)  2(V-h)=-1.339000  audit=-1.339000  gap/sigma=-3.6  hist==chain0:True
+  x=0.250000,y=6.000000    up  m0=3.024375+-0.2582  m1=2.600625+-0.1884  gap=-0.423750 (-15.1% sym, -14.0% of m0)  2(V-h)=-0.423750  audit=-0.423750  gap/sigma=-1.3  hist==chain0:True
+  x=0.250000,y=6.000000    dn  m0=1.906000+-0.1229  m1=2.294250+-0.1752  gap=+0.388250 (+18.5% sym, +20.4% of m0)  2(V-h)=+0.388250  audit=+0.388250  gap/sigma=+1.8  hist==chain0:True
+  x=0.500000,y=6.000000    up  m0=2.792562+-0.2045  m1=2.197625+-0.1494  gap=-0.594937 (-23.8% sym, -21.3% of m0)  2(V-h)=-0.594937  audit=-0.594937  gap/sigma=-2.3  hist==chain0:True
+  x=0.500000,y=6.000000    dn  m0=2.686375+-0.1570  m1=2.745000+-0.1976  gap=+0.058625 (+2.2% sym, +2.2% of m0)  2(V-h)=+0.058625  audit=+0.058625  gap/sigma=+0.2  hist==chain0:True
+  x=1.000000,y=6.000000    up  m0=3.970937+-0.2609  m1=4.416188+-0.2812  gap=+0.445250 (+10.6% sym, +11.2% of m0)  2(V-h)=+0.445250  audit=+0.445250  gap/sigma=+1.2  hist==chain0:True
+  x=1.000000,y=6.000000    dn  m0=1.311813+-0.1482  m1=2.599250+-0.3027  gap=+1.287438 (+65.8% sym, +98.1% of m0)  2(V-h)=+1.287437  audit=+1.287437  gap/sigma=+3.8  hist==chain0:True
+
+  A2 VERDICT: PASS  (measured gap == the inferred 2(V-h) at all 10 pairs, and the stored histogram is chain 0's in every case)
+
+==============================================================================
+P6-C / E1 -- A3: statistical reconstruction
+==============================================================================
+  rows (5 points x 8 observables)      : 40
+  stored error < binning_error         : 3
+  window branch fired                  : 1
+  estimator-disagreement branch fired  : 28
+  flagged INSUFFICIENT                 : 28
+  error == max(err_tau, err_bin) holds : 5/40
+  largest window / N                   : 0.1294 (limit 0.10)
+
+  per-chain correlation times and the mixing counters they track:
+    x=0.000000,y=1.000000    chain0 seed=101  tau(order_up)=   165.5  tau(order_dn)=   112.7  tau(n_up)=    1.4  tau(chi_loc)=    2.2  insert_remove=0.0687
+    x=0.000000,y=1.000000    chain1 seed=102  tau(order_up)=   227.8  tau(order_dn)=   100.4  tau(n_up)=    1.6  tau(chi_loc)=    1.9  insert_remove=0.0626
+    x=1.000000,y=3.000000    chain0 seed=101  tau(order_up)=   926.1  tau(order_dn)=   525.0  tau(n_up)=  110.6  tau(chi_loc)=   22.3  insert_remove=0.0087
+    x=1.000000,y=3.000000    chain1 seed=102  tau(order_up)=   495.3  tau(order_dn)=   507.7  tau(n_up)=  100.9  tau(chi_loc)=    3.8  insert_remove=0.0158
+    x=0.250000,y=6.000000    chain0 seed=101  tau(order_up)=   292.8  tau(order_dn)=   109.8  tau(n_up)=   32.8  tau(chi_loc)=  225.9  insert_remove=0.0238
+    x=0.250000,y=6.000000    chain1 seed=102  tau(order_up)=   168.1  tau(order_dn)=   221.0  tau(n_up)=   30.0  tau(chi_loc)=  136.5  insert_remove=0.0267
+    x=0.500000,y=6.000000    chain0 seed=101  tau(order_up)=   157.3  tau(order_dn)=   146.3  tau(n_up)=    1.0  tau(chi_loc)=  100.9  insert_remove=0.0363
+    x=0.500000,y=6.000000    chain1 seed=102  tau(order_up)=   183.7  tau(order_dn)=   168.5  tau(n_up)=    1.0  tau(chi_loc)=  134.2  insert_remove=0.0339
+    x=1.000000,y=6.000000    chain0 seed=101  tau(order_up)=   375.2  tau(order_dn)=   812.1  tau(n_up)=   45.5  tau(chi_loc)=   33.3  insert_remove=0.0233
+    x=1.000000,y=6.000000    chain1 seed=102  tau(order_up)=   940.1  tau(order_dn)=  1567.4  tau(n_up)=  304.6  tau(chi_loc)=  423.0  insert_remove=0.0137
+
+  is the blocking 'plateau' a plateau?  (sigma at the top of the ladder)
+    rows: 35; sigma(512) > sigma(256): 33; plateau_span == 0: 34
+    ratio sigma(512)/sigma(256) ranges 0.897..1.389
+    x=0.000000,y=1.000000    n_up      tau_int=     1.5 window=     9  sigma: 128=0.00464 256=0.00540 512=0.00578  r2=1.071  plateau=[256,256] (INSUFFICIENT)
+    x=0.000000,y=1.000000    order_up  tau_int=   197.9 window=  1003  sigma: 128=0.09551 256=0.12147 512=0.14424  r2=1.187  plateau=[256,256] (INSUFFICIENT)
+    x=0.000000,y=1.000000    order_dn  tau_int=   108.1 window=   370  sigma: 128=0.08411 256=0.10468 512=0.12431  r2=1.187  plateau=[256,256] (INSUFFICIENT)
+    x=1.000000,y=3.000000    n_up      tau_int=   111.1 window=   667  sigma: 128=0.00869 256=0.01164 512=0.01559  r2=1.339  plateau=[256,256] (INSUFFICIENT)
+    x=1.000000,y=3.000000    order_up  tau_int=   768.0 window=  2067  sigma: 128=0.11220 256=0.15456 512=0.21054  r2=1.362  plateau=[256,256] (INSUFFICIENT)
+    x=1.000000,y=3.000000    order_dn  tau_int=   661.3 window=  1944  sigma: 128=0.11179 256=0.15313 512=0.20868  r2=1.363  plateau=[256,256] (INSUFFICIENT)
+    x=0.250000,y=6.000000    n_up      tau_int=    32.1 window=   193  sigma: 128=0.01352 256=0.01616 512=0.01883  r2=1.165  plateau=[256,256] (OK)
+    x=0.250000,y=6.000000    order_up  tau_int=   265.6 window=  1064  sigma: 128=0.09688 256=0.12673 512=0.15754  r2=1.243  plateau=[256,256] (INSUFFICIENT)
+    x=0.250000,y=6.000000    order_dn  tau_int=   179.4 window=  1046  sigma: 128=0.07308 256=0.09205 512=0.10835  r2=1.177  plateau=[256,256] (INSUFFICIENT)
+    x=0.500000,y=6.000000    n_up      tau_int=     1.0 window=     4  sigma: 128=0.00337 256=0.00381 512=0.00345  r2=0.907  plateau=[256,256] (OK)
+    x=0.500000,y=6.000000    order_up  tau_int=   201.4 window=  1088  sigma: 128=0.08425 256=0.10590 512=0.13720  r2=1.296  plateau=[256,256] (INSUFFICIENT)
+    x=0.500000,y=6.000000    order_dn  tau_int=   155.6 window=   520  sigma: 128=0.08468 256=0.10645 512=0.12315  r2=1.157  plateau=[256,256] (INSUFFICIENT)
+    x=1.000000,y=6.000000    n_up      tau_int=   141.0 window=   846  sigma: 128=0.01030 256=0.01359 512=0.01780  r2=1.309  plateau=[256,256] (INSUFFICIENT)
+    x=1.000000,y=6.000000    order_up  tau_int=   587.9 window=  2104  sigma: 128=0.10745 256=0.14636 512=0.19502  r2=1.333  plateau=[256,256] (INSUFFICIENT)
+    x=1.000000,y=6.000000    order_dn  tau_int=  1663.8 window=  4141  sigma: 128=0.09619 256=0.13515 512=0.18773  r2=1.389  plateau=[256,256] (INSUFFICIENT)
+
+  thermalisation: slope of the block means, in units of its own error
+    rows: 40; |slope| > 3 sigma: 0
+    x=1.000000,y=6.000000    chain1 order_up  slope=+0.32380/block    2.5 sigma  total=10.36 x err  tau_int=  940.1
+    x=1.000000,y=6.000000    chain1 order_dn  slope=+0.34474/block    2.1 sigma  total=10.25 x err  tau_int= 1567.4
+    x=1.000000,y=6.000000    chain0 n_dn      slope=+0.01734/block    2.0 sigma  total= 9.44 x err  tau_int=  187.3
+    x=0.000000,y=1.000000    chain0 order_up  slope=+0.11966/block    1.8 sigma  total= 5.54 x err  tau_int=  165.5
+    x=1.000000,y=3.000000    chain0 order_up  slope=+0.27962/block    1.7 sigma  total= 8.03 x err  tau_int=  926.1
+    x=0.000000,y=1.000000    chain0 n_dn      slope=-0.00415/block    1.5 sigma  total= 5.47 x err  tau_int=    1.4
+    x=1.000000,y=6.000000    chain0 order_up  slope=+0.16839/block    1.3 sigma  total= 5.81 x err  tau_int=  375.2
+    x=0.000000,y=1.000000    chain0 n_up      slope=+0.00305/block    1.3 sigma  total= 4.19 x err  tau_int=    1.4
+
+  A1 PASS; A2 PASS; A3 reconstructed (40 rows).
+  wrote docs/P6_E1_chain_comparison.csv, docs/P6_E1_statistical_reconstruction.csv, docs/P6_E1_binning_plateau.csv, docs/P6_E1_thermalisation.csv, results/p6_e1_manifest.json

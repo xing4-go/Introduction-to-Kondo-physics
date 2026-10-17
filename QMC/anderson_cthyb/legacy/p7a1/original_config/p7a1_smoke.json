@@ -1,0 +1,48 @@
+{
+  "record": "p7a1_smoke_config",
+  "stage": "P7-A1",
+  "authorization": "section 7 -- controlled smoke test; one parameter point, no scan",
+  "purpose": "Establish that the continuous-bath continuous-time implementation runs and produces internally consistent data. NOT production certification.",
+
+  "point": {
+    "X": 0.0,
+    "Y": 0.16666666666666666,
+    "eps_d": 0.0,
+    "U": 6.0,
+    "gamma": 1.0,
+    "D": 10.0,
+    "beta": 10.0,
+    "note": "X = eps_d/U = 0 and Y = Gamma/U = 1/6, i.e. the P5/P6 production cell y = U/Gamma = 6 at x = 0. Chosen because it is a production-relevant point, not because it is easy: X = 0 keeps eps_d away from the U = 0 slice, which is a separate calculation."
+  },
+
+  "bath_type": "continuous_flat",
+  "time_domain": "continuous",
+  "tau_prop": 1.25,
+  "cache_nodes": 4096,
+  "shift_amplitude": 1.25,
+  "p_complement": 0.25,
+
+  "seeds": [20261013, 20261014, 20261015, 20261016],
+  "n_therm": 3000,
+  "n_meas": 8000,
+  "measure_every": 2,
+  "keep_configs": false,
+  "workers": 1,
+
+  "sizing": {
+    "measured_sweep_cost_seconds": 0.0025,
+    "measurement": "timed before the design was fixed: 400 measurements with measure_every = 1 at this exact point took 1.01 s wall, i.e. ~2.5 ms per sweep (TauCache, cache_nodes = 4096).",
+    "implied_per_chain_seconds": 47.5,
+    "implied_aggregate_seconds": 190,
+    "why_this_exposure": "n_therm = 3000 was chosen because <k_up> was still drifting at 200 sweeps (8.35 at 100 measurements, 7.19 at 400); the thermalisation transient has to be past before the acceptance counters are reset. n_meas x measure_every = 16000 sweeps per chain leaves ~10x headroom under the 1200 s cap. No sweep count was adjusted after inspecting a result: this sizing was measured and written before the smoke run, and the smoke test is explicitly not production certification, so its exposure is set by the section 8 budget rather than by a target error bar."
+  },
+
+  "limits": {
+    "max_workers": 2,
+    "max_aggregate_sampler_wall_seconds": 1200,
+    "note": "Authorization section 8. The run below uses 1 worker and reports its measured aggregate wall clock; the cap is a maximum, not a target, and no sweep count was raised after inspecting results."
+  },
+
+  "unit_note": "All energies in units of Gamma, so gamma = 1 fixes the unit. beta and tau are in 1/Gamma.",
+  "kernel_note": "Delta(tau) is the continuous-bath kernel of authorization section 3 (Hybridization.tau over |eps| <= D). No finite-bath orbital discretisation is involved: eps_k and v_k are None."
+}

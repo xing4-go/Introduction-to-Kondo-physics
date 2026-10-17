@@ -1,0 +1,318 @@
+{
+  "record": "p7a1_detailed_balance",
+  "stage": "P7-A1",
+  "gates": {
+    "G3a_enumerated_p_is_stochastic": {
+      "value": 1.7763568394002505e-15,
+      "pass": true,
+      "criterion": "every enumerated transition matrix has unit column sums to 1e-12"
+    },
+    "G3b_M4_leaves_h2k_w_stationary": {
+      "value": {
+        "up": 1.0842021724855044e-19,
+        "dn": 1.0842021724855044e-19
+      },
+      "pass": true,
+      "criterion": "M4 leaves h**(2k) w stationary to 1e-12 AND does not leave w stationary (> 1e-5) -- without the second half the test has no power"
+    },
+    "G3c_M4_pairwise_detailed_balance": {
+      "value": {
+        "M4:empty": 8.673617379884035e-19,
+        "M4:full": 1.5246593050577406e-20
+      },
+      "pass": true,
+      "criterion": "pi_i p[i->j] == pi_j p[j->i] to 1e-13 with nonzero flow"
+    },
+    "G3d_normalisation_matches_exactly": {
+      "value": {
+        "M1": {
+          "worst_abs_residual": 5.417888360170764e-14,
+          "n": 120,
+          "h": 0.15625
+        },
+        "M2": {
+          "worst_abs_residual": 0.0,
+          "n": 120,
+          "note": "a shift is a pure probability -- no density branch, so no h**2 appears anywhere in this sum"
+        },
+        "M4": {
+          "worst_abs_residual": 2.220446049250313e-16,
+          "n": 80,
+          "h": 0.15625
+        }
+      },
+      "pass": true,
+      "criterion": "sum q + invalid mass == 1 to 1e-12 at h != 1"
+    },
+    "G3e_h2_convention_is_load_bearing": {
+      "value": {
+        "M1:empty_column_sum_residual": 0.3888888888888893,
+        "M1:full_column_sum_residual": 0.3888888888888893,
+        "note": "omitting h**2 from the insertion-family density makes the enumerated p stop being stochastic by an O(1) amount at h = 0.75.  This is the measurement that shows the convention is load-bearing rather than cosmetic."
+      },
+      "pass": true,
+      "criterion": "omitting the h**2 factor on the insertion family breaks stochasticity by more than 1e-3 at h = 0.75 -- if it did not, this section would be measuring a convention that makes no difference"
+    },
+    "G3f_forward_reverse_agree_bitwise": {
+      "value": {
+        "M1_pairs": 300,
+        "M1_worst": 0.0,
+        "M4_pairs": 200,
+        "M4_worst": 0.0
+      },
+      "pass": true,
+      "criterion": "log q(C'->C) recovered by enumerating the destination equals the log q_reverse logged by C->C' exactly (0.0, not merely small)"
+    },
+    "G4a_M4_round_trip_is_exact": {
+      "value": {
+        "pairs": 200,
+        "worst": 0.0,
+        "missing_reverse": 0,
+        "non_unique_reverse": 0
+      },
+      "pass": true,
+      "criterion": "split then merge returns the configuration with matching densities, the reverse is found and unique"
+    },
+    "G4b_complement_involution": {
+      "value": {
+        "structural_failures": 0,
+        "bitwise_failures": 261,
+        "n": 400
+      },
+      "pass": true,
+      "criterion": "K o K == id under the canonical key for all 400 configurations; K satisfies len(C) + len(K(C)) == beta.  The bitwise failure count is reported, not gated -- it is a property of float arithmetic (P7-A0: 392/400 at 2.665e-15)"
+    },
+    "G4c_k0_sector_support": {
+      "value": {
+        "M1_at_full": {
+          "valid_steps": 0,
+          "invalid_mass": 1.0
+        },
+        "M4_at_full": {
+          "valid_steps": 4032,
+          "invalid_mass": 0.5,
+          "n_tau_times_n_tau_minus_1": 4032
+        },
+        "M1_at_empty": {
+          "valid_steps": 4032,
+          "invalid_mass": 0.5
+        },
+        "M4_at_empty": {
+          "valid_steps": 0,
+          "invalid_mass": 1.0
+        }
+      },
+      "pass": true,
+      "criterion": "M1 is void at full where M4 has full support, and M4 is void at empty where M1 has full insertion support -- the P6-E2-F bottleneck's structural cause"
+    },
+    "G5_local_moment_estimator_identity": {
+      "value": {
+        "lattice": 0.0,
+        "continuous": 2.6645352591003757e-15
+      },
+      "pass": true,
+      "criterion": "l_single == l_up + l_dn - 2 l_updn to 1e-13 on both domains, against the independent dense-grid evaluation in the same section"
+    }
+  },
+  "authorization_validation_items": [
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7"
+  ],
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "suite": {
+    "instruments_imported": [
+      "tests/test_p7a1_balance.py",
+      "tests/test_p7a1_proposals.py",
+      "tests/test_p7a1_geometry.py"
+    ],
+    "balance_h": 0.75,
+    "geometry_h": 0.15625,
+    "seed": 20261013,
+    "note": "all numbers below are produced by the test modules' own functions, called from here; nothing in the assertions is re-implemented"
+  },
+  "normalisation": {
+    "position_density_mass_residual": {
+      "continuous": 2.220446049250313e-16,
+      "lattice": 2.220446049250313e-16,
+      "criterion": "max |exp(log_position_density) * beta - 1| == 0"
+    },
+    "shift_density_mass": {
+      "continuous_residual": 0.0,
+      "lattice_residual": 0.0,
+      "lattice_m": 13,
+      "lattice_residual_normalised_by_2A_instead": 0.8518518518518519,
+      "note": "the continuum branch reports a density (1/(2A)); the lattice branch reports a probability (1/(2m+1)).  Both are normalised, and they are normalised differently: dividing the lattice value by 2A instead of 2m+1 leaves a residual recorded above.  That is the same class of error the h**2 rule exists to stop."
+    },
+    "truncated_exponential_pdf_integral": 1.0000000000333333,
+    "uniform_length_mass": 1.0,
+    "M1_total_mass": {
+      "worst_abs_residual": 5.417888360170764e-14,
+      "n": 120,
+      "h": 0.15625
+    },
+    "M2_total_mass": {
+      "worst_abs_residual": 0.0,
+      "n": 120,
+      "note": "a shift is a pure probability -- no density branch, so no h**2 appears anywhere in this sum"
+    },
+    "k0_sectors_M1": {
+      "full_valid_steps": 0,
+      "full_invalid_mass": 1.0,
+      "empty_invalid_mass": 0.5,
+      "criterion": "M1's valid mass at full is exactly 0 and its invalid mass exactly 1; at empty the invalid mass is the removal branch, exactly 1/2, because the empty circle is one gap with its ends identified and every interval of length < beta is admissible"
+    }
+  },
+  "timing_normalisation_s": 62.98711210000329,
+  "forward_reverse": {
+    "M1_pairs": 300,
+    "M1_worst_log_density_disagreement": 0.0,
+    "M1_reverse_direction_worst": 0.0,
+    "M1_non_unique_reverse": 0,
+    "M1_criterion": "max |log q(C'->C) - log q_reverse(C->C')| == 0 over >= 300 enumerated pairs",
+    "M4_pairs": 200,
+    "M4_worst_log_density_disagreement": 0.0,
+    "M4_missing_reverse": 0,
+    "M4_criterion": "same, for the split/merge family"
+  },
+  "timing_forward_reverse_s": 59.20362390000082,
+  "detailed_balance": {
+    "h": 0.75,
+    "n_tau": 8,
+    "beta": 6.0,
+    "eps_d": -1.0,
+    "U": 2.0,
+    "n_states": 256,
+    "stochastic_max_residual": {
+      "M1:empty": 1.7763568394002505e-15,
+      "M2:empty": 2.220446049250313e-16,
+      "M3:empty": 0.0,
+      "M4:empty": 2.220446049250313e-16,
+      "M1:full": 3.3306690738754696e-16,
+      "M2:full": 4.440892098500626e-16,
+      "M3:full": 0.0,
+      "M4:full": 4.440892098500626e-16
+    },
+    "stationary_h2k_w_max_residual": {
+      "M1:empty": 6.505213034913027e-19,
+      "M2:empty": 3.469446951953614e-18,
+      "M3:empty": 3.469446951953614e-18,
+      "M4:empty": 1.1102230246251565e-16,
+      "M1:full": 1.1102230246251565e-16,
+      "M2:full": 8.673617379884035e-19,
+      "M3:full": 2.168404344971009e-19,
+      "M4:full": 1.0842021724855044e-19
+    },
+    "M4_not_stationary_against_w": {
+      "M4:empty_vs_w": 0.05147831582861473,
+      "M4:full_vs_w": 0.0005512969744612391
+    },
+    "M4_pairwise_flow": {
+      "M4:empty": {
+        "worst_abs_asymmetry": 8.673617379884035e-19,
+        "max_flow": 0.6376420346197494
+      },
+      "M4:full": {
+        "worst_abs_asymmetry": 1.5246593050577406e-20,
+        "max_flow": 0.7210933799501793
+      }
+    },
+    "M4_offset_relation": {
+      "up": {
+        "stationary_h2k_w": 1.0842021724855044e-19,
+        "stationary_w": 0.0005512969744612391,
+        "h2k_offset_spread": 2.1094237467877974e-15,
+        "h2k_offset_mean": 0.23178867596129593,
+        "distinct_k": 5,
+        "spread_of_2k_log_h": 2.301456579614247
+      },
+      "dn": {
+        "stationary_h2k_w": 1.0842021724855044e-19,
+        "stationary_w": 0.0005512969744612391,
+        "h2k_offset_spread": 2.1094237467877974e-15,
+        "h2k_offset_mean": 0.23178867596129593,
+        "distinct_k": 5,
+        "spread_of_2k_log_h": 2.301456579614247
+      }
+    },
+    "h2_convention_without_the_factor": {
+      "M1:empty_column_sum_residual": 0.3888888888888893,
+      "M1:full_column_sum_residual": 0.3888888888888893,
+      "note": "omitting h**2 from the insertion-family density makes the enumerated p stop being stochastic by an O(1) amount at h = 0.75.  This is the measurement that shows the convention is load-bearing rather than cosmetic."
+    },
+    "non_discriminating_moves": {
+      "note": "M3/M3b preserve k on a ring and M2 is block-diagonal in k, so all three are stationary against either candidate measure.  Asserting discrimination on them would be asserting something false; M1 and M4 are the only discriminators.",
+      "M4_changes_k": true,
+      "M3_preserves_k": true
+    }
+  },
+  "timing_detailed_balance_s": 31.90874870000698,
+  "reversibility": {
+    "M4_round_trip_pairs": 200,
+    "M4_round_trip_worst_log_density_disagreement": 0.0,
+    "M4_missing_reverse": 0,
+    "M4_non_unique_reverse": 0,
+    "K_squared_structural_failures": 0,
+    "K_squared_bitwise_failures": 261,
+    "K_squared_n": 400,
+    "K_squared_note": "structural identity is universal and is the property the sampler relies on; bitwise identity is not, and the count is reported rather than asserted to be zero.  A cache or comparison keyed on a configuration must use continuum.configuration_key.",
+    "complement_partition_failures": 0,
+    "M4_total_mass": {
+      "worst_abs_residual": 2.220446049250313e-16,
+      "n": 80,
+      "h": 0.15625
+    },
+    "sector_support": {
+      "M1_at_full": {
+        "valid_steps": 0,
+        "invalid_mass": 1.0
+      },
+      "M4_at_full": {
+        "valid_steps": 4032,
+        "invalid_mass": 0.5,
+        "n_tau_times_n_tau_minus_1": 4032
+      },
+      "M1_at_empty": {
+        "valid_steps": 4032,
+        "invalid_mass": 0.5
+      },
+      "M4_at_empty": {
+        "valid_steps": 0,
+        "invalid_mass": 1.0
+      }
+    }
+  },
+  "timing_reversibility_s": 15.561062599997967,
+  "overlaps": {
+    "lattice": {
+      "n": 300,
+      "max_abs_l_single_identity_residual": 0.0,
+      "max_abs_circle_partition_residual": 0.0,
+      "max_abs_self_complement_overlap": 0.0
+    },
+    "continuous": {
+      "n": 300,
+      "max_abs_l_single_identity_residual": 2.6645352591003757e-15,
+      "max_abs_circle_partition_residual": 3.552713678800501e-15,
+      "max_abs_self_complement_overlap": 2.4424906541753444e-15
+    },
+    "dense_grid_evaluation": {
+      "n_points": 200000,
+      "n_configs": 20,
+      "max_abs_difference": 0.0,
+      "grid_discretisation_scale": 5e-05,
+      "note": "a different algorithm (mesh integration of 1[n_up != n_dn]) against the exact endpoint-cutting implementation.  Discretisation error is O(beta/m) per boundary; 20 configurations x a few boundaries sets the observed scale."
+    }
+  },
+  "timing_overlaps_s": 201.04343360000348,
+  "all_gates_pass": true,
+  "decision": "PASS",
+  "wall_seconds": 370.76268290000735
+}

@@ -1,0 +1,12 @@
+P6-L2 task 2 -- reconstruct M1 on the frozen 72-chain dataset
+  x1_y6_ntau64_D   frozen pass=True  reproduced pass=True  failing=[]
+  x1_y6_ntau64_E   frozen pass=False reproduced pass=False failing=['chain11', 'chain4']
+  x1_y6_ntau96_D   frozen pass=True  reproduced pass=True  failing=[]
+  x1_y6_ntau96_E   frozen pass=True  reproduced pass=True  failing=[]
+  x1_y6_ntau128_D  frozen pass=False reproduced pass=False failing=['chain10']
+  x1_y6_ntau128_E  frozen pass=False reproduced pass=False failing=['chain8']
+  exact reproduction of P6-L1's frozen M1: True
+  occupation  sd(z_hypot)=1.4076  sd(z_paired)=1.0223   exceed 3: hypot 4 paired 0   rho med 1.3724
+  order       sd(z_hypot)=1.0366  sd(z_paired)=0.9865   exceed 3: hypot 0 paired 0   rho med 1.0870
+  block-bootstrap finite-chain uncertainty (boot=120 on failing chains, 60 elsewhere)
+  -> results\p6l2_m1.json

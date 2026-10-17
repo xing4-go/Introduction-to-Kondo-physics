@@ -1,0 +1,18 @@
+P6-G section 3 -- h-ladder, arm D, point (1.0, 6.0), beta=10.0 n_bath=4
+  sampler wall budget for this worker: 520 s (criteria: 1200 s total across <=2 workers)
+
+[64] sampling (h = 0.15625) ... done in 56.1 s (sampler 56.0 s, cumulative 56.0 s)
+    M_loc^2 = 0.306786 +- 0.004457   delta vs ED = +0.013155
+    P(full) up 0.02706 dn 0.04122   n_up-n_dn = -0.01370
+    bitwise vs stored artifact: True (14 channel comparisons)
+
+[128] sampling (h = 0.07812) ... done in 59.1 s (sampler 59.0 s, cumulative 115.0 s)
+    M_loc^2 = 0.292842 +- 0.004405   delta vs ED = -0.000790
+    P(full) up 0.01603 dn 0.01403   n_up-n_dn = +0.00348
+
+[32] sampling (h = 0.31250) ... done in 48.6 s (sampler 48.5 s, cumulative 163.5 s)
+    M_loc^2 = 0.338783 +- 0.004976   delta vs ED = +0.045152
+    P(full) up 0.11056 dn 0.10391   n_up-n_dn = +0.00567
+
+arm D: 163.5 s of sampler wall, rungs [64, 128, 32], status complete
+wrote results/p6g_ladder_armD.json

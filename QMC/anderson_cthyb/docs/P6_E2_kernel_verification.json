@@ -1,0 +1,230 @@
+{
+  "check": "V1 (distribution preservation under the arm-C proposal modification)",
+  "created_utc": "2026-10-12T06:33:37.802055+00:00",
+  "criteria": "docs/P6_E2_criteria.md \u00a74 (written before this run)",
+  "experiment": "P6-C/E2",
+  "passed": false,
+  "results": [
+    {
+      "added": [
+        "for _ in range(self.M1_REPEATS):"
+      ],
+      "added_multiset": [
+        "for _ in range(self.M1_REPEATS):"
+      ],
+      "check": "V1c",
+      "checks": {
+        "exactly_one_added_statement": true,
+        "nothing_removed_or_modified": true,
+        "same_length_otherwise": true
+      },
+      "description": "Sampler.sweep and ArmC.sweep differ by exactly the M1 loop header",
+      "n_lines_armC": 12,
+      "n_lines_sampler": 11,
+      "passed": true,
+      "removed": [],
+      "removed_multiset": []
+    },
+    {
+      "acceptance_counters_identical": true,
+      "channels": {
+        "k_dn": {
+          "identical": true,
+          "n_differing": 0
+        },
+        "k_up": {
+          "identical": true,
+          "n_differing": 0
+        },
+        "l_dn": {
+          "identical": true,
+          "n_differing": 0
+        },
+        "l_single": {
+          "identical": true,
+          "n_differing": 0
+        },
+        "l_up": {
+          "identical": true,
+          "n_differing": 0
+        },
+        "l_up_dn": {
+          "identical": true,
+          "n_differing": 0
+        },
+        "sign": {
+          "identical": true,
+          "n_differing": 0
+        }
+      },
+      "check": "V1b",
+      "checks": {
+        "acceptance_counters_identical": true,
+        "all_channels_bitwise_identical": true,
+        "n_meas_identical": true
+      },
+      "description": "ArmC with M1_REPEATS=1 reproduces Sampler bitwise (the duplicated sweep body is faithful and the M1 multiplicity is the only delta)",
+      "passed": true,
+      "run": {
+        "beta": 6.0,
+        "measure_every": 1,
+        "n_meas": 120,
+        "n_tau": 6,
+        "n_therm": 40,
+        "p_complement": 1.0,
+        "seed": 7
+      }
+    },
+    {
+      "check": "V1a",
+      "checks": {
+        "arm_A_column_ok": true,
+        "arm_A_stationarity_ok": true,
+        "arm_C_column_ok": true,
+        "arm_C_stationarity_ok": true,
+        "ratio_within_factor_10": false
+      },
+      "description": "enumerated pi-invariance of P_M2 P_M1^3 vs P_M2 P_M1 on the D2 lattice",
+      "lattice": {
+        "beta": 6.0,
+        "n_states": 64,
+        "n_tau": 6
+      },
+      "passed": false,
+      "roundoff_ladder": {
+        "1": {
+          "column": 4.440892098500626e-16,
+          "n_matrix_products": 2,
+          "stationarity": 6.938893903907228e-18
+        },
+        "2": {
+          "column": 1.1102230246251565e-15,
+          "n_matrix_products": 3,
+          "stationarity": 2.220446049250313e-16
+        },
+        "3": {
+          "column": 9.992007221626409e-16,
+          "n_matrix_products": 4,
+          "stationarity": 6.661338147750939e-16
+        },
+        "4": {
+          "column": 1.1102230246251565e-15,
+          "n_matrix_products": 5,
+          "stationarity": 8.881784197001252e-16
+        },
+        "6": {
+          "column": 1.5543122344752192e-15,
+          "n_matrix_products": 7,
+          "stationarity": 5.551115123125783e-16
+        },
+        "8": {
+          "column": 1.7763568394002505e-15,
+          "n_matrix_products": 9,
+          "stationarity": 4.440892098500626e-16
+        }
+      },
+      "rows": [
+        {
+          "arm_A_column": 4.440892098500626e-16,
+          "arm_A_db": 1.0,
+          "arm_A_stationarity": 1.734723475976807e-18,
+          "arm_C_column": 9.992007221626409e-16,
+          "arm_C_db": 1.0,
+          "arm_C_stationarity": 3.469446951953614e-18,
+          "max_dev_from_pi_A": 1.734723475976807e-18,
+          "max_dev_from_pi_C": 3.469446951953614e-18,
+          "partner_bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_is_full": false,
+          "spin": "up",
+          "stationarity_ratio_C_over_A": 2.0
+        },
+        {
+          "arm_A_column": 3.3306690738754696e-16,
+          "arm_A_db": 1.0,
+          "arm_A_stationarity": 6.938893903907228e-18,
+          "arm_C_column": 6.661338147750939e-16,
+          "arm_C_db": 1.0,
+          "arm_C_stationarity": 6.661338147750939e-16,
+          "max_dev_from_pi_A": 6.938893903907228e-18,
+          "max_dev_from_pi_C": 6.661338147750939e-16,
+          "partner_bits": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "partner_is_full": true,
+          "spin": "up",
+          "stationarity_ratio_C_over_A": 96.0
+        },
+        {
+          "arm_A_column": 4.440892098500626e-16,
+          "arm_A_db": 1.0,
+          "arm_A_stationarity": 1.734723475976807e-18,
+          "arm_C_column": 9.992007221626409e-16,
+          "arm_C_db": 1.0,
+          "arm_C_stationarity": 3.469446951953614e-18,
+          "max_dev_from_pi_A": 1.734723475976807e-18,
+          "max_dev_from_pi_C": 3.469446951953614e-18,
+          "partner_bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_is_full": false,
+          "spin": "dn",
+          "stationarity_ratio_C_over_A": 2.0
+        },
+        {
+          "arm_A_column": 3.3306690738754696e-16,
+          "arm_A_db": 1.0,
+          "arm_A_stationarity": 6.938893903907228e-18,
+          "arm_C_column": 6.661338147750939e-16,
+          "arm_C_db": 1.0,
+          "arm_C_stationarity": 6.661338147750939e-16,
+          "max_dev_from_pi_A": 6.938893903907228e-18,
+          "max_dev_from_pi_C": 6.661338147750939e-16,
+          "partner_bits": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "partner_is_full": true,
+          "spin": "dn",
+          "stationarity_ratio_C_over_A": 96.0
+        }
+      ],
+      "tolerances": {
+        "column": 1e-12,
+        "ratio_max": 10.0,
+        "stationarity": 1e-13
+      },
+      "worst_arm_A": {
+        "column": 4.440892098500626e-16,
+        "stationarity": 6.938893903907228e-18,
+        "what": "up/[1, 1, 1, 1, 1, 1]"
+      },
+      "worst_arm_C": {
+        "column": 9.992007221626409e-16,
+        "stationarity": 6.661338147750939e-16,
+        "what": "up/[1, 1, 1, 1, 1, 1]"
+      },
+      "worst_stationarity_ratio": 96.0
+    }
+  ]
+}

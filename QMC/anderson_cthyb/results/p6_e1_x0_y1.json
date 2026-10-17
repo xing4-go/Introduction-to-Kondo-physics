@@ -1,0 +1,1072 @@
+{
+  "chain_gap": {
+    "dn": {
+      "chain0_error": 0.16432282227175518,
+      "chain0_mean": 3.59725,
+      "chain1_error": 0.1622867175853807,
+      "chain1_mean": 3.4978125,
+      "gap_over_combined_error": -0.43055425949743403,
+      "histogram_equals_chain0": true,
+      "histogram_mean": 3.59725,
+      "histogram_n": 16000,
+      "inferred_gap_from_2V_minus_h": -0.09943749999999962,
+      "inferred_v_minus_h": -0.04971874999999981,
+      "measured_gap": -0.09943749999999962,
+      "measured_gap_relative": -0.028030056112965777,
+      "observable": "order_dn",
+      "pooled": 3.54753125
+    },
+    "up": {
+      "chain0_error": 0.19432652387943464,
+      "chain0_mean": 3.716125,
+      "chain1_error": 0.22015137038423446,
+      "chain1_mean": 3.6766875,
+      "gap_over_combined_error": -0.13430173853270272,
+      "histogram_equals_chain0": true,
+      "histogram_mean": 3.716125,
+      "histogram_n": 16000,
+      "inferred_gap_from_2V_minus_h": -0.039437500000000014,
+      "inferred_v_minus_h": -0.019718750000000007,
+      "measured_gap": -0.039437500000000014,
+      "measured_gap_relative": -0.010669146552817352,
+      "observable": "order_up",
+      "pooled": 3.69640625
+    }
+  },
+  "config": {
+    "D": 10.0,
+    "amplitude": 2.0,
+    "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+    "beta": 10.0,
+    "convention": "Local-moment crossover map. x = -eps_d/U and y = U/Gamma are control parameters, not order parameters; <S_z> = 0 identically at every point (h = 0, no symmetry breaking) and is never an order parameter. Any apparent boundary is a crossover, and the Hartree-Fock critical line reported alongside is a mean-field artefact shown for comparison, not evidence for a transition. No Kondo spectral resonance is claimed: no dynamical spectral function was computed.",
+    "gamma": 1.0,
+    "h": 0.15625,
+    "kernel": "lattice_kernel(Hybridization.tau_discrete(eps_k, V_k), beta, n_tau)",
+    "measure_every": 1,
+    "n_bath": 4,
+    "n_meas": 16000,
+    "n_tau": 64,
+    "n_therm": 3000,
+    "p_complement": 1.0,
+    "rng": "numpy.random.PCG64(SeedSequence(seed).spawn(n))",
+    "rng_streams": [
+      "m1_up",
+      "m1_dn",
+      "m2_up",
+      "m2_dn",
+      "sweep",
+      "accept"
+    ],
+    "seeds": [
+      101,
+      102
+    ],
+    "sweeps_per_chain": 19000
+  },
+  "derived": {
+    "C_eff": {
+      "error_bin_jackknife": 0.006504895575220661,
+      "value": 0.29908834075927737,
+      "value_stored_route": 0.29908834075927737
+    },
+    "chi_loc_jackknife_control": {
+      "error": 0.016262238938051704,
+      "value": 0.7477208518981934
+    },
+    "corr_n_up_n_dn": -0.36753862862996767,
+    "cov_n_up_n_dn": -0.04019185440939456,
+    "n_d": {
+      "corr_n_up_n_dn": -0.36753862862996767,
+      "cov_n_up_n_dn": -0.04019185440939456,
+      "covariance_term_2cov": -0.08038370881878912,
+      "error_bin_jackknife": 0.0028861964350736136,
+      "error_stored_route_hypot": 0.009190785169964657,
+      "value": 0.5867836914062501,
+      "value_stored_route": 0.5867836914062501
+    },
+    "per_chain": [
+      {
+        "corr": -0.3661823888595477,
+        "cov": -0.0398938900298853,
+        "seed": 101
+      },
+      {
+        "corr": -0.36808012852959376,
+        "cov": -0.04034340311838796,
+        "seed": 102
+      }
+    ]
+  },
+  "estimates": {
+    "D_occ": {
+      "bin_jackknife_error": 0.0011146707788956397,
+      "binning_error": 0.0010271656186541397,
+      "err_tau": 0.0006109856003021141,
+      "error": 0.0011146707788956397,
+      "estimator_branch": true,
+      "max_of_two_holds": false,
+      "n_eff": 7113.243672793102,
+      "n_samples": 32000,
+      "plateau": [
+        256,
+        256
+      ],
+      "status": "INSUFFICIENT",
+      "tau_int": 2.249325446448175,
+      "tau_int_error": 0.09576158022568967,
+      "value": 0.04365673828125,
+      "window": 14,
+      "window_branch": false
+    },
+    "M_loc^2": {
+      "bin_jackknife_error": 0.002897356495604367,
+      "binning_error": 0.002999331259409211,
+      "err_tau": 0.0025839800997764107,
+      "error": 0.002897356495604367,
+      "estimator_branch": false,
+      "max_of_two_holds": false,
+      "n_eff": 14047.204914802789,
+      "n_samples": 32000,
+      "plateau": [
+        64,
+        256
+      ],
+      "status": "OK",
+      "tau_int": 1.1390166297879927,
+      "tau_int_error": 0.0348751193940644,
+      "value": 0.49947021484375,
+      "window": 7,
+      "window_branch": false
+    },
+    "chi_loc": {
+      "bin_jackknife_error": 0.016262238938051704,
+      "binning_error": 0.014252609074033782,
+      "err_tau": 0.009041513294980702,
+      "error": 0.016262238938051704,
+      "estimator_branch": true,
+      "max_of_two_holds": false,
+      "n_eff": 7721.685231145746,
+      "n_samples": 32000,
+      "plateau": [
+        256,
+        256
+      ],
+      "status": "INSUFFICIENT",
+      "tau_int": 2.0720865356519997,
+      "tau_int_error": 0.08511964025094997,
+      "value": 0.7477208518981934,
+      "window": 13,
+      "window_branch": false
+    },
+    "mean_sign": {
+      "bin_jackknife_error": 0.0,
+      "binning_error": 0.0,
+      "err_tau": 0.0,
+      "error": 0.0,
+      "estimator_branch": false,
+      "max_of_two_holds": true,
+      "n_eff": 32000.0,
+      "n_samples": 32000,
+      "plateau": [
+        256,
+        256
+      ],
+      "status": "OK",
+      "tau_int": 0.5,
+      "tau_int_error": 0.003952847075210474,
+      "value": 1.0,
+      "window": 0,
+      "window_branch": false
+    },
+    "n_dn": {
+      "bin_jackknife_error": 0.006516797456374829,
+      "binning_error": 0.005339450754656554,
+      "err_tau": 0.003196733673337205,
+      "error": 0.006516797456374829,
+      "estimator_branch": true,
+      "max_of_two_holds": false,
+      "n_eff": 10765.975015404256,
+      "n_samples": 32000,
+      "plateau": [
+        256,
+        256
+      ],
+      "status": "INSUFFICIENT",
+      "tau_int": 1.486163582685893,
+      "tau_int_error": 0.05121337819330854,
+      "value": 0.29272607421875,
+      "window": 9,
+      "window_branch": false
+    },
+    "n_up": {
+      "bin_jackknife_error": 0.006480885969759754,
+      "binning_error": 0.005403307094006139,
+      "err_tau": 0.0031642551513198724,
+      "error": 0.006480885969759754,
+      "estimator_branch": true,
+      "max_of_two_holds": false,
+      "n_eff": 10855.775094629733,
+      "n_samples": 32000,
+      "plateau": [
+        256,
+        256
+      ],
+      "status": "INSUFFICIENT",
+      "tau_int": 1.473869885892816,
+      "tau_int_error": 0.05078973590346057,
+      "value": 0.2940576171875,
+      "window": 9,
+      "window_branch": false
+    },
+    "order_dn": {
+      "bin_jackknife_error": 0.11540753511814697,
+      "binning_error": 0.1046798427176702,
+      "err_tau": 0.13161281303537334,
+      "error": 0.11540753511814697,
+      "estimator_branch": true,
+      "max_of_two_holds": false,
+      "n_eff": 148.0425702559705,
+      "n_samples": 32000,
+      "plateau": [
+        256,
+        256
+      ],
+      "status": "INSUFFICIENT",
+      "tau_int": 108.07702117259562,
+      "tau_int_error": 23.258541571601157,
+      "value": 3.54753125,
+      "window": 370,
+      "window_branch": false
+    },
+    "order_up": {
+      "bin_jackknife_error": 0.17390510516824603,
+      "binning_error": 0.12146978068778136,
+      "err_tau": 0.19498186255784317,
+      "error": 0.17390510516824603,
+      "estimator_branch": true,
+      "max_of_two_holds": false,
+      "n_eff": 80.84727130168699,
+      "n_samples": 32000,
+      "plateau": [
+        256,
+        256
+      ],
+      "status": "INSUFFICIENT",
+      "tau_int": 197.90402004162803,
+      "tau_int_error": 70.09197720910836,
+      "value": 3.69640625,
+      "window": 1003,
+      "window_branch": false
+    }
+  },
+  "experiment": "P6-C/E1",
+  "key": "x=0.000000,y=1.000000",
+  "params": {
+    "D": 10.0,
+    "U": 1.0,
+    "beta": 10.0,
+    "eps_d": -0.0,
+    "gamma": 1.0,
+    "h": 0.15625,
+    "n_tau": 64,
+    "units": "all energies in units of Gamma; beta in 1/Gamma",
+    "x": 0.0,
+    "y": 1.0
+  },
+  "per_chain": {
+    "chain0": {
+      "acceptance": {
+        "complement/dn": {
+          "accepted": 2584,
+          "attempted": 5312,
+          "proposed": 5312,
+          "rate": 0.4864457831325301,
+          "rate_incl_void": 0.4864457831325301,
+          "void": 0
+        },
+        "complement/up": {
+          "accepted": 2389,
+          "attempted": 5272,
+          "proposed": 5272,
+          "rate": 0.4531487101669196,
+          "rate_incl_void": 0.4531487101669196,
+          "void": 0
+        },
+        "insert_remove/dn": {
+          "accepted": 1032,
+          "attempted": 15999,
+          "proposed": 9138,
+          "rate": 0.11293499671700591,
+          "rate_incl_void": 0.06450403150196887,
+          "void": 6861
+        },
+        "insert_remove/up": {
+          "accepted": 1099,
+          "attempted": 15999,
+          "proposed": 9167,
+          "rate": 0.11988654958001527,
+          "rate_incl_void": 0.06869179323707732,
+          "void": 6832
+        },
+        "pair_complement/both": {
+          "accepted": 1772,
+          "attempted": 5415,
+          "proposed": 5415,
+          "rate": 0.3272391505078486,
+          "rate_incl_void": 0.3272391505078486,
+          "void": 0
+        },
+        "shift/dn": {
+          "accepted": 1960,
+          "attempted": 15999,
+          "proposed": 7267,
+          "rate": 0.26971239851382967,
+          "rate_incl_void": 0.12250765672854554,
+          "void": 8732
+        },
+        "shift/up": {
+          "accepted": 1951,
+          "attempted": 15999,
+          "proposed": 7046,
+          "rate": 0.2768946920238433,
+          "rate_incl_void": 0.12194512157009813,
+          "void": 8953
+        }
+      },
+      "estimates": {
+        "D_occ": {
+          "bin_jackknife_error": 0.0015813164886344302,
+          "binning_error": 0.0016115867846379403,
+          "err_tau": 0.0009274545028409279,
+          "error": 0.0015813164886344302,
+          "estimator_branch": true,
+          "max_of_two_holds": false,
+          "n_eff": 3010.7733759904086,
+          "n_samples": 16000,
+          "plateau": [
+            256,
+            256
+          ],
+          "status": "INSUFFICIENT",
+          "tau_int": 2.6571245992131045,
+          "tau_int_error": 0.17065691733692348,
+          "value": 0.0448466796875,
+          "window": 16,
+          "window_branch": false
+        },
+        "M_loc^2": {
+          "bin_jackknife_error": 0.004312098013113323,
+          "binning_error": 0.004170417194300463,
+          "err_tau": 0.0036420809726248654,
+          "error": 0.004312098013113323,
+          "estimator_branch": false,
+          "max_of_two_holds": false,
+          "n_eff": 7030.844635690593,
+          "n_samples": 16000,
+          "plateau": [
+            128,
+            256
+          ],
+          "status": "OK",
+          "tau_int": 1.1378433765112224,
+          "tau_int_error": 0.04927006347932902,
+          "value": 0.4994638671875,
+          "window": 7,
+          "window_branch": false
+        },
+        "chi_loc": {
+          "bin_jackknife_error": 0.02155792212759985,
+          "binning_error": 0.02103750908515547,
+          "err_tau": 0.01309227332236453,
+          "error": 0.02155792212759985,
+          "estimator_branch": true,
+          "max_of_two_holds": false,
+          "n_eff": 3695.438983738343,
+          "n_samples": 16000,
+          "plateau": [
+            256,
+            256
+          ],
+          "status": "INSUFFICIENT",
+          "tau_int": 2.1648307644108686,
+          "tau_int_error": 0.12576530246881149,
+          "value": 0.7448637008666992,
+          "window": 13,
+          "window_branch": false
+        },
+        "mean_sign": {
+          "bin_jackknife_error": 0.0,
+          "binning_error": 0.0,
+          "err_tau": 0.0,
+          "error": 0.0,
+          "estimator_branch": false,
+          "max_of_two_holds": true,
+          "n_eff": 16000.0,
+          "n_samples": 16000,
+          "plateau": [
+            256,
+            256
+          ],
+          "status": "OK",
+          "tau_int": 0.5,
+          "tau_int_error": 0.005590169943749474,
+          "value": 1.0,
+          "window": 0,
+          "window_branch": false
+        },
+        "n_dn": {
+          "bin_jackknife_error": 0.006832613093938617,
+          "binning_error": 0.006992287242196771,
+          "err_tau": 0.004424090723311663,
+          "error": 0.006832613093938617,
+          "estimator_branch": true,
+          "max_of_two_holds": false,
+          "n_eff": 5653.946980341537,
+          "n_samples": 16000,
+          "plateau": [
+            128,
+            256
+          ],
+          "status": "INSUFFICIENT",
+          "tau_int": 1.414940753391491,
+          "tau_int_error": 0.0689556826669796,
+          "value": 0.302623046875,
+          "window": 9,
+          "window_branch": false
+        },
+        "n_up": {
+          "bin_jackknife_error": 0.006540356229356638,
+          "binning_error": 0.0072495010654368645,
+          "err_tau": 0.004363974460097323,
+          "error": 0.006540356229356638,
+          "estimator_branch": true,
+          "max_of_two_holds": false,
+          "n_eff": 5631.883785838754,
+          "n_samples": 16000,
+          "plateau": [
+            256,
+            256
+          ],
+          "status": "INSUFFICIENT",
+          "tau_int": 1.4204838565944526,
+          "tau_int_error": 0.0692258201017362,
+          "value": 0.2865341796875,
+          "window": 9,
+          "window_branch": false
+        },
+        "order_dn": {
+          "bin_jackknife_error": 0.16432282227175518,
+          "binning_error": 0.15527165084683445,
+          "err_tau": 0.1940950452297107,
+          "error": 0.16432282227175518,
+          "estimator_branch": true,
+          "max_of_two_holds": false,
+          "n_eff": 71.00490206936054,
+          "n_samples": 16000,
+          "plateau": [
+            256,
+            256
+          ],
+          "status": "INSUFFICIENT",
+          "tau_int": 112.66827735619249,
+          "tau_int_error": 34.24355777708854,
+          "value": 3.59725,
+          "window": 369,
+          "window_branch": false
+        },
+        "order_up": {
+          "bin_jackknife_error": 0.19432652387943464,
+          "binning_error": 0.16631661341808068,
+          "err_tau": 0.2490498755893646,
+          "error": 0.19432652387943464,
+          "estimator_branch": true,
+          "max_of_two_holds": false,
+          "n_eff": 48.34843650604329,
+          "n_samples": 16000,
+          "plateau": [
+            256,
+            256
+          ],
+          "status": "INSUFFICIENT",
+          "tau_int": 165.46553680179593,
+          "tau_int_error": 82.46344854533628,
+          "value": 3.716125,
+          "window": 993,
+          "window_branch": false
+        }
+      },
+      "mean_sign": 1.0,
+      "measure_every": 1,
+      "n_meas": 16000,
+      "n_negative_sign": 0,
+      "n_therm": 3000,
+      "order_histogram": {
+        "dn": [
+          308,
+          1382,
+          2388,
+          3839,
+          3122,
+          3082,
+          1362,
+          378,
+          87,
+          51,
+          1
+        ],
+        "up": [
+          194,
+          1462,
+          2594,
+          3381,
+          2958,
+          2702,
+          1819,
+          715,
+          171,
+          4
+        ]
+      },
+      "seed": 101
+    },
+    "chain1": {
+      "acceptance": {
+        "complement/dn": {
+          "accepted": 2400,
+          "attempted": 5316,
+          "proposed": 5316,
+          "rate": 0.45146726862302483,
+          "rate_incl_void": 0.45146726862302483,
+          "void": 0
+        },
+        "complement/up": {
+          "accepted": 2571,
+          "attempted": 5373,
+          "proposed": 5373,
+          "rate": 0.4785036292573981,
+          "rate_incl_void": 0.4785036292573981,
+          "void": 0
+        },
+        "insert_remove/dn": {
+          "accepted": 1011,
+          "attempted": 15999,
+          "proposed": 9042,
+          "rate": 0.11181154611811546,
+          "rate_incl_void": 0.0631914494655916,
+          "void": 6957
+        },
+        "insert_remove/up": {
+          "accepted": 1001,
+          "attempted": 15999,
+          "proposed": 9046,
+          "rate": 0.11065664382047313,
+          "rate_incl_void": 0.06256641040065004,
+          "void": 6953
+        },
+        "pair_complement/both": {
+          "accepted": 1660,
+          "attempted": 5310,
+          "proposed": 5310,
+          "rate": 0.3126177024482109,
+          "rate_incl_void": 0.3126177024482109,
+          "void": 0
+        },
+        "shift/dn": {
+          "accepted": 1832,
+          "attempted": 15999,
+          "proposed": 7230,
+          "rate": 0.25338865836791147,
+          "rate_incl_void": 0.11450715669729358,
+          "void": 8769
+        },
+        "shift/up": {
+          "accepted": 2004,
+          "attempted": 15999,
+          "proposed": 7177,
+          "rate": 0.27922530305141424,
+          "rate_incl_void": 0.12525782861428839,
+          "void": 8822
+        }
+      },
+      "estimates": {
+        "D_occ": {
+          "bin_jackknife_error": 0.0014923332515558586,
+          "binning_error": 0.0012523828784949057,
+          "err_tau": 0.000780028693398812,
+          "error": 0.0014923332515558586,
+          "estimator_branch": true,
+          "max_of_two_holds": false,
+          "n_eff": 4467.698092964237,
+          "n_samples": 16000,
+          "plateau": [
+            256,
+            256
+          ],
+          "status": "INSUFFICIENT",
+          "tau_int": 1.79063129010406,
+          "tau_int_error": 0.09601190654893654,
+          "value": 0.042466796875,
+          "window": 11,
+          "window_branch": false
+        },
+        "M_loc^2": {
+          "bin_jackknife_error": 0.0036287945500665312,
+          "binning_error": 0.0038988126595498355,
+          "err_tau": 0.003667204224119045,
+          "error": 0.0036287945500665312,
+          "estimator_branch": false,
+          "max_of_two_holds": false,
+          "n_eff": 7014.11245628087,
+          "n_samples": 16000,
+          "plateau": [
+            32,
+            256
+          ],
+          "status": "OK",
+          "tau_int": 1.1405577041805632,
+          "tau_int_error": 0.04938759731512123,
+          "value": 0.4994765625,
+          "window": 7,
+          "window_branch": false
+        },
+        "chi_loc": {
+          "bin_jackknife_error": 0.02023243909618663,
+          "binning_error": 0.017733375458516276,
+          "err_tau": 0.012261610677507306,
+          "error": 0.02023243909618663,
+          "estimator_branch": true,
+          "max_of_two_holds": false,
+          "n_eff": 4184.159547064059,
+          "n_samples": 16000,
+          "plateau": [
+            128,
+            256
+          ],
+          "status": "INSUFFICIENT",
+          "tau_int": 1.9119729804790644,
+          "tau_int_error": 0.10688253888735166,
+          "value": 0.7505780029296875,
+          "window": 12,
+          "window_branch": false
+        },
+        "mean_sign": {
+          "bin_jackknife_error": 0.0,
+          "binning_error": 0.0,
+          "err_tau": 0.0,
+          "error": 0.0,
+          "estimator_branch": false,
+          "max_of_two_holds": true,
+          "n_eff": 16000.0,
+          "n_samples": 16000,
+          "plateau": [
+            256,
+            256
+          ],
+          "status": "OK",
+          "tau_int": 0.5,
+          "tau_int_error": 0.005590169943749474,
+          "value": 1.0,
+          "window": 0,
+          "window_branch": false
+        },
+        "n_dn": {
+          "bin_jackknife_error": 0.008949357268078018,
+          "binning_error": 0.007773619139613131,
+          "err_tau": 0.004699481097492028,
+          "error": 0.008949357268078018,
+          "estimator_branch": true,
+          "max_of_two_holds": false,
+          "n_eff": 4943.867754576024,
+          "n_samples": 16000,
+          "plateau": [
+            256,
+            256
+          ],
+          "status": "INSUFFICIENT",
+          "tau_int": 1.6181662611414378,
+          "tau_int_error": 0.08290635004526618,
+          "value": 0.2828291015625,
+          "window": 10,
+          "window_branch": false
+        },
+        "n_up": {
+          "bin_jackknife_error": 0.009028133145309283,
+          "binning_error": 0.007700493482334037,
+          "err_tau": 0.004657760930477713,
+          "error": 0.009028133145309283,
+          "estimator_branch": true,
+          "max_of_two_holds": false,
+          "n_eff": 5071.533156034862,
+          "n_samples": 16000,
+          "plateau": [
+            256,
+            256
+          ],
+          "status": "INSUFFICIENT",
+          "tau_int": 1.5774322584247358,
+          "tau_int_error": 0.08081935344357363,
+          "value": 0.3015810546875,
+          "window": 10,
+          "window_branch": false
+        },
+        "order_dn": {
+          "bin_jackknife_error": 0.1622867175853807,
+          "binning_error": 0.14382143720656715,
+          "err_tau": 0.17532941391433743,
+          "error": 0.1622867175853807,
+          "estimator_branch": true,
+          "max_of_two_holds": false,
+          "n_eff": 79.66789661939197,
+          "n_samples": 16000,
+          "plateau": [
+            256,
+            256
+          ],
+          "status": "INSUFFICIENT",
+          "tau_int": 100.4168597323394,
+          "tau_int_error": 29.5121375273939,
+          "value": 3.4978125,
+          "window": 345,
+          "window_branch": false
+        },
+        "order_up": {
+          "bin_jackknife_error": 0.22015137038423446,
+          "binning_error": 0.17519784848358083,
+          "err_tau": 0.2994159238761369,
+          "error": 0.22015137038423446,
+          "estimator_branch": true,
+          "max_of_two_holds": false,
+          "n_eff": 35.11273774106411,
+          "n_samples": 16000,
+          "plateau": [
+            256,
+            256
+          ],
+          "status": "INSUFFICIENT",
+          "tau_int": 227.83754599243494,
+          "tau_int_error": 111.5880756349203,
+          "value": 3.6766875,
+          "window": 959,
+          "window_branch": false
+        }
+      },
+      "mean_sign": 1.0,
+      "measure_every": 1,
+      "n_meas": 16000,
+      "n_negative_sign": 0,
+      "n_therm": 3000,
+      "order_histogram": {
+        "dn": [
+          236,
+          1321,
+          3196,
+          3258,
+          3437,
+          3024,
+          1159,
+          305,
+          55,
+          9
+        ],
+        "up": [
+          295,
+          1408,
+          2553,
+          3519,
+          3282,
+          2565,
+          1333,
+          645,
+          310,
+          90
+        ]
+      },
+      "seed": 102
+    }
+  },
+  "provenance": {
+    "baseline_manifest": "checkpoints/P6_baseline/p5_baseline_sha256.txt",
+    "finished_utc": "2026-10-12T05:58:57.776215+00:00",
+    "note": "Re-execution of the production configuration; no sampler, proposal, Hamiltonian or sweep count was changed.  The series is recovered, not resampled.",
+    "numpy": "2.3.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.9",
+    "sampler_wall_seconds": 55.41,
+    "source_digest": "0667ac58cab4e9bed604e8b86103e2f267f4dac36dc8d6d9e4c8a06ad097ca01",
+    "source_files": {
+      "src/atomic_exact.py": "1fd6a09c718ae995c2e0e6f2793d5799181dd8a4e4c08faf2bc7263518267ecd",
+      "src/atomic_matrix.py": "f953802b068b98418ac6e062a1805ed6b142919303d92c1d92b600e1f00f4e9c",
+      "src/determinant.py": "89be4b0f3842495f60bb587e7aa8a4a21a676b419726cdebb9f5285d07dd3da5",
+      "src/hartree_fock.py": "6b2eb35f9158460b65ca43a918f75d8ddefe7e3dd9e7fd095ea6d1fa1996d014",
+      "src/hybridization.py": "473c0a14fcb2630ca65b52748f2a2ee6e91202ef3eddd416338c59f0fa6edb21",
+      "src/local_weight.py": "9c06bf1677f596ec7257dabc5c0de9d9b8bedc14baa81aef554a71a83fae9452",
+      "src/matsubara.py": "096080e1ff703e8be075bc5cc68baf285ba083b9300c5cd61b236f985b652b93",
+      "src/model.py": "2383112c980e5c44698c3fbd8da3842c91a20894b0a4762dcdad93478ed45abf",
+      "src/observables.py": "205fb0055fafe205f0455a3b3f405b35e96256c21b6972fc02e658dd5ef9fa56",
+      "src/phase_scan.py": "f91d2f66f460b19b24bf62a9ac9f4e499528f958d8e756ac19618fa66cb9339d",
+      "src/sampler.py": "0ce57c8d8bef04f49a76eefa094cbd52f4350f62a80712e47876876a2eaddf70",
+      "src/segments.py": "6f68900aa2edbb3780b91434690863d139c40d8c45a1865b4326b0437785313e",
+      "src/small_bath_ed.py": "e23287408431930855bb21f563426437f78729e14636bdd32dad70daa3e76f4f",
+      "src/statistics.py": "7e61e8a9f653c8c8e023f741c6558d74c940d7c4a21b5455585ccd6c14d3ac9f",
+      "src/updates.py": "8551d2a1192d4320bbcae49c71e76d5dae157f301329543512af938f41e22e89"
+    },
+    "started_utc": "2026-10-12T05:58:02.016260+00:00",
+    "wall_seconds": 55.41
+  },
+  "reproduced_record": {
+    "acceptance": {
+      "complement/dn": {
+        "accepted": 2584,
+        "attempted": 5312,
+        "proposed": 5312,
+        "rate": 0.4864457831325301,
+        "rate_incl_void": 0.4864457831325301,
+        "void": 0
+      },
+      "complement/up": {
+        "accepted": 2389,
+        "attempted": 5272,
+        "proposed": 5272,
+        "rate": 0.4531487101669196,
+        "rate_incl_void": 0.4531487101669196,
+        "void": 0
+      },
+      "insert_remove/dn": {
+        "accepted": 1032,
+        "attempted": 15999,
+        "proposed": 9138,
+        "rate": 0.11293499671700591,
+        "rate_incl_void": 0.06450403150196887,
+        "void": 6861
+      },
+      "insert_remove/up": {
+        "accepted": 1099,
+        "attempted": 15999,
+        "proposed": 9167,
+        "rate": 0.11988654958001527,
+        "rate_incl_void": 0.06869179323707732,
+        "void": 6832
+      },
+      "pair_complement/both": {
+        "accepted": 1772,
+        "attempted": 5415,
+        "proposed": 5415,
+        "rate": 0.3272391505078486,
+        "rate_incl_void": 0.3272391505078486,
+        "void": 0
+      },
+      "shift/dn": {
+        "accepted": 1960,
+        "attempted": 15999,
+        "proposed": 7267,
+        "rate": 0.26971239851382967,
+        "rate_incl_void": 0.12250765672854554,
+        "void": 8732
+      },
+      "shift/up": {
+        "accepted": 1951,
+        "attempted": 15999,
+        "proposed": 7046,
+        "rate": 0.2768946920238433,
+        "rate_incl_void": 0.12194512157009813,
+        "void": 8953
+      }
+    },
+    "chi2_over_chains": {
+      "D_occ": {
+        "chi2": 1.1980323623411133,
+        "dof": 1,
+        "p": 0.27371530059480476,
+        "ratio": 1.1980323623411133
+      },
+      "M_loc^2": {
+        "chi2": 5.074278649744868e-06,
+        "dof": 1,
+        "p": 0.9982026740265113,
+        "ratio": 5.074278649744868e-06
+      },
+      "chi_loc": {
+        "chi2": 0.037356609657798155,
+        "dof": 1,
+        "p": 0.8467408003720942,
+        "ratio": 0.037356609657798155
+      },
+      "n_up": {
+        "chi2": 1.8217103843051512,
+        "dof": 1,
+        "p": 0.1771098198517879,
+        "ratio": 1.8217103843051512
+      }
+    },
+    "config": {
+      "D": 10.0,
+      "amplitude": 2.0,
+      "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+      "beta": 10.0,
+      "convention": "Local-moment crossover map. x = -eps_d/U and y = U/Gamma are control parameters, not order parameters; <S_z> = 0 identically at every point (h = 0, no symmetry breaking) and is never an order parameter. Any apparent boundary is a crossover, and the Hartree-Fock critical line reported alongside is a mean-field artefact shown for comparison, not evidence for a transition. No Kondo spectral resonance is claimed: no dynamical spectral function was computed.",
+      "gamma": 1.0,
+      "h": 0.15625,
+      "kernel": "lattice_kernel(Hybridization.tau_discrete(eps_k, V_k), beta, n_tau)",
+      "measure_every": 1,
+      "n_bath": 4,
+      "n_meas": 16000,
+      "n_tau": 64,
+      "n_therm": 3000,
+      "p_complement": 1.0,
+      "rng": "numpy.random.PCG64(SeedSequence(seed).spawn(n))",
+      "rng_streams": [
+        "m1_up",
+        "m1_dn",
+        "m2_up",
+        "m2_dn",
+        "sweep",
+        "accept"
+      ],
+      "seeds": [
+        101,
+        102
+      ],
+      "sweeps_per_chain": 19000
+    },
+    "key": "x=0.000000,y=1.000000",
+    "n_negative_sign": 0,
+    "observables": {
+      "C_eff": 0.29908834075927737,
+      "D_occ": {
+        "binning_error": 0.0010271656186541397,
+        "error": 0.0011146707788956397,
+        "n_eff": 7113.243672793102,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 2.249325446448175,
+        "value": 0.04365673828125
+      },
+      "M_loc^2": {
+        "binning_error": 0.002999331259409211,
+        "error": 0.002897356495604367,
+        "n_eff": 14047.204914802789,
+        "n_samples": 32000,
+        "status": "OK",
+        "tau_int": 1.1390166297879927,
+        "value": 0.49947021484375
+      },
+      "chi_loc": {
+        "binning_error": 0.014252609074033782,
+        "error": 0.016262238938051704,
+        "n_eff": 7721.685231145746,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 2.0720865356519997,
+        "value": 0.7477208518981934
+      },
+      "n_d": {
+        "error": 0.009190785169964657,
+        "value": 0.5867836914062501
+      },
+      "n_dn": {
+        "binning_error": 0.005339450754656554,
+        "error": 0.006516797456374829,
+        "n_eff": 10765.975015404256,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 1.486163582685893,
+        "value": 0.29272607421875
+      },
+      "n_up": {
+        "binning_error": 0.005403307094006139,
+        "error": 0.006480885969759754,
+        "n_eff": 10855.775094629733,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 1.473869885892816,
+        "value": 0.2940576171875
+      },
+      "order_dn": {
+        "binning_error": 0.1046798427176702,
+        "error": 0.11540753511814697,
+        "n_eff": 148.0425702559705,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 108.07702117259562,
+        "value": 3.54753125
+      },
+      "order_up": {
+        "binning_error": 0.12146978068778136,
+        "error": 0.17390510516824603,
+        "n_eff": 80.84727130168699,
+        "n_samples": 32000,
+        "status": "INSUFFICIENT",
+        "tau_int": 197.90402004162803,
+        "value": 3.69640625
+      }
+    },
+    "order_histogram": {
+      "dn": [
+        308,
+        1382,
+        2388,
+        3839,
+        3122,
+        3082,
+        1362,
+        378,
+        87,
+        51,
+        1
+      ],
+      "up": [
+        194,
+        1462,
+        2594,
+        3381,
+        2958,
+        2702,
+        1819,
+        715,
+        171,
+        4
+      ]
+    },
+    "params": {
+      "D": 10.0,
+      "U": 1.0,
+      "beta": 10.0,
+      "eps_d": -0.0,
+      "gamma": 1.0,
+      "h": 0.15625,
+      "n_tau": 64,
+      "units": "all energies in units of Gamma; beta in 1/Gamma",
+      "x": 0.0,
+      "y": 1.0
+    },
+    "sign": {
+      "binning_error": 0.0,
+      "error": 0.0,
+      "n_eff": 32000.0,
+      "n_samples": 32000,
+      "status": "OK",
+      "tau_int": 0.5,
+      "value": 1.0
+    },
+    "validation": {
+      "chains": 2,
+      "chi2_max_ratio": 1.8217103843051512,
+      "chi2_over_chains": {
+        "D_occ": 1.1980323623411133,
+        "M_loc^2": 5.074278649744868e-06,
+        "chi_loc": 0.037356609657798155,
+        "n_up": 1.8217103843051512
+      },
+      "mean_sign": 1.0,
+      "moves_all_proposing": true,
+      "n_negative_sign": 0,
+      "note": "negative weights are a bug in this model, never physics (AGENTS.md)",
+      "order_covers_zero": true,
+      "samples_per_chain": 16000,
+      "sign_is_exactly_one": true,
+      "suite": "The mandatory suite (A, B0-B3, C, D1-D3, E1-E4, F, G1-G4, H) validates the solver and is a property of the code revision, not of the parameter point; it is not re-run per point.  See docs/P5_stage_report.md for the run and its result.  The fields above are the point-specific checks."
+    },
+    "wall_seconds": 55.41
+  },
+  "safe_key": "x0_y1"
+}

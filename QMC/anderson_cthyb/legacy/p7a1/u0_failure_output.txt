@@ -1,0 +1,16 @@
+# Lifted verbatim from results/p7a1_regression_tests.txt as recorded by P7-A1.
+# This is the historical failure the P7-A1R authorization section 2 asks to repair.
+# It is NOT a transcript: the bytes above the excerpt (the log header) and below it
+# (the interpreter's gmpy2 faulthandler stack) are in the preserved full log at
+# legacy/p7a1/original_log/p7a1_regression_tests.txt.
+
+================================== FAILURES ===================================
+___ test_u_zero_continuous_time_chain_matches_the_exact_free_fermion_values ___
+tests\test_p7a1_limits.py:396: in test_u_zero_continuous_time_chain_matches_the_exact_free_fermion_values
+    assert abs(n_bar - n_ref) < 4.0 * n_err, (
+E   AssertionError: <n> = 0.755910 +- 0.005055 vs exact 0.940440 (36.51 sigma); wall 93.4 s, tau_int 6.4
+E   assert 0.18452932944686828 < (4.0 * 0.0050549015314205505)
+E    +  where 0.18452932944686828 = abs((0.7559103284527585 - 0.9404396578996268))
+=========================== short test summary info ===========================
+FAILED tests/test_p7a1_limits.py::test_u_zero_continuous_time_chain_matches_the_exact_free_fermion_values
+1 failed, 203 passed in 1278.67s (0:21:18)

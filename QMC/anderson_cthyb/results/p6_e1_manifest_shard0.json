@@ -1,0 +1,107 @@
+{
+  "config": {
+    "D": 10.0,
+    "amplitude": 2.0,
+    "bath": "flat_band_discretisation(D=10.0, Gamma=1.0, N_b=4)",
+    "beta": 10.0,
+    "convention": "Local-moment crossover map. x = -eps_d/U and y = U/Gamma are control parameters, not order parameters; <S_z> = 0 identically at every point (h = 0, no symmetry breaking) and is never an order parameter. Any apparent boundary is a crossover, and the Hartree-Fock critical line reported alongside is a mean-field artefact shown for comparison, not evidence for a transition. No Kondo spectral resonance is claimed: no dynamical spectral function was computed.",
+    "gamma": 1.0,
+    "h": 0.15625,
+    "kernel": "lattice_kernel(Hybridization.tau_discrete(eps_k, V_k), beta, n_tau)",
+    "measure_every": 1,
+    "n_bath": 4,
+    "n_meas": 16000,
+    "n_tau": 64,
+    "n_therm": 3000,
+    "p_complement": 1.0,
+    "rng": "numpy.random.PCG64(SeedSequence(seed).spawn(n))",
+    "rng_streams": [
+      "m1_up",
+      "m1_dn",
+      "m2_up",
+      "m2_dn",
+      "sweep",
+      "accept"
+    ],
+    "seeds": [
+      101,
+      102
+    ],
+    "sweeps_per_chain": 19000
+  },
+  "config_path": "config/p5_coarse.json",
+  "created_utc": "2026-10-12T05:59:32.345581+00:00",
+  "experiment": "P6-C/E1",
+  "of": 2,
+  "points": [
+    {
+      "json": "results/p6_e1_x1_y6.json",
+      "json_sha256": "26fe9b0dc7ea888feea28357c7a7baf0c012c9afaf435b4092996ad933010e2d",
+      "key": "x=1.000000,y=6.000000",
+      "mean_sign": 1.0,
+      "npz": "results/p6_e1_x1_y6.npz",
+      "npz_sha256": "3a19ce12ea68e9479bd7e45763f1560fe80577894156d1968b409b10444f6c40",
+      "order_dn_pooled": 1.95553125,
+      "order_up_pooled": 4.1935625,
+      "safe_key": "x1_y6",
+      "source_digest": "0667ac58cab4e9bed604e8b86103e2f267f4dac36dc8d6d9e4c8a06ad097ca01",
+      "wall_seconds": 87.37
+    },
+    {
+      "json": "results/p6_e1_x0_y1.json",
+      "json_sha256": "cddbb2f7e5b8f599b704f53ed4bb835fca7b64373bd196403a541722fc7ea7b1",
+      "key": "x=0.000000,y=1.000000",
+      "mean_sign": 1.0,
+      "npz": "results/p6_e1_x0_y1.npz",
+      "npz_sha256": "fb017a5fe5439110806c1e5099bd06a3370ca1e2ae70aff5c1ca59e139d01511",
+      "order_dn_pooled": 3.54753125,
+      "order_up_pooled": 3.69640625,
+      "safe_key": "x0_y1",
+      "source_digest": "0667ac58cab4e9bed604e8b86103e2f267f4dac36dc8d6d9e4c8a06ad097ca01",
+      "wall_seconds": 55.41
+    },
+    {
+      "json": "results/p6_e1_x0.25_y6.json",
+      "json_sha256": "d0cc33016bceb5788c160707d084ac270576bd9a23e58fbf2937e5b7348eca29",
+      "key": "x=0.250000,y=6.000000",
+      "mean_sign": 1.0,
+      "npz": "results/p6_e1_x0.25_y6.npz",
+      "npz_sha256": "9e23291ee884bc7148841688c6f13d6b4d7a8c67f41bae9a1d3961478a14563b",
+      "order_dn_pooled": 2.100125,
+      "order_up_pooled": 2.8125,
+      "safe_key": "x0.25_y6",
+      "source_digest": "0667ac58cab4e9bed604e8b86103e2f267f4dac36dc8d6d9e4c8a06ad097ca01",
+      "wall_seconds": 34.21
+    }
+  ],
+  "selection": [
+    {
+      "criterion": "worst case: tau_int(order_dn)=1664, N_eff=9.6, insert_remove 0.003, largest inferred chain gap (98%)",
+      "x": 1.0,
+      "y": 6.0
+    },
+    {
+      "criterion": "the anomaly: the only point where three observables' chains disagree at once",
+      "x": 1.0,
+      "y": 3.0
+    },
+    {
+      "criterion": "the control: best mixing, smallest tau_int, the well-behaved end",
+      "x": 0.0,
+      "y": 1.0
+    },
+    {
+      "criterion": "symmetry: particle-hole symmetric, pair_complement acceptance exactly 1.000",
+      "x": 0.5,
+      "y": 6.0
+    },
+    {
+      "criterion": "mid-x strong coupling: a 20.4% inferred gap away from both edges",
+      "x": 0.25,
+      "y": 6.0
+    }
+  ],
+  "shard": 0,
+  "source_digest": "0667ac58cab4e9bed604e8b86103e2f267f4dac36dc8d6d9e4c8a06ad097ca01",
+  "wall_seconds": 179.27
+}

@@ -1,0 +1,36 @@
+{
+  "arm": "D",
+  "armE_two_chain_wall_seconds": 259.78,
+  "armE_wall_seconds_per_chain": 129.89,
+  "attempts_per_sweep": 10.999,
+  "cpu_seconds": 148.875,
+  "created_utc": "2026-10-12T09:47:29.214546+00:00",
+  "experiment": "P6-H",
+  "h": 0.078125,
+  "m1_repeats": 3,
+  "max_order": {
+    "dn": 11,
+    "up": 11
+  },
+  "mean_order": {
+    "dn": 4.181,
+    "up": 4.658
+  },
+  "ms_per_sweep_wall": 9.089,
+  "n_chains": 1,
+  "n_sweeps_timed": 19000,
+  "n_tau": 128,
+  "point": [
+    1.0,
+    6.0
+  ],
+  "reference_ms_per_sweep_P6G": 1.5526,
+  "replay_over_armE_per_chain": 1.33,
+  "sampler_class": "SplitMergeSampler",
+  "scored_per_sweep": 5.975,
+  "seed": 101,
+  "session_factor": 5.854,
+  "task": "C7 production replay of a reference arm",
+  "us_per_scored_wall": 1806.28,
+  "wall_seconds": 172.692
+}

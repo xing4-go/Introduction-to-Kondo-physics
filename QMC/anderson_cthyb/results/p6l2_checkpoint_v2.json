@@ -1,0 +1,38 @@
+{
+  "stage": "P6-L2",
+  "created_utc": "2026-10-13T06:20:42.990100+00:00",
+  "manifest": "checkpoints\\P6_L2_manifest\\p6l2_artifacts_sha256_v2.txt",
+  "n_files": 483,
+  "n_in_p5_baseline": 133,
+  "n_previously_uncovered": 350,
+  "checkpoint_v2": {
+    "self_check": {
+      "recorded": 483,
+      "ok": 483,
+      "changed": [],
+      "missing": [],
+      "clean": true
+    }
+  },
+  "v1_manifest_verification": {
+    "recorded": 481,
+    "ok": 481,
+    "changed": [],
+    "missing": [],
+    "clean": true
+  },
+  "verified_against": {
+    "manifest": "checkpoints\\P6_L2_manifest\\p6l2_artifacts_sha256_v1.txt",
+    "n_files": 481,
+    "all_deliverables_covered_by_v1": true
+  },
+  "dataset_freeze_still_true": true,
+  "frozen_text_unchanged": true,
+  "all_checks_pass": true,
+  "deliverables": {
+    "docs/P6_L2_M1_analysis.md": "v2",
+    "docs/P6_L2_M2_analysis.md": "v2",
+    "docs/P6_L2_revised_criteria.md": "v2",
+    "docs/P6_L2_decision_report.md": "v2"
+  }
+}

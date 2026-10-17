@@ -1,0 +1,26 @@
+====================================================================================================
+F8-C diagnostic 3 -- is each recorded insertion ``q_forward`` low by exactly h^2 ?
+====================================================================================================
+  beta = 2.0   n_tau = 4   h = 0.5   h^2 = 0.25
+  Grid.log_position_density() = -0.693147180560  (true lattice log probability of one position: -1.386294361120)
+  UniformLength.pdf(h)        = 0.666666666667  (true probability of one length:             0.333333333333)
+
+  Both recorded densities are low by a factor h (one per proposal coordinate), so the
+  recorded product is low by h^2.  Measured below, not assumed.
+
+  --- empty (k=0): 12 insert proposal(s), 0 removal proposal(s), invalid_mass = 0.500000000000
+      h^2 * sum(insert q_rec) + sum(remove q_rec) + invalid_mass = 1.000000000000000   (must be 1)
+      valid fraction: sampled 0.500390, recorded q_rec sums to 2.000000, implied q_true sums to 0.500000, exact true mass 0.500000
+      per-outcome  sampled_freq / q_rec  vs  h^2 = 0.25: worst relative deviation 0.0190
+
+  --- one segment (k=1): 1 insert proposal(s), 1 removal proposal(s), invalid_mass = 0.458333333333
+      h^2 * sum(insert q_rec) + sum(remove q_rec) + invalid_mass = 1.000000000000000   (must be 1)
+      valid fraction: sampled 0.541780, recorded q_rec sums to 0.666667, implied q_true sums to 0.541667, exact true mass 0.541667
+      per-outcome  sampled_freq / q_rec  vs  h^2 = 0.25: worst relative deviation 0.0121
+
+====================================================================================================
+  => The recorded insertion q_forward is the true lattice probability divided by
+     h^2, exactly.  Therefore the sampler's invariant measure is pi = h^(2k) w --
+     the discretised physical measure -- and NOT w.  Diagnostic 2's measured
+     agreement with h^(2k)w is explained, and it is the *correct* physical target.
+====================================================================================================

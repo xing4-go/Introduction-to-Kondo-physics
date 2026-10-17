@@ -1,0 +1,6 @@
+lattice n_tau=6: 4096 configurations
+  exact   n_up = 0.500000          D_occ = 0.057484
+  sampler n_up = 0.493454+-0.003197  D_occ = 0.041104+-0.000761
+  deviation   dn = -0.006546   dD = -0.016380  (-21.5 sigma)
+  configurations visited: 625 / 4096
+  max |p_sampler - p_exact| = 6.128e-02  at (up= 0, dn=63): exact 2.456e-01, sampler 3.069e-01

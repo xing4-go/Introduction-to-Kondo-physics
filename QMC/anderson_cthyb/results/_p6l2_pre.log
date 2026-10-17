@@ -1,0 +1,19 @@
+P6-L2 task 1 -- verify priors, freeze the dataset, record provenance
+  verifying prior manifests:
+    p5_baseline  133/133 OK, 0 changed (0 declared, 0 undeclared), 0 missing -> intact
+    p6h_v1       308/308 OK, 0 changed (0 declared, 0 undeclared), 0 missing -> intact
+    p6h_v2       319/319 OK, 0 changed (0 declared, 0 undeclared), 0 missing -> intact
+    p6i_v1       324/326 OK, 2 changed (2 declared, 0 undeclared), 0 missing -> intact
+    p6i_v2       336/336 OK, 0 changed (0 declared, 0 undeclared), 0 missing -> intact
+    p6j_v1       338/339 OK, 1 changed (1 declared, 0 undeclared), 0 missing -> intact
+    p6j_v2       345/345 OK, 0 changed (0 declared, 0 undeclared), 0 missing -> intact
+    p6k_v1       354/356 OK, 2 changed (2 declared, 0 undeclared), 0 missing -> intact
+    p6k_v2       355/355 OK, 0 changed (0 declared, 0 undeclared), 0 missing -> intact
+    p6l1_v1      456/456 OK, 0 changed (0 declared, 0 undeclared), 0 missing -> intact
+    p6l1_v2      457/457 OK, 0 changed (0 declared, 0 undeclared), 0 missing -> intact
+  freezing the 72-chain dataset:
+    dataset: 72 npz + 6 sidecars, 0 sidecar mismatch(es), 0 missing -> FROZEN
+  priors intact: True
+  required substrings present: True
+  dataset frozen: True
+  -> results\p6l2_provenance.json

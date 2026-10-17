@@ -1,0 +1,16 @@
+worker None/2: 1 cells, expected 35.7 min single-core
+[02:53:07] cell x1_y6_ntau128_D
+    chain0 seed=101: 184.5 s wall, 169.1 s cpu (9.71 ms/sweep), mean_sign=1.000, written
+    chain1 seed=102: 121.7 s wall, 107.4 s cpu (6.41 ms/sweep), mean_sign=1.000, written
+    chain2 seed=103: 52.8 s wall, 51.1 s cpu (2.78 ms/sweep), mean_sign=1.000, written
+    chain3 seed=104: 38.1 s wall, 37.2 s cpu (2.00 ms/sweep), mean_sign=1.000, written
+    chain4 seed=105: 39.3 s wall, 38.0 s cpu (2.07 ms/sweep), mean_sign=1.000, written
+    chain5 seed=106: 42.9 s wall, 41.4 s cpu (2.26 ms/sweep), mean_sign=1.000, written
+    chain6 seed=107: 40.1 s wall, 39.1 s cpu (2.11 ms/sweep), mean_sign=1.000, written
+    chain7 seed=108: 52.5 s wall, 50.7 s cpu (2.76 ms/sweep), mean_sign=1.000, written
+    chain8 seed=109: 47.9 s wall, 45.9 s cpu (2.52 ms/sweep), mean_sign=1.000, written
+    chain9 seed=110: 47.3 s wall, 45.7 s cpu (2.49 ms/sweep), mean_sign=1.000, written
+    chain10 seed=111: 47.5 s wall, 45.6 s cpu (2.50 ms/sweep), mean_sign=1.000, written
+    chain11 seed=112: 46.6 s wall, 45.2 s cpu (2.45 ms/sweep), mean_sign=1.000, written
+    cell complete: 12/12 chains
+done

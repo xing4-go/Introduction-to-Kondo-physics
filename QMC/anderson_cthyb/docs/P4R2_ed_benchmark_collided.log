@@ -1,0 +1,51 @@
+.s
+  U=0      n_up: closed form 0.5000000000  oracle 0.5000000000  chain(h=0.1562) 0.49968229 +- 2.1e-03  pull -0.15
+
+  U=0     D_occ: closed form 0.2500000000  oracle 0.2500000000  chain(h=0.1562) 0.24914453 +- 1.7e-03  pull -0.51
+
+  U=0   M_loc^2: closed form 0.5000000000  oracle 0.5000000000  chain(h=0.1562) 0.50226823 +- 1.5e-03  pull +1.50
+.
+  U=0      n_up: ED 0.5000000000  extrap 0.49905208 +- 2.4e-03  pull -0.40
+
+  U.
+  U=2     D_occ: gaps vs ED in h = 0.6250: 2.464e-02, 0.3125: 8.780e-03, 0.1562: 1.519e-03
+
+  U=2   M_loc^2: gaps vs ED in h = 0.6250: 4.952e-02, 0.3125: 1.868e-02, 0.1562: 6.062e-03
+
+  U=2   chi_loc: gaps vs ED in h = 0.6250: 9.120e-02, 0.3125: 3.459e-02, 0.1562: 1.785e-02
+.
+  U=2      n_up: ED 0.5000000000  extrap 0.50040365 +- 5.3e-03  pull +0.08
+
+  U=2     D_occ: ED 0.1379566820  extrap 0.14369792 +- 3.4e-03  pull +1.71
+
+  U=2   M_loc^2: ED 0.7240866360  extrap 0.71753125 +- 7.1e-03  pull -0.93
+
+  U=2   chi_loc: ED 0.5670284105  extrap 0.56814738 +- 1.9e-02  pull +0.06
+
+  U=2: worst |pull| vs finite-bath ED: 1.71
+.
+================================== FAILURES ===================================
+________ test_convergence_to_the_oracle_is_monotone[noninteracting-U0] ________
+
+benchmark = {'U': 0.0, 'asymmetry': -1.6653345369377348e-15, 'ladder': (8, 32), 'oracle': {'D_occ': 0.25000000000000094, 'M_loc^2': 0.4999999999999999, 'chi_loc': 0.2594273773049843, 'n_up': 0.5000000000000001}, ...}
+
+    
+    def test_convergence_to_the_oracle_is_monotone(benchmark):
+        """The gap to the oracle shrinks as ``h`` shrinks -- the check a wrong target would fail."""
+        oracle, rows, ladder = benchmark["oracle"], benchmark["rows"], benchmark["ladder"]
+        for name in CONVERGING:
+            gaps = [abs(rows[n][name].value - oracle[name]) for n in ladder]
+            print(
+                f"\n  U={benchmark['U']:g} {name:>9}: gaps vs ED in h = "
+                + ", ".join(f"{BETA / n:.4f}: {g:.3e}" for n, g in zip(ladder, gaps))
+            )
+>           assert all(a > b for a, b in zip(gaps, gaps[1:])), (name, "not monotone in h", gaps)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: ('D_occ', 'gap did not shrink as h fell', [0.0015677083333342778, 0.0008554687500009484])
+E           assert 0.0008554687500009484 < (0.0015677083333342778 / 3.0)
+
+tests\test_p4_finite_bath_ed.py:170: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_p4_finite_bath_ed.py::test_convergence_to_the_oracle_is_monotone[noninteracting-U0]
+1 failed, 5 passed in 441.30s (0:07:21)
+EXIT=1

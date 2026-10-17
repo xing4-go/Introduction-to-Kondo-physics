@@ -1,0 +1,54 @@
+{
+  "arm": "C",
+  "arm_a_reference": {
+    "arm": "A",
+    "json": "results/p6_e1_x1_y6.json",
+    "json_sha256": "26fe9b0dc7ea888feea28357c7a7baf0c012c9afaf435b4092996ad933010e2d",
+    "key": "x=1.000000,y=6.000000",
+    "n_meas_per_chain": 16000,
+    "npz": "results/p6_e1_x1_y6.npz",
+    "npz_sha256": "3a19ce12ea68e9479bd7e45763f1560fe80577894156d1968b409b10444f6c40",
+    "origin": "reused from P6-C/E1; not re-run, not copied, not modified",
+    "proposal_modification": {
+      "note": "production Sampler.sweep, unmodified"
+    },
+    "safe_key": "x1_y6",
+    "sampler_class": "Sampler",
+    "source_digest": "0667ac58cab4e9bed604e8b86103e2f267f4dac36dc8d6d9e4c8a06ad097ca01",
+    "wall_seconds": 87.37
+  },
+  "baseline_manifest": "checkpoints/P6_baseline/p5_baseline_sha256.txt",
+  "created_utc": "2026-10-12T06:25:00.470243+00:00",
+  "criteria": "docs/P6_E2_criteria.md",
+  "experiment": "P6-C/E2",
+  "point": {
+    "criterion": "worst case: tau_int(order_dn)=1664, N_eff~10, insert_remove rate 0.003, largest measured chain gap (+1.29, +3.8 sigma)",
+    "x": 1.0,
+    "y": 6.0
+  },
+  "points": [
+    {
+      "arm": "C",
+      "cpu_seconds": 177.94,
+      "json": "results/p6_e2_armC_x1_y6.json",
+      "json_sha256": "1c0e8abfa155b30524d2e0afc3aef94090d04b435706206f9eed37395a027de4",
+      "key": "x=1.000000,y=6.000000",
+      "mean_sign": 1.0,
+      "n_meas_per_chain": 16000,
+      "npz": "results/p6_e2_armC_x1_y6.npz",
+      "npz_sha256": "b3e908dc17bd019185e1f76575f20fd210d5f3213516c1904c19b408bcaacca0",
+      "order_dn_pooled": 3.30553125,
+      "order_up_pooled": 3.513625,
+      "proposal_modification": {
+        "insert_remove_attempts_per_spin_per_sweep": 3,
+        "n_meas": "unchanged (16000 per chain)",
+        "other_moves": "unchanged"
+      },
+      "safe_key": "x1_y6",
+      "sampler_class": "ArmC",
+      "source_digest": "0667ac58cab4e9bed604e8b86103e2f267f4dac36dc8d6d9e4c8a06ad097ca01",
+      "wall_seconds": 190.38
+    }
+  ],
+  "source_digest": "0667ac58cab4e9bed604e8b86103e2f267f4dac36dc8d6d9e4c8a06ad097ca01"
+}

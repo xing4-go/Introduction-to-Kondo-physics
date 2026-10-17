@@ -1,0 +1,13 @@
+before: checkpoints/P5R_baseline/pre_repair_artifacts/p5_coarse.jsonl  (25 points)
+after : results/p5_coarse.jsonl  (25 points)
+
+BITWISE IDENTICAL: 4637 scalar values compared over 25 points, every one of them equal to the bit.
+  (5187 scalars are present in the two files; the difference is the 25 ``wall_seconds`` values, one per point.)
+  excluded, deliberately absent now : ['hf']
+  excluded, not a computed quantity : ['wall_seconds']
+  The repair removed a benchmark block and changed no solver number.  Every observable,
+  error, tau_int, N_eff, acceptance rate, order histogram, sign, validation flag and
+  parameter is identical in every bit.
+  before, top-level keys: ['acceptance', 'chi2_over_chains', 'config', 'hf', 'key', 'n_negative_sign', 'observables', 'order_histogram', 'params', 'sign', 'validation', 'wall_seconds']
+  after , top-level keys: ['acceptance', 'chi2_over_chains', 'config', 'key', 'n_negative_sign', 'observables', 'order_histogram', 'params', 'sign', 'validation', 'wall_seconds']
+  the only difference is ['hf']

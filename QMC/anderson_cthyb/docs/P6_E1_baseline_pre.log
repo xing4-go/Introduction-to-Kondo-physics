@@ -1,0 +1,10 @@
+baseline: E:\physics notes\condensed matter physics\Kondo effect\QMC\anderson_cthyb\checkpoints\P6_baseline\p5_baseline_sha256.txt
+  133 files recorded, 133 verified unchanged
+
+  added by P6 (4), expected:
+    tools/p6_audit.py
+    tools/p6_baseline_check.py
+    tools/p6_e1_analyze.py
+    tools/p6_e1_run.py
+
+VERDICT: P5 baseline intact  (133/133 files bit-identical, 4 P6 files added)

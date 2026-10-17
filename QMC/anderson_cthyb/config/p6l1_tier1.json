@@ -1,0 +1,22 @@
+{
+  "_stage": "P6-L1",
+  "_what": "Tier-1 exposure: the frozen P5 production exposure, with the chain count raised from 2 to 12 as the frozen P6-K Tier-1 design requires.",
+  "_unchanged_from": "config/p5_coarse.json (which is NOT modified): beta, gamma, D, n_bath, amplitude, p_complement, n_therm, n_meas, measure_every, rng.  The only difference from that file is the seed list.",
+  "_seeds": "101 and 102 are the accepted P6-G/P6-H seeds and MUST stay first: the anchor check compares chain0 and chain1 against results/p6g_ladder_armD_ntau{64,128}.npz and results/p6h_arm_e_ntau128.npz channel by channel.  103-112 are new independent chains, i.e. the same sampler at the same point with a different root seed -- never the same chain run longer (P6-J S5': more chains, not longer ones).",
+  "_n_tau": "ignored by tools/p6l1_run.py, which takes the rung from the pre-registered ladder {64, 96, 128}; recorded here because ScanConfig requires the field and 64 is the reference rung.",
+  "_x_y": "required by tools/p5_run.config_from_json; the point list actually run is the pre-registered trio in docs/P6_L1_design.md.",
+  "beta": 10.0,
+  "n_tau": 64,
+  "gamma": 1.0,
+  "D": 10.0,
+  "n_bath": 4,
+  "amplitude": 2.0,
+  "p_complement": 1.0,
+  "seeds": [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112],
+  "n_therm": 3000,
+  "n_meas": 16000,
+  "measure_every": 1,
+  "rng": "numpy.random.PCG64(SeedSequence(seed).spawn(n))",
+  "x": [1.0, 0.0],
+  "y": [6.0, 1.0]
+}

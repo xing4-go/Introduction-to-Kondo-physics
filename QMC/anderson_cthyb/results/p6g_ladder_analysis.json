@@ -1,0 +1,140 @@
+{
+  "M_loc^2_ED_continuum": 0.2936310545,
+  "T1_armC": {
+    "PASS_intended": false,
+    "PASS_literal": false,
+    "clause_1_slope_resolved_2sigma": false,
+    "clause_2_as_intended_same_sign": false,
+    "clause_2_as_written_opposite_signs": true,
+    "clause_3_half_the_offset": true,
+    "delta": [
+      0.031021289250000028,
+      -0.0021276365312499768,
+      0.005205615421875032
+    ],
+    "delta_at_h64": -0.0021276365312499768,
+    "fit": {
+      "a": -0.007704510734093673,
+      "b": 0.10136084850632948,
+      "chi2": 1.784442361773948,
+      "chi2_per_dof": 1.784442361773948,
+      "dof": 1,
+      "sigma_a": 0.011379424176813835,
+      "sigma_b": 0.06792189877318558
+    },
+    "h": [
+      0.3125,
+      0.15625,
+      0.078125
+    ],
+    "reading_disagrees": false,
+    "shrinkage_fraction": 7.443767930516518,
+    "sigma": [
+      0.013744970123215933,
+      0.009573304485562917,
+      0.00817758444268301
+    ]
+  },
+  "T1_armD": {
+    "PASS_intended": true,
+    "PASS_literal": false,
+    "clause_1_slope_resolved_2sigma": true,
+    "clause_2_as_intended_same_sign": true,
+    "clause_2_as_written_opposite_signs": false,
+    "clause_3_half_the_offset": true,
+    "delta": [
+      0.045152148625,
+      0.013154590031250024,
+      -0.0007895017656249781
+    ],
+    "delta_at_h64": 0.013154590031250024,
+    "fit": {
+      "a": -0.016739183283293754,
+      "b": 0.19689437611309787,
+      "chi2": 0.06006261907564345,
+      "chi2_per_dof": 0.06006261907564345,
+      "dof": 1,
+      "sigma_a": 0.005524665735625245,
+      "sigma_b": 0.028127853117268495
+    },
+    "h": [
+      0.3125,
+      0.15625,
+      0.078125
+    ],
+    "reading_disagrees": true,
+    "shrinkage_fraction": 2.338708100715177,
+    "sigma": [
+      0.004975579448513296,
+      0.0044568442899993324,
+      0.00440534938085802
+    ]
+  },
+  "T2_armC": {
+    "applicable": true,
+    "delta_h128": 0.005205615421875032,
+    "delta_h32": 0.031021289250000028,
+    "difference": 0.025815673828124996,
+    "h_independent_within_2sigma": true,
+    "sigma_difference": 0.015993657836946177,
+    "z": 1.6141194272950778
+  },
+  "T2_armD": {
+    "applicable": true,
+    "delta_h128": -0.0007895017656249781,
+    "delta_h32": 0.045152148625,
+    "difference": 0.04594165039062498,
+    "h_independent_within_2sigma": false,
+    "sigma_difference": 0.006645561978937072,
+    "z": 6.913132483939776
+  },
+  "T3": {
+    "per_rung": {
+      "128": {
+        "M_C": 0.298836669921875,
+        "M_D": 0.292841552734375,
+        "difference": -0.00599511718750001,
+        "resolved_2sigma": false,
+        "sigma_C": 0.00817758444268301,
+        "sigma_D": 0.00440534938085802,
+        "sigma_difference": 0.009288702303585649,
+        "z": -0.6454203172369685
+      },
+      "32": {
+        "M_C": 0.32465234375,
+        "M_D": 0.338783203125,
+        "difference": 0.014130859374999971,
+        "resolved_2sigma": false,
+        "sigma_C": 0.013744970123215933,
+        "sigma_D": 0.004975579448513296,
+        "sigma_difference": 0.014617817707734848,
+        "z": 0.9666873440022987
+      },
+      "64": {
+        "M_C": 0.29150341796875,
+        "M_D": 0.30678564453125,
+        "difference": 0.015282226562500001,
+        "resolved_2sigma": false,
+        "sigma_C": 0.009573304485562917,
+        "sigma_D": 0.0044568442899993324,
+        "sigma_difference": 0.010559906240047717,
+        "z": 1.4471933950079225
+      }
+    },
+    "resolved_at_some_rung": false
+  },
+  "budget": {
+    "authorised_max_seconds": 1200.0,
+    "sampler_wall_seconds_total": 290.84,
+    "workers": 2
+  },
+  "created_utc": "2026-10-12T08:35:00.150557+00:00",
+  "criteria": "docs/P6_G_criteria.md",
+  "criteria_sha256": "aff9a7370bee295513e7137bec9ac39da7dc53e42f10ae869f6c17054f509db9",
+  "experiment": "P6-G",
+  "ladder_sha256": {
+    "C": "e89ea602b2e5f6c85f53ac20b0bf4631d2946d94df1f78798d6ccf93ba11de25",
+    "D": "3ed8b51cd4c748b06dc7644d7a353790e437918ab9be0c7ce3878125765e610a"
+  },
+  "task": "section 3 analysis"
+}

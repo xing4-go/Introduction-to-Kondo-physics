@@ -1,0 +1,136 @@
+{
+  "all_priors_intact": true,
+  "checkpoint": {
+    "beyond_p5_baseline": 206,
+    "created_utc": "2026-10-12T15:37:51.761783+00:00",
+    "excluded_self_reference": [
+      "results/p6j_checkpoint.json"
+    ],
+    "files": 339,
+    "in_p5_baseline": 133,
+    "path": "checkpoints/P6_J_manifest/p6j_artifacts_sha256_v1.txt",
+    "self_check": {
+      "changed": [],
+      "clean": true,
+      "missing": [],
+      "ok": 339,
+      "recorded": 339
+    }
+  },
+  "created_utc": "2026-10-12T15:37:51.753215+00:00",
+  "frozen_p6i_text": {
+    "docs/P6_I_decision_report.md": {
+      "n_sections": 7,
+      "sections": {
+        "## 0. Verdict summary": "36a70f311481eb66d59274da25215b1eba98fc7933dc303615c6a99914273302",
+        "## 1. Provenance preservation (\u00a72) \u2014 verification results": "60624912e96712213b85419b465e20d7ff7a477e01878b601f142376e126cb25",
+        "## 2. Section 6 \u2014 production sampler assessment (Arm E)": "0f72488b7d55ece2e38757bbea5cdb3820a59bc726a6b05f09228a2afd5d89f7",
+        "## 3. Section 5 \u2014 the frozen S1\u2013S6, applied as written": "dd4116f188f44ce214a5a06397349bf1d3fc4ab9d8759737d6a7b8a56731c573",
+        "## 4. The eight \u00a79 gate questions": "91d7d27d5ca1c71cd56905183dbfa1d72507aaea13404fba7c9371b525bbd946",
+        "## 5. What P6-I does not do": "9fdd3c28b4dc4c2c0ce85c9a5fcc6d4c0797388ed3e620520e78ccdde99ad6c0",
+        "## 6. Budget and provenance": "e2340d3bdd3eb2abae04979c9e645d886d09e796af074f9e841d620970119c06"
+      },
+      "why": "the S5 FAIL statement, the stage verdict and the eight gate answers"
+    },
+    "docs/P6_I_revised_criteria.md": {
+      "n_sections": 6,
+      "sections": {
+        "## 1. What was actually wrong with C2": "5250b905017a19f4e5c1fd55812bbe8bb5775a64303a546ac00771638878c2b6",
+        "## 2. Design rules, fixed in advance": "9f7223123cb0c69090ad1beb97bd6d59715212bde7d95a63b728a8995ce100cb",
+        "## 3. The revised criterion: S1\u2013S6": "44c62e30e5f76f590f72b4a4c1efcf91a504385c0d019d5656011e863d921c26",
+        "## 4. Pre-declared numbers": "ce6cc30225e0abf7892242091e3b82ddb6ececc639aeda61afdd1330e87f68a5",
+        "## 5. What this revision does not do": "7770ed9f08da398d696fb3cd77c36e9738db758a8b20866f37b59b09ddc34931",
+        "## 6. Freeze record": "a22156b2e6281ae58f144d63d0e3e87da92c63cfb28e9f837fe1f38aa4facd69"
+      },
+      "why": "the S1-S6 definitions, the decision rule and the pre-declared section-4 numbers"
+    }
+  },
+  "new_sampling": false,
+  "note": "P6-J audits P6-I's S5 failure.  Nothing here edits S5, and P6-I is not relabelled PASS.  The P6-I criteria and verdict are hashed so that a later edit is locatable.",
+  "prior_manifests": {
+    "p5_baseline": {
+      "changed": [],
+      "declared_changes": [],
+      "intact": true,
+      "missing": [],
+      "ok": 133,
+      "path": "checkpoints/P6_baseline/p5_baseline_sha256.txt",
+      "recorded": 133,
+      "sha256": "4c19e4afcf3d182f664f097014759f1754c89f87f9e583c3231e956cfa1b9dcf",
+      "undeclared_changes": []
+    },
+    "p6h_v1": {
+      "changed": [],
+      "declared_changes": [],
+      "intact": true,
+      "missing": [],
+      "ok": 308,
+      "path": "checkpoints/P6_H_manifest/p6_artifacts_sha256.txt",
+      "recorded": 308,
+      "sha256": "deba4302594952e19dfd7b244818aa748f00abc525893aba88ded2ae7a1c6ab7",
+      "undeclared_changes": []
+    },
+    "p6h_v2": {
+      "changed": [],
+      "declared_changes": [],
+      "intact": true,
+      "missing": [],
+      "ok": 319,
+      "path": "checkpoints/P6_H_manifest/p6_artifacts_sha256_v2.txt",
+      "recorded": 319,
+      "sha256": "d569b77105101b6d6df2a8eadf974cc162f8bb23985f10978bea8542f428c459",
+      "undeclared_changes": []
+    },
+    "p6i_v1": {
+      "changed": [
+        {
+          "now": "6a51cc3e68f895ad073618b4db2d897cb5261fbe46965ea12799d14e76d24047",
+          "path": "tools/p6i_checkpoint.py",
+          "recorded": "78fd47ff64949ce33032bfa3a9f1e4d2dab002878146035da95f82126b734e23"
+        },
+        {
+          "now": "caad5a499f39f93f208ab31dd9cac26c4622fe7cdd1e36e21af85482ac80100a",
+          "path": "tools/p6i_return_time.py",
+          "recorded": "790b9406ef78a35d6b7b52c6490e8fd8017e68b9594cc7040af91b0abb07b1f0"
+        }
+      ],
+      "declared_changes": [
+        {
+          "declared_by": "p6i_v1",
+          "now": "6a51cc3e68f895ad073618b4db2d897cb5261fbe46965ea12799d14e76d24047",
+          "path": "tools/p6i_checkpoint.py",
+          "reason": "this tool itself.  The v2 verification mode was added after the v1 run because the v1 manifest cannot contain a hash of the checker's final state; hashing the checker is self-referential.  Its final hash is in the v2 manifest.",
+          "recorded": "78fd47ff64949ce33032bfa3a9f1e4d2dab002878146035da95f82126b734e23"
+        },
+        {
+          "declared_by": "p6i_v1",
+          "now": "caad5a499f39f93f208ab31dd9cac26c4622fe7cdd1e36e21af85482ac80100a",
+          "path": "tools/p6i_return_time.py",
+          "reason": "instrument repair, made before the experiment ran and recorded in the artifact it produced (results/p6i_return_time.json -> instrument_repair: run_replicated gained a mode='exit' branch, data_seen_before_repair = none), plus the sector-label pre-flight comparison fixed before the successful launch (the failed launch bv94joqn9 consumed zero sweeps).  Section 5 freezes the *criteria* before data -- verified separately below -- it does not freeze the instrument.",
+          "recorded": "790b9406ef78a35d6b7b52c6490e8fd8017e68b9594cc7040af91b0abb07b1f0"
+        }
+      ],
+      "intact": true,
+      "missing": [],
+      "ok": 324,
+      "path": "checkpoints/P6_I_manifest/p6i_artifacts_sha256_v1.txt",
+      "recorded": 326,
+      "sha256": "7c7c6f45b5ac96e81306174e040350399a9f8c9713dcd862542e0f51faacac76",
+      "undeclared_changes": []
+    },
+    "p6i_v2": {
+      "changed": [],
+      "declared_changes": [],
+      "intact": true,
+      "missing": [],
+      "ok": 336,
+      "path": "checkpoints/P6_I_manifest/p6i_artifacts_sha256_v2.txt",
+      "recorded": 336,
+      "sha256": "c1fccb7eff741abc1ebcf5e67179fce8f3559d26ea6510138bcc87d6b7520971",
+      "undeclared_changes": []
+    }
+  },
+  "required_substrings_present": true,
+  "section": "1 -- preserve evidence",
+  "stage": "P6-J"
+}

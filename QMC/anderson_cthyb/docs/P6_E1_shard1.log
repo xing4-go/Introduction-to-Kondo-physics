@@ -1,0 +1,5 @@
+P6-C/E1: 5 points, shard 1/2 owns 2 [x1_y3, x0.5_y6]; beta=10.0 n_tau=64 n_therm=3000 n_meas=16000 seeds=[101, 102]
+  [1/2] x=1.000000,y=3.000000  <k_up>=2.9357 <k_dn>=3.3835  <sign>=1.000000  (104s)
+  [2/2] x=0.500000,y=6.000000  <k_up>=2.4951 <k_dn>=2.7157  <sign>=1.000000  (39s)
+shard 1/2: 2 points -> results\p6_e1_manifest_shard1.json
+SHARD1 EXIT=0

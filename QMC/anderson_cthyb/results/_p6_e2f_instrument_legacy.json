@@ -1,0 +1,1267 @@
+{
+  "bitwise_verification": {
+    "all_bitwise": true,
+    "channels": {
+      "ch0/k_dn": true,
+      "ch0/k_up": true,
+      "ch0/l_dn": true,
+      "ch0/l_single": true,
+      "ch0/l_up": true,
+      "ch0/l_up_dn": true,
+      "ch0/sign": true,
+      "ch1/k_dn": true,
+      "ch1/k_up": true,
+      "ch1/l_dn": true,
+      "ch1/l_single": true,
+      "ch1/l_up": true,
+      "ch1/l_up_dn": true,
+      "ch1/sign": true
+    }
+  },
+  "check": "proposal frequency vs conditional acceptance, resolved by sector",
+  "config": {
+    "amplitude": 2.0,
+    "measure_every": 1,
+    "n_meas": 16000,
+    "n_therm": 3000,
+    "p_complement": 1.0,
+    "seeds": [
+      101,
+      102
+    ]
+  },
+  "created_utc": "2026-10-12T07:02:14.495900+00:00",
+  "experiment": "P6-C/E2-F",
+  "note": "Accounting only -- no physics is changed and src/ is untouched.  The recording subclass re-implements Sampler._do with no RNG change and is verified bitwise against results/p6_e1_x1_y6.npz before any number here is used.",
+  "point": {
+    "U": 6.0,
+    "beta": 10.0,
+    "eps_d": -6.0,
+    "n_tau": 64,
+    "x": 1.0,
+    "y": 6.0
+  },
+  "protocols": {
+    "A": {
+      "accounting": {
+        "complement/dn/k=0[empty]": {
+          "accept": 32,
+          "attempt": 32,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 32,
+          "void": 0
+        },
+        "complement/dn/k=0[full]": {
+          "accept": 32,
+          "attempt": 2722,
+          "logr_n": 2690,
+          "logr_sum": -80906.25,
+          "valid": 2722,
+          "void": 0
+        },
+        "complement/dn/k=1": {
+          "accept": 135,
+          "attempt": 1984,
+          "logr_n": 1849,
+          "logr_sum": -36765.0,
+          "valid": 1984,
+          "void": 0
+        },
+        "complement/dn/k=2": {
+          "accept": 282,
+          "attempt": 3743,
+          "logr_n": 3461,
+          "logr_sum": -42186.5625,
+          "valid": 3743,
+          "void": 0
+        },
+        "complement/dn/k=>=3": {
+          "accept": 542,
+          "attempt": 4100,
+          "logr_n": 3558,
+          "logr_sum": -29963.4375,
+          "valid": 4100,
+          "void": 0
+        },
+        "complement/dn/other_full": {
+          "accept": 891,
+          "attempt": 1937,
+          "frac_sum": 1881.953125
+        },
+        "complement/dn/other_half": {
+          "accept": 131,
+          "attempt": 8188,
+          "frac_sum": 7029.6875
+        },
+        "complement/dn/other_low": {
+          "accept": 1,
+          "attempt": 2456,
+          "frac_sum": 365.15625
+        },
+        "complement/up/k=0[empty]": {
+          "accept": 10,
+          "attempt": 10,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 10,
+          "void": 0
+        },
+        "complement/up/k=0[full]": {
+          "accept": 20,
+          "attempt": 300,
+          "logr_n": 280,
+          "logr_sum": -8950.3125,
+          "valid": 300,
+          "void": 0
+        },
+        "complement/up/k=1": {
+          "accept": 156,
+          "attempt": 871,
+          "logr_n": 715,
+          "logr_sum": -14008.125,
+          "valid": 871,
+          "void": 0
+        },
+        "complement/up/k=2": {
+          "accept": 336,
+          "attempt": 1810,
+          "logr_n": 1474,
+          "logr_sum": -17692.5,
+          "valid": 1810,
+          "void": 0
+        },
+        "complement/up/k=>=3": {
+          "accept": 3897,
+          "attempt": 9665,
+          "logr_n": 5768,
+          "logr_sum": -27735.9375,
+          "valid": 9665,
+          "void": 0
+        },
+        "complement/up/other_full": {
+          "accept": 4115,
+          "attempt": 6431,
+          "frac_sum": 6310.109375
+        },
+        "complement/up/other_half": {
+          "accept": 304,
+          "attempt": 5611,
+          "frac_sum": 4992.6875
+        },
+        "complement/up/other_low": {
+          "accept": 0,
+          "attempt": 614,
+          "frac_sum": 72.453125
+        },
+        "insert_remove/dn/k=0[empty]": {
+          "accept": 18,
+          "attempt": 97,
+          "logr_n": 32,
+          "logr_sum": -190.2751176511042,
+          "valid": 50,
+          "void": 47
+        },
+        "insert_remove/dn/k=0[full]": {
+          "accept": 0,
+          "attempt": 8073,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 0,
+          "void": 8073
+        },
+        "insert_remove/dn/k=1": {
+          "accept": 34,
+          "attempt": 6056,
+          "logr_n": 3022,
+          "logr_sum": -71016.26242511217,
+          "valid": 3056,
+          "void": 3000
+        },
+        "insert_remove/dn/k=2": {
+          "accept": 36,
+          "attempt": 11163,
+          "logr_n": 5587,
+          "logr_sum": -90865.32079741987,
+          "valid": 5623,
+          "void": 5540
+        },
+        "insert_remove/dn/k=>=3": {
+          "accept": 94,
+          "attempt": 12609,
+          "logr_n": 6243,
+          "logr_sum": -81118.84326759358,
+          "valid": 6337,
+          "void": 6272
+        },
+        "insert_remove/up/k=0[empty]": {
+          "accept": 10,
+          "attempt": 52,
+          "logr_n": 15,
+          "logr_sum": -66.7221262783267,
+          "valid": 25,
+          "void": 27
+        },
+        "insert_remove/up/k=0[full]": {
+          "accept": 0,
+          "attempt": 897,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 0,
+          "void": 897
+        },
+        "insert_remove/up/k=1": {
+          "accept": 29,
+          "attempt": 2612,
+          "logr_n": 1343,
+          "logr_sum": -26619.161067345667,
+          "valid": 1372,
+          "void": 1240
+        },
+        "insert_remove/up/k=2": {
+          "accept": 71,
+          "attempt": 5456,
+          "logr_n": 2820,
+          "logr_sum": -41859.66864402158,
+          "valid": 2891,
+          "void": 2565
+        },
+        "insert_remove/up/k=>=3": {
+          "accept": 548,
+          "attempt": 28981,
+          "logr_n": 14229,
+          "logr_sum": -122695.03595314217,
+          "valid": 14777,
+          "void": 14204
+        },
+        "pair_complement/both/k=(0,0)[empty,full]": {
+          "accept": 10,
+          "attempt": 10,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 10,
+          "void": 0
+        },
+        "pair_complement/both/k=(0,0)[full,empty]": {
+          "accept": 8,
+          "attempt": 8,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 8,
+          "void": 0
+        },
+        "pair_complement/both/k=(0,0)[full,full]": {
+          "accept": 0,
+          "attempt": 7,
+          "logr_n": 7,
+          "logr_sum": -420.0,
+          "valid": 7,
+          "void": 0
+        },
+        "pair_complement/both/k=(0,1)[empty,-]": {
+          "accept": 8,
+          "attempt": 8,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 8,
+          "void": 0
+        },
+        "pair_complement/both/k=(0,1)[full,-]": {
+          "accept": 2,
+          "attempt": 54,
+          "logr_n": 52,
+          "logr_sum": -1861.875,
+          "valid": 54,
+          "void": 0
+        },
+        "pair_complement/both/k=(0,2)[empty,-]": {
+          "accept": 4,
+          "attempt": 4,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 4,
+          "void": 0
+        },
+        "pair_complement/both/k=(0,2)[full,-]": {
+          "accept": 2,
+          "attempt": 106,
+          "logr_n": 104,
+          "logr_sum": -3000.9375,
+          "valid": 106,
+          "void": 0
+        },
+        "pair_complement/both/k=(0,>=3)[full,-]": {
+          "accept": 0,
+          "attempt": 119,
+          "logr_n": 119,
+          "logr_sum": -3052.5,
+          "valid": 119,
+          "void": 0
+        },
+        "pair_complement/both/k=(1,0)[-,empty]": {
+          "accept": 16,
+          "attempt": 16,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 16,
+          "void": 0
+        },
+        "pair_complement/both/k=(1,0)[-,full]": {
+          "accept": 15,
+          "attempt": 124,
+          "logr_n": 109,
+          "logr_sum": -4217.8125,
+          "valid": 124,
+          "void": 0
+        },
+        "pair_complement/both/k=(1,1)": {
+          "accept": 21,
+          "attempt": 98,
+          "logr_n": 77,
+          "logr_sum": -3255.9375,
+          "valid": 98,
+          "void": 0
+        },
+        "pair_complement/both/k=(1,2)": {
+          "accept": 11,
+          "attempt": 209,
+          "logr_n": 198,
+          "logr_sum": -9171.5625,
+          "valid": 209,
+          "void": 0
+        },
+        "pair_complement/both/k=(1,>=3)": {
+          "accept": 3,
+          "attempt": 453,
+          "logr_n": 450,
+          "logr_sum": -18015.9375,
+          "valid": 453,
+          "void": 0
+        },
+        "pair_complement/both/k=(2,0)[-,empty]": {
+          "accept": 5,
+          "attempt": 5,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 5,
+          "void": 0
+        },
+        "pair_complement/both/k=(2,0)[-,full]": {
+          "accept": 3,
+          "attempt": 176,
+          "logr_n": 173,
+          "logr_sum": -5080.3125,
+          "valid": 176,
+          "void": 0
+        },
+        "pair_complement/both/k=(2,1)": {
+          "accept": 20,
+          "attempt": 369,
+          "logr_n": 349,
+          "logr_sum": -15349.6875,
+          "valid": 369,
+          "void": 0
+        },
+        "pair_complement/both/k=(2,2)": {
+          "accept": 25,
+          "attempt": 321,
+          "logr_n": 296,
+          "logr_sum": -13729.6875,
+          "valid": 321,
+          "void": 0
+        },
+        "pair_complement/both/k=(2,>=3)": {
+          "accept": 10,
+          "attempt": 996,
+          "logr_n": 986,
+          "logr_sum": -40501.875,
+          "valid": 996,
+          "void": 0
+        },
+        "pair_complement/both/k=(>=3,0)[-,empty]": {
+          "accept": 1,
+          "attempt": 1,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 1,
+          "void": 0
+        },
+        "pair_complement/both/k=(>=3,0)[-,full]": {
+          "accept": 2,
+          "attempt": 2393,
+          "logr_n": 2391,
+          "logr_sum": -72473.4375,
+          "valid": 2393,
+          "void": 0
+        },
+        "pair_complement/both/k=(>=3,1)": {
+          "accept": 14,
+          "attempt": 1522,
+          "logr_n": 1508,
+          "logr_sum": -55604.0625,
+          "valid": 1522,
+          "void": 0
+        },
+        "pair_complement/both/k=(>=3,2)": {
+          "accept": 21,
+          "attempt": 3114,
+          "logr_n": 3093,
+          "logr_sum": -132907.5,
+          "valid": 3114,
+          "void": 0
+        },
+        "pair_complement/both/k=(>=3,>=3)": {
+          "accept": 12,
+          "attempt": 2648,
+          "logr_n": 2636,
+          "logr_sum": -110784.375,
+          "valid": 2648,
+          "void": 0
+        },
+        "shift/dn/k=0[empty]": {
+          "accept": 0,
+          "attempt": 95,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 0,
+          "void": 95
+        },
+        "shift/dn/k=0[full]": {
+          "accept": 0,
+          "attempt": 8073,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 0,
+          "void": 8073
+        },
+        "shift/dn/k=1": {
+          "accept": 770,
+          "attempt": 6056,
+          "logr_n": 5075,
+          "logr_sum": -66583.3782518704,
+          "valid": 5845,
+          "void": 211
+        },
+        "shift/dn/k=2": {
+          "accept": 1248,
+          "attempt": 11164,
+          "logr_n": 4399,
+          "logr_sum": -27585.110243207302,
+          "valid": 5647,
+          "void": 5517
+        },
+        "shift/dn/k=>=3": {
+          "accept": 1366,
+          "attempt": 12610,
+          "logr_n": 4058,
+          "logr_sum": -19402.448417441265,
+          "valid": 5424,
+          "void": 7186
+        },
+        "shift/up/k=0[empty]": {
+          "accept": 0,
+          "attempt": 50,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 0,
+          "void": 50
+        },
+        "shift/up/k=0[full]": {
+          "accept": 0,
+          "attempt": 897,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 0,
+          "void": 897
+        },
+        "shift/up/k=1": {
+          "accept": 363,
+          "attempt": 2612,
+          "logr_n": 2156,
+          "logr_sum": -26227.676060033697,
+          "valid": 2519,
+          "void": 93
+        },
+        "shift/up/k=2": {
+          "accept": 696,
+          "attempt": 5456,
+          "logr_n": 2156,
+          "logr_sum": -12001.188844682478,
+          "valid": 2852,
+          "void": 2604
+        },
+        "shift/up/k=>=3": {
+          "accept": 3232,
+          "attempt": 28983,
+          "logr_n": 7199,
+          "logr_sum": -27933.592205813384,
+          "valid": 10431,
+          "void": 18552
+        },
+        "trans/complement/dn/0[empty]->0[full]": {
+          "n": 32
+        },
+        "trans/complement/dn/0[full]->0[empty]": {
+          "n": 32
+        },
+        "trans/complement/dn/1->1": {
+          "n": 135
+        },
+        "trans/complement/dn/2->2": {
+          "n": 282
+        },
+        "trans/complement/dn/>=3->>=3": {
+          "n": 542
+        },
+        "trans/complement/up/0[empty]->0[full]": {
+          "n": 10
+        },
+        "trans/complement/up/0[full]->0[empty]": {
+          "n": 20
+        },
+        "trans/complement/up/1->1": {
+          "n": 156
+        },
+        "trans/complement/up/2->2": {
+          "n": 336
+        },
+        "trans/complement/up/>=3->>=3": {
+          "n": 3897
+        },
+        "trans/insert_remove/dn/0[empty]->1": {
+          "n": 18
+        },
+        "trans/insert_remove/dn/1->0[empty]": {
+          "n": 16
+        },
+        "trans/insert_remove/dn/1->2": {
+          "n": 18
+        },
+        "trans/insert_remove/dn/2->1": {
+          "n": 16
+        },
+        "trans/insert_remove/dn/2->>=3": {
+          "n": 20
+        },
+        "trans/insert_remove/dn/>=3->2": {
+          "n": 19
+        },
+        "trans/insert_remove/dn/>=3->>=3": {
+          "n": 75
+        },
+        "trans/insert_remove/up/0[empty]->1": {
+          "n": 10
+        },
+        "trans/insert_remove/up/1->0[empty]": {
+          "n": 8
+        },
+        "trans/insert_remove/up/1->2": {
+          "n": 21
+        },
+        "trans/insert_remove/up/2->1": {
+          "n": 19
+        },
+        "trans/insert_remove/up/2->>=3": {
+          "n": 52
+        },
+        "trans/insert_remove/up/>=3->2": {
+          "n": 50
+        },
+        "trans/insert_remove/up/>=3->>=3": {
+          "n": 498
+        },
+        "trans/pair_complement/both/(0,0)[empty,full]->(0,0)[full,empty]": {
+          "n": 10
+        },
+        "trans/pair_complement/both/(0,0)[full,empty]->(0,0)[empty,full]": {
+          "n": 8
+        },
+        "trans/pair_complement/both/(0,1)[empty,-]->(0,1)[full,-]": {
+          "n": 8
+        },
+        "trans/pair_complement/both/(0,1)[full,-]->(0,1)[empty,-]": {
+          "n": 2
+        },
+        "trans/pair_complement/both/(0,2)[empty,-]->(0,2)[full,-]": {
+          "n": 4
+        },
+        "trans/pair_complement/both/(0,2)[full,-]->(0,2)[empty,-]": {
+          "n": 2
+        },
+        "trans/pair_complement/both/(1,0)[-,empty]->(1,0)[-,full]": {
+          "n": 16
+        },
+        "trans/pair_complement/both/(1,0)[-,full]->(1,0)[-,empty]": {
+          "n": 15
+        },
+        "trans/pair_complement/both/(1,1)->(1,1)": {
+          "n": 21
+        },
+        "trans/pair_complement/both/(1,2)->(1,2)": {
+          "n": 11
+        },
+        "trans/pair_complement/both/(1,>=3)->(1,>=3)": {
+          "n": 3
+        },
+        "trans/pair_complement/both/(2,0)[-,empty]->(2,0)[-,full]": {
+          "n": 5
+        },
+        "trans/pair_complement/both/(2,0)[-,full]->(2,0)[-,empty]": {
+          "n": 3
+        },
+        "trans/pair_complement/both/(2,1)->(2,1)": {
+          "n": 20
+        },
+        "trans/pair_complement/both/(2,2)->(2,2)": {
+          "n": 25
+        },
+        "trans/pair_complement/both/(2,>=3)->(2,>=3)": {
+          "n": 10
+        },
+        "trans/pair_complement/both/(>=3,0)[-,empty]->(>=3,0)[-,full]": {
+          "n": 1
+        },
+        "trans/pair_complement/both/(>=3,0)[-,full]->(>=3,0)[-,empty]": {
+          "n": 2
+        },
+        "trans/pair_complement/both/(>=3,1)->(>=3,1)": {
+          "n": 14
+        },
+        "trans/pair_complement/both/(>=3,2)->(>=3,2)": {
+          "n": 21
+        },
+        "trans/pair_complement/both/(>=3,>=3)->(>=3,>=3)": {
+          "n": 12
+        },
+        "trans/shift/dn/1->1": {
+          "n": 770
+        },
+        "trans/shift/dn/2->2": {
+          "n": 1248
+        },
+        "trans/shift/dn/>=3->>=3": {
+          "n": 1366
+        },
+        "trans/shift/up/1->1": {
+          "n": 363
+        },
+        "trans/shift/up/2->2": {
+          "n": 696
+        },
+        "trans/shift/up/>=3->>=3": {
+          "n": 3232
+        }
+      },
+      "m1_repeats": 1,
+      "total_attempts_2_chains": 189990,
+      "wall_seconds": 68.97686171531677
+    },
+    "C": {
+      "accounting": {
+        "complement/dn/k=0[empty]": {
+          "accept": 3,
+          "attempt": 3,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 3,
+          "void": 0
+        },
+        "complement/dn/k=0[full]": {
+          "accept": 5,
+          "attempt": 187,
+          "logr_n": 182,
+          "logr_sum": -5213.4375,
+          "valid": 187,
+          "void": 0
+        },
+        "complement/dn/k=1": {
+          "accept": 74,
+          "attempt": 1110,
+          "logr_n": 1036,
+          "logr_sum": -20944.6875,
+          "valid": 1110,
+          "void": 0
+        },
+        "complement/dn/k=2": {
+          "accept": 224,
+          "attempt": 3111,
+          "logr_n": 2887,
+          "logr_sum": -32638.125,
+          "valid": 3111,
+          "void": 0
+        },
+        "complement/dn/k=>=3": {
+          "accept": 1166,
+          "attempt": 8170,
+          "logr_n": 7004,
+          "logr_sum": -49460.625,
+          "valid": 8170,
+          "void": 0
+        },
+        "complement/dn/other_full": {
+          "accept": 1265,
+          "attempt": 2844,
+          "frac_sum": 2763.0
+        },
+        "complement/dn/other_half": {
+          "accept": 207,
+          "attempt": 8922,
+          "frac_sum": 7765.609375
+        },
+        "complement/dn/other_low": {
+          "accept": 0,
+          "attempt": 815,
+          "frac_sum": 108.5
+        },
+        "complement/up/k=0[empty]": {
+          "accept": 8,
+          "attempt": 8,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 8,
+          "void": 0
+        },
+        "complement/up/k=0[full]": {
+          "accept": 5,
+          "attempt": 444,
+          "logr_n": 439,
+          "logr_sum": -14182.5,
+          "valid": 444,
+          "void": 0
+        },
+        "complement/up/k=1": {
+          "accept": 72,
+          "attempt": 1023,
+          "logr_n": 951,
+          "logr_sum": -17275.3125,
+          "valid": 1023,
+          "void": 0
+        },
+        "complement/up/k=2": {
+          "accept": 231,
+          "attempt": 1947,
+          "logr_n": 1716,
+          "logr_sum": -20820.9375,
+          "valid": 1947,
+          "void": 0
+        },
+        "complement/up/k=>=3": {
+          "accept": 1100,
+          "attempt": 9234,
+          "logr_n": 8134,
+          "logr_sum": -54158.4375,
+          "valid": 9234,
+          "void": 0
+        },
+        "complement/up/other_full": {
+          "accept": 1146,
+          "attempt": 3031,
+          "frac_sum": 2932.375
+        },
+        "complement/up/other_half": {
+          "accept": 270,
+          "attempt": 8747,
+          "frac_sum": 7685.90625
+        },
+        "complement/up/other_low": {
+          "accept": 0,
+          "attempt": 878,
+          "frac_sum": 119.46875
+        },
+        "insert_remove/dn/k=0[empty]": {
+          "accept": 15,
+          "attempt": 109,
+          "logr_n": 33,
+          "logr_sum": -212.80247161792832,
+          "valid": 48,
+          "void": 61
+        },
+        "insert_remove/dn/k=0[full]": {
+          "accept": 0,
+          "attempt": 1782,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 0,
+          "void": 1782
+        },
+        "insert_remove/dn/k=1": {
+          "accept": 56,
+          "attempt": 10114,
+          "logr_n": 5066,
+          "logr_sum": -119131.1099739889,
+          "valid": 5122,
+          "void": 4992
+        },
+        "insert_remove/dn/k=2": {
+          "accept": 114,
+          "attempt": 28892,
+          "logr_n": 14395,
+          "logr_sum": -241436.76232268274,
+          "valid": 14509,
+          "void": 14383
+        },
+        "insert_remove/dn/k=>=3": {
+          "accept": 583,
+          "attempt": 73097,
+          "logr_n": 36409,
+          "logr_sum": -404707.8852687889,
+          "valid": 36992,
+          "void": 36105
+        },
+        "insert_remove/up/k=0[empty]": {
+          "accept": 22,
+          "attempt": 97,
+          "logr_n": 30,
+          "logr_sum": -201.2864586601299,
+          "valid": 52,
+          "void": 45
+        },
+        "insert_remove/up/k=0[full]": {
+          "accept": 0,
+          "attempt": 4104,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 0,
+          "void": 4104
+        },
+        "insert_remove/up/k=1": {
+          "accept": 58,
+          "attempt": 9398,
+          "logr_n": 4721,
+          "logr_sum": -98687.54583756256,
+          "valid": 4779,
+          "void": 4619
+        },
+        "insert_remove/up/k=2": {
+          "accept": 97,
+          "attempt": 17585,
+          "logr_n": 8872,
+          "logr_sum": -137015.31961107423,
+          "valid": 8969,
+          "void": 8616
+        },
+        "insert_remove/up/k=>=3": {
+          "accept": 588,
+          "attempt": 82810,
+          "logr_n": 41358,
+          "logr_sum": -449415.33939975785,
+          "valid": 41946,
+          "void": 40864
+        },
+        "pair_complement/both/k=(0,0)[empty,full]": {
+          "accept": 5,
+          "attempt": 5,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 5,
+          "void": 0
+        },
+        "pair_complement/both/k=(0,0)[full,empty]": {
+          "accept": 5,
+          "attempt": 5,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 5,
+          "void": 0
+        },
+        "pair_complement/both/k=(0,0)[full,full]": {
+          "accept": 0,
+          "attempt": 4,
+          "logr_n": 4,
+          "logr_sum": -240.0,
+          "valid": 4,
+          "void": 0
+        },
+        "pair_complement/both/k=(0,1)[empty,-]": {
+          "accept": 4,
+          "attempt": 4,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 4,
+          "void": 0
+        },
+        "pair_complement/both/k=(0,1)[full,-]": {
+          "accept": 4,
+          "attempt": 19,
+          "logr_n": 15,
+          "logr_sum": -314.0625,
+          "valid": 19,
+          "void": 0
+        },
+        "pair_complement/both/k=(0,2)[full,-]": {
+          "accept": 1,
+          "attempt": 51,
+          "logr_n": 50,
+          "logr_sum": -1517.8125,
+          "valid": 51,
+          "void": 0
+        },
+        "pair_complement/both/k=(0,>=3)[empty,-]": {
+          "accept": 1,
+          "attempt": 1,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 1,
+          "void": 0
+        },
+        "pair_complement/both/k=(0,>=3)[full,-]": {
+          "accept": 3,
+          "attempt": 368,
+          "logr_n": 365,
+          "logr_sum": -10483.125,
+          "valid": 368,
+          "void": 0
+        },
+        "pair_complement/both/k=(1,0)[-,empty]": {
+          "accept": 6,
+          "attempt": 6,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 6,
+          "void": 0
+        },
+        "pair_complement/both/k=(1,0)[-,full]": {
+          "accept": 4,
+          "attempt": 29,
+          "logr_n": 25,
+          "logr_sum": -826.875,
+          "valid": 29,
+          "void": 0
+        },
+        "pair_complement/both/k=(1,1)": {
+          "accept": 23,
+          "attempt": 80,
+          "logr_n": 57,
+          "logr_sum": -2575.3125,
+          "valid": 80,
+          "void": 0
+        },
+        "pair_complement/both/k=(1,2)": {
+          "accept": 8,
+          "attempt": 150,
+          "logr_n": 142,
+          "logr_sum": -6260.625,
+          "valid": 150,
+          "void": 0
+        },
+        "pair_complement/both/k=(1,>=3)": {
+          "accept": 10,
+          "attempt": 784,
+          "logr_n": 774,
+          "logr_sum": -31340.625,
+          "valid": 784,
+          "void": 0
+        },
+        "pair_complement/both/k=(2,0)[-,empty]": {
+          "accept": 2,
+          "attempt": 2,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 2,
+          "void": 0
+        },
+        "pair_complement/both/k=(2,0)[-,full]": {
+          "accept": 1,
+          "attempt": 63,
+          "logr_n": 62,
+          "logr_sum": -1901.25,
+          "valid": 63,
+          "void": 0
+        },
+        "pair_complement/both/k=(2,1)": {
+          "accept": 16,
+          "attempt": 190,
+          "logr_n": 174,
+          "logr_sum": -7314.375,
+          "valid": 190,
+          "void": 0
+        },
+        "pair_complement/both/k=(2,2)": {
+          "accept": 31,
+          "attempt": 504,
+          "logr_n": 473,
+          "logr_sum": -22351.875,
+          "valid": 504,
+          "void": 0
+        },
+        "pair_complement/both/k=(2,>=3)": {
+          "accept": 24,
+          "attempt": 1207,
+          "logr_n": 1183,
+          "logr_sum": -52129.6875,
+          "valid": 1207,
+          "void": 0
+        },
+        "pair_complement/both/k=(>=3,0)[-,full]": {
+          "accept": 1,
+          "attempt": 119,
+          "logr_n": 118,
+          "logr_sum": -3491.25,
+          "valid": 119,
+          "void": 0
+        },
+        "pair_complement/both/k=(>=3,1)": {
+          "accept": 13,
+          "attempt": 872,
+          "logr_n": 859,
+          "logr_sum": -31397.8125,
+          "valid": 872,
+          "void": 0
+        },
+        "pair_complement/both/k=(>=3,2)": {
+          "accept": 21,
+          "attempt": 2527,
+          "logr_n": 2506,
+          "logr_sum": -108670.3125,
+          "valid": 2527,
+          "void": 0
+        },
+        "pair_complement/both/k=(>=3,>=3)": {
+          "accept": 18,
+          "attempt": 5771,
+          "logr_n": 5753,
+          "logr_sum": -249639.375,
+          "valid": 5771,
+          "void": 0
+        },
+        "shift/dn/k=0[empty]": {
+          "accept": 0,
+          "attempt": 36,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 0,
+          "void": 36
+        },
+        "shift/dn/k=0[full]": {
+          "accept": 0,
+          "attempt": 594,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 0,
+          "void": 594
+        },
+        "shift/dn/k=1": {
+          "accept": 400,
+          "attempt": 3373,
+          "logr_n": 2879,
+          "logr_sum": -38036.374307018654,
+          "valid": 3279,
+          "void": 94
+        },
+        "shift/dn/k=2": {
+          "accept": 1120,
+          "attempt": 9625,
+          "logr_n": 4004,
+          "logr_sum": -23290.46938729193,
+          "valid": 5124,
+          "void": 4501
+        },
+        "shift/dn/k=>=3": {
+          "accept": 2730,
+          "attempt": 24370,
+          "logr_n": 6866,
+          "logr_sum": -30265.594002095724,
+          "valid": 9596,
+          "void": 14774
+        },
+        "shift/up/k=0[empty]": {
+          "accept": 0,
+          "attempt": 29,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 0,
+          "void": 29
+        },
+        "shift/up/k=0[full]": {
+          "accept": 0,
+          "attempt": 1368,
+          "logr_n": 0,
+          "logr_sum": 0.0,
+          "valid": 0,
+          "void": 1368
+        },
+        "shift/up/k=1": {
+          "accept": 375,
+          "attempt": 3137,
+          "logr_n": 2638,
+          "logr_sum": -32236.020229703423,
+          "valid": 3013,
+          "void": 124
+        },
+        "shift/up/k=2": {
+          "accept": 625,
+          "attempt": 5860,
+          "logr_n": 2410,
+          "logr_sum": -14435.600317468894,
+          "valid": 3035,
+          "void": 2825
+        },
+        "shift/up/k=>=3": {
+          "accept": 3288,
+          "attempt": 27604,
+          "logr_n": 7511,
+          "logr_sum": -32387.834210441142,
+          "valid": 10799,
+          "void": 16805
+        },
+        "trans/complement/dn/0[empty]->0[full]": {
+          "n": 3
+        },
+        "trans/complement/dn/0[full]->0[empty]": {
+          "n": 5
+        },
+        "trans/complement/dn/1->1": {
+          "n": 74
+        },
+        "trans/complement/dn/2->2": {
+          "n": 224
+        },
+        "trans/complement/dn/>=3->>=3": {
+          "n": 1166
+        },
+        "trans/complement/up/0[empty]->0[full]": {
+          "n": 8
+        },
+        "trans/complement/up/0[full]->0[empty]": {
+          "n": 5
+        },
+        "trans/complement/up/1->1": {
+          "n": 72
+        },
+        "trans/complement/up/2->2": {
+          "n": 231
+        },
+        "trans/complement/up/>=3->>=3": {
+          "n": 1100
+        },
+        "trans/insert_remove/dn/0[empty]->1": {
+          "n": 15
+        },
+        "trans/insert_remove/dn/1->0[empty]": {
+          "n": 13
+        },
+        "trans/insert_remove/dn/1->2": {
+          "n": 43
+        },
+        "trans/insert_remove/dn/2->1": {
+          "n": 41
+        },
+        "trans/insert_remove/dn/2->>=3": {
+          "n": 73
+        },
+        "trans/insert_remove/dn/>=3->2": {
+          "n": 72
+        },
+        "trans/insert_remove/dn/>=3->>=3": {
+          "n": 511
+        },
+        "trans/insert_remove/up/0[empty]->1": {
+          "n": 22
+        },
+        "trans/insert_remove/up/1->0[empty]": {
+          "n": 20
+        },
+        "trans/insert_remove/up/1->2": {
+          "n": 38
+        },
+        "trans/insert_remove/up/2->1": {
+          "n": 36
+        },
+        "trans/insert_remove/up/2->>=3": {
+          "n": 61
+        },
+        "trans/insert_remove/up/>=3->2": {
+          "n": 59
+        },
+        "trans/insert_remove/up/>=3->>=3": {
+          "n": 529
+        },
+        "trans/pair_complement/both/(0,0)[empty,full]->(0,0)[full,empty]": {
+          "n": 5
+        },
+        "trans/pair_complement/both/(0,0)[full,empty]->(0,0)[empty,full]": {
+          "n": 5
+        },
+        "trans/pair_complement/both/(0,1)[empty,-]->(0,1)[full,-]": {
+          "n": 4
+        },
+        "trans/pair_complement/both/(0,1)[full,-]->(0,1)[empty,-]": {
+          "n": 4
+        },
+        "trans/pair_complement/both/(0,2)[full,-]->(0,2)[empty,-]": {
+          "n": 1
+        },
+        "trans/pair_complement/both/(0,>=3)[empty,-]->(0,>=3)[full,-]": {
+          "n": 1
+        },
+        "trans/pair_complement/both/(0,>=3)[full,-]->(0,>=3)[empty,-]": {
+          "n": 3
+        },
+        "trans/pair_complement/both/(1,0)[-,empty]->(1,0)[-,full]": {
+          "n": 6
+        },
+        "trans/pair_complement/both/(1,0)[-,full]->(1,0)[-,empty]": {
+          "n": 4
+        },
+        "trans/pair_complement/both/(1,1)->(1,1)": {
+          "n": 23
+        },
+        "trans/pair_complement/both/(1,2)->(1,2)": {
+          "n": 8
+        },
+        "trans/pair_complement/both/(1,>=3)->(1,>=3)": {
+          "n": 10
+        },
+        "trans/pair_complement/both/(2,0)[-,empty]->(2,0)[-,full]": {
+          "n": 2
+        },
+        "trans/pair_complement/both/(2,0)[-,full]->(2,0)[-,empty]": {
+          "n": 1
+        },
+        "trans/pair_complement/both/(2,1)->(2,1)": {
+          "n": 16
+        },
+        "trans/pair_complement/both/(2,2)->(2,2)": {
+          "n": 31
+        },
+        "trans/pair_complement/both/(2,>=3)->(2,>=3)": {
+          "n": 24
+        },
+        "trans/pair_complement/both/(>=3,0)[-,full]->(>=3,0)[-,empty]": {
+          "n": 1
+        },
+        "trans/pair_complement/both/(>=3,1)->(>=3,1)": {
+          "n": 13
+        },
+        "trans/pair_complement/both/(>=3,2)->(>=3,2)": {
+          "n": 21
+        },
+        "trans/pair_complement/both/(>=3,>=3)->(>=3,>=3)": {
+          "n": 18
+        },
+        "trans/shift/dn/1->1": {
+          "n": 400
+        },
+        "trans/shift/dn/2->2": {
+          "n": 1120
+        },
+        "trans/shift/dn/>=3->>=3": {
+          "n": 2730
+        },
+        "trans/shift/up/1->1": {
+          "n": 375
+        },
+        "trans/shift/up/2->2": {
+          "n": 625
+        },
+        "trans/shift/up/>=3->>=3": {
+          "n": 3288
+        }
+      },
+      "m1_repeats": 3,
+      "total_attempts_2_chains": 341982,
+      "wall_seconds": 56.184070348739624
+    }
+  },
+  "task": 1
+}

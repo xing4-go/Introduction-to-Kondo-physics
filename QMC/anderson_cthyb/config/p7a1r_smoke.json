@@ -1,0 +1,102 @@
+{
+  "record": "p7a1r_smoke_criteria",
+  "stage": "P7-A1R",
+  "authorization": "section 3 -- revised smoke criteria, frozen before section 6",
+  "supersedes": "the G7d and G7e of config/p7a1_smoke.json, whose full-sector clauses are preserved verbatim in results/p7a1r_sector_audit.json",
+  "min_expected_count": 1.0,
+  "expected_count_bounds": {
+    "full_sector_visits": 0.00034780012334665965,
+    "full_sector_entries_upper_bound": 0.00034780012334665965,
+    "empty_sector_visits_up": 27.0,
+    "empty_sector_visits_dn": 59.0
+  },
+  "criteria": {
+    "G7d1_structural_accessibility": {
+      "kind": "deterministic -- no sampling, evaluated by tools/p7a1r_sector_audit.py",
+      "criterion": "the enumerated move table must show at least one move whose destination sector is `full`, its acceptance must be > 0 from at least one source sector the chain visits, and both k = 0 sectors must use the same determinant branch",
+      "why": "this is the claim G7d was making. Reachability is a property of the move set and the weight, not of the exposure, so it must be checked without reference to a count"
+    },
+    "G7d2_k0_count_consistency": {
+      "kind": "statistical -- one-sided Poisson tail against the exact weight",
+      "criterion": "for each spin, P(N >= n_observed | lambda = N_meas * pi_exact(sector)) >= 0.05 must hold for BOTH k = 0 sectors; a deficit is a failure, an excess is a failure, absence is not",
+      "power_statement": "at this point the full sector's expectation is 3.48e-04, so this clause cannot detect a full-sector defect. It is retained as a consistency check and must be reported with its power",
+      "requires_observation": false
+    },
+    "G7e1_transitions_with_support": {
+      "kind": "statistical",
+      "criterion": "every transition whose rigorous upper bound on the expected count exceeds min_expected_count must be observed at least once, per spin: empty->partial >= 1, partial->empty >= 1",
+      "expected_counts": {
+        "empty->partial": "<= empty visits",
+        "partial->empty": "<= empty visits"
+      }
+    },
+    "G7e2_transitions_without_support": {
+      "kind": "structural, not observational",
+      "criterion": "transitions whose expected count is below min_expected_count (partial->full, full->partial, and every empty<->full pair) must NOT be required to be observed. Their destinations' structural reachability is carried by G7d1; the observed counts are reported with their exact predictions and no pass/fail is attached",
+      "why": "AGENTS.md: do not require frequent observation of an event whose expected count is substantially below one"
+    },
+    "G7f_spin_symmetry_paired": {
+      "kind": "statistical -- owned by section 4",
+      "criterion": "|<n_up> - <n_dn>| < 4 sigma_paired, with sigma_paired the blocking-plateau standard error of the per-measurement difference d_i = n_up,i - n_dn,i (so the covariance is inside the error); the tau_int route must also be below the threshold; and the four chain means must be consistent with each other (chi2 p > 0.05)",
+      "why": "the recorded 3.33 sigma used the unpaired combination hypot(sigma_up, sigma_dn), which assumes the two occupations are independent. They are not: rho(n_up, n_dn) = -0.5544 measured on the P7-A1 record, and tau_int(d) = 9.027 exceeds tau_int(n_up) = 7.603, so the difference series is the slowest of the three",
+      "frozen_numbers_from_section_4": {
+        "source": "results/p7a1r_spin_offset.json",
+        "recorded_gap_reproduced": 0.01284528210645207,
+        "recorded_z": 3.326870102833699,
+        "z_on_the_records_own_estimator": 2.6137319406193082,
+        "sigma_paired_blocking_plateau": 0.006068978746780561,
+        "z_blocking_plateau": 2.116547551474977,
+        "z_tau_int": 1.9620844746607276
+      },
+      "replication_clause": "the smoke run's own <d> replicates the P7-A1 value: it is an independent chain set at new seeds, so its <d> must be reported jointly with P7-A1's and the combined significance quoted. Reproducing the offset at a second set of seeds is evidence for it; failing to reproduce it is evidence against. Neither outcome may be used to relax the threshold, and the pair of runs does not by itself resolve the offset (section 4 prices that at 3.57x this exposure)",
+      "expected_outcome_at_this_exposure": "at 16000 measurements the smoke run's own paired sigma is expected to be about sqrt(2) times P7-A1's, so its own <d> is a ~1.5 sigma measurement of zero; only the joint reading is informative, and it will still be marginal",
+      "provenance_note": {
+        "why": "these must be section 4's own numbers, not close ones: the block is labelled 'from section 4' and the smoke gate compares the run's replication against it.",
+        "corrected_before_launch": {
+          "z_blocking_plateau": {
+            "was": 2.1165230002334914,
+            "now": 2.116547551474977
+          },
+          "z_tau_int": {
+            "was": 1.9621392512126175,
+            "now": 1.9620844746607276
+          }
+        },
+        "relative_deltas_of_the_corrections": {
+          "z_blocking_plateau": 1.1599664495363607e-05,
+          "z_tau_int": 2.7917529850172693e-05
+        },
+        "no_threshold_changed": "the criterion is |<d>| < 4 sigma_paired and CRITERION_SIGMA = 4 is untouched; only the reference numbers the replication is reported against were made to equal their source.",
+        "applied": "before section 6 sampled anything"
+      }
+    },
+    "G7a_G7b_G7c_G7g_G7h_G7i": {
+      "kind": "unchanged from config/p7a1_smoke.json",
+      "criterion": "carried forward verbatim"
+    }
+  },
+  "protocol": {
+    "point": "unchanged -- X = 0, Y = 1/6, beta = 10, D = 10",
+    "arms": "the same sampler, the same move set",
+    "n_meas_per_chain": 4000,
+    "measure_every": 2,
+    "n_therm": 3000,
+    "seeds": [
+      20261017,
+      20261018,
+      20261019,
+      20261020
+    ],
+    "workers": 2,
+    "wall_clock_cap_seconds": 900,
+    "note": "seeds are new so the run is an independent chain set rather than the same chains re-read; the protocol is otherwise identical to P7-A1's apart from the exposure, which is reduced and not increased (see sizing below)",
+    "why_the_exposure_is_reduced": {
+      "authorization_cap": "section 6: maximum additional sampler wall-clock time 15 minutes, maximum two workers",
+      "p7a1_measured": "1513.84 s aggregate over 4 chains x (3000 + 7999*2) = 18998 sweeps, i.e. 0.019918 s per sweep",
+      "aggregate_reading": "at n_meas = 8000 the aggregate sampler time would be 1513.84 s = 25.2 min, which exceeds the 15-minute cap if the cap is read as sampler time rather than wall time",
+      "at_n_meas_4000": "4 chains x (3000 + 3999*2) = 10998 sweeps each, aggregate 876 s = 14.6 min, wall 438 s at two workers",
+      "rule_followed": "the cap is respected under the stricter of its two readings; the budget is reduced, never raised, and no criterion was relaxed to make anything pass"
+    }
+  },
+  "pass": true
+}

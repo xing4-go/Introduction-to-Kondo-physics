@@ -1,0 +1,24 @@
+P6-M tasks 4-6 -- apply the frozen M1'/M2' to the validation point
+  oracle (by content, not by key): tier1/x1_y6  M_loc2=0.293631054458  n_up=0.155356783784  D_occ=0.008541256555
+  chains loaded: 24; sidecar hash agreement on every chain: True
+  M1' (frozen: paired-difference sigma, c_m = 3.0781, z_crit = 2.4977, admissibility rel_sd <= 0.15):
+    x0_y6_ntau128_D      occupation  PASS         max|z|=2.2680 Z_pool=+0.7346 Q= 19.44 (p=0.078) uncert=0/12 rho_med=1.3140
+    x0_y6_ntau128_D      order       INCONCLUSIVE max|z|=2.4384 Z_pool=+1.4733 Q= 15.10 (p=0.236) uncert=8/12 rho_med=1.1246
+    x0_y6_ntau128_E      occupation  PASS         max|z|=1.7394 Z_pool=+0.1322 Q=  8.48 (p=0.747) uncert=0/12 rho_med=1.4177
+    x0_y6_ntau128_E      order       INCONCLUSIVE max|z|=1.5824 Z_pool=+0.3853 Q=  7.42 (p=0.829) uncert=11/12 rho_med=1.1046
+  M2' (clause (a) frozen script; clause (b) joint block bootstrap, boot = 300):
+    x0_y6_ntau128_D      p_cell=0.884 t_obs=1.897 t*_p95=3.621 b=13 cell_verdict=CERTIFIED
+    x0_y6_ntau128_E      p_cell=0.591 t_obs=2.223 t*_p95=3.714 b=22 cell_verdict=CERTIFIED
+  legacy gates M1-M7 (frozen analyzer, P6-M file naming only):
+    x0_y6_ntau128_D      M1=F M2=P M3=P M4=P M5=P M7=P
+    x0_y6_ntau128_E      M1=P M2=F M3=P M4=P M5=P M7=P
+  physical checks:
+    x0_y6_ntau128_D      identity_max_resid=0.000e+00 sign=1.000000 neg=0
+    x0_y6_ntau128_E      identity_max_resid=0.000e+00 sign=1.000000 neg=0
+    arm D vs E: M_loc2 0.296135173 vs 0.297738525 -> z=-0.644 (sep 0.64 sigma)
+    ED[D] M_loc2: z=+1.610 (+0.853 %)  n_up: z=+0.977 (+1.294 %)  n_dn: z=-0.537 (-0.697 %)  D_occ: z=-8.583 (-9.231 %)
+    ED[E] M_loc2: z=+2.111 (+1.399 %)  n_up: z=+0.260 (+0.447 %)  n_dn: z=+0.419 (+0.746 %)  D_occ: z=-8.519 (-13.196 %)
+    pH[D] 0.296135173 vs 0.295344564 -> z=+0.318 (+0.268 %)
+    pH[E] 0.297738525 vs 0.297879964 -> z=-0.051 (-0.047 %)
+  power: at alpha_cell = 0.05, false alarm over 2 adjudicable tests = 0.0975; probability of detecting a size of 0.20 = 0.360
+  -> results\p6m_validation.json

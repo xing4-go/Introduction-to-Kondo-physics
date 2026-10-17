@@ -1,0 +1,264 @@
+{
+  "stage": "P6-I",
+  "section": "3 -- joint-sector probability analysis",
+  "status": "analysis only; no sampling",
+  "point": {
+    "beta": 10.0,
+    "eps_d": -6.0,
+    "U": 6.0,
+    "gamma": 1.0,
+    "D": 10.0,
+    "n_bath": 4,
+    "n_tau": 128,
+    "x": 1.0,
+    "y": 6.0
+  },
+  "raw_source": "results/p6h_arm_e_ntau128.npz",
+  "definitions": {
+    "k_sigma": "segments.SpinConfig.k == int(self._starts.size): number of kink pairs, i.e. the size of the sigma-spin hybridisation determinant.",
+    "l_sigma": "segments.SpinConfig.total_length == int_0^beta dtau n_sigma(tau). Returns beta when k == 0 and _full, else 0.0 when k == 0, else sum(self._lengths).",
+    "per_spin_full": "k_sigma == 0 and l_sigma > 0.  At k == 0 the only two states are n_sigma == 1 (l == beta, _full) and n_sigma == 0 (l == 0), so l > 0 selects the fully-occupied no-kink state.  This is the convention tools/p6g_ladder.py::_sector_mixture and docs/P6_E2F_transition_analysis.md publish.",
+    "joint_full": "k_up == 0 and l_up > 0 and k_dn == 0 and l_dn > 0.  A single configuration: the impurity is |up dn> for the whole imaginary-time circle with zero hybridisation events.",
+    "joint_k0": "k_up == 0 and k_dn == 0.  A set of four configurations: (empty,empty), (full,empty), (empty,full), (full,full).",
+    "not_the_same_as_occupation": "D_occ = P(double occupancy in imaginary time) is a physical observable ~ 0.698 here.  joint_full is 'doubly occupied AND zero hybridisation events', a sector of the CT-HYB expansion, not an occupation probability."
+  },
+  "measured": {
+    "N": 32000,
+    "per_chain": {
+      "ch0": {
+        "N": 16000,
+        "up_full": 45,
+        "dn_full": 167,
+        "joint_full": 0,
+        "up_k0": 45,
+        "dn_k0": 167,
+        "both_k0": 0,
+        "up_empty_k0": 0,
+        "dn_empty_k0": 0,
+        "ee": 0,
+        "fe": 0,
+        "ef": 0,
+        "ff": 0
+      },
+      "ch1": {
+        "N": 16000,
+        "up_full": 178,
+        "dn_full": 167,
+        "joint_full": 0,
+        "up_k0": 181,
+        "dn_k0": 167,
+        "both_k0": 0,
+        "up_empty_k0": 3,
+        "dn_empty_k0": 0,
+        "ee": 0,
+        "fe": 0,
+        "ef": 0,
+        "ff": 0
+      }
+    },
+    "rates": {
+      "P_up_full": 0.00696875,
+      "P_dn_full": 0.0104375,
+      "P_joint_full": 0.0,
+      "P_up_k0": 0.0070625,
+      "P_dn_k0": 0.0104375,
+      "P_both_k0": 0.0,
+      "P_up_empty_k0": 9.375e-05,
+      "P_dn_empty_k0": 0.0
+    },
+    "joint_full_upper_95": 9.361225164826434e-05,
+    "both_k0_upper_95": 9.361225164826434e-05,
+    "up_empty_k0_upper_95": 0.00024228376984836158,
+    "up_full_upper_95": 0.00778347310034997,
+    "independence_prediction": {
+      "both_k0_expected_count": 2.358875,
+      "joint_full_expected_count": 2.3275625000000004,
+      "note": "product of the two measured per-spin rates; NOT assumed valid, tested below"
+    }
+  },
+  "n_bath_ladder": [
+    {
+      "n_bath": 2,
+      "logZ_full": 185.9699848838657,
+      "logZ_bath": 115.47005383792515,
+      "logZ_imp": 70.49993104594054,
+      "logZ_imp_U0_eps_m6_full": 240.87682848539572,
+      "logZ_imp_U0_eps_0_full": 127.40142211490844,
+      "logZ1_spinless_eps_m6": 62.703387323735285,
+      "logZ1_spinless_eps_0": 5.965684138491646
+    },
+    {
+      "n_bath": 3,
+      "logZ_full": 245.600865805965,
+      "logZ_bath": 156.30562820941657,
+      "logZ_imp": 89.29523759654842,
+      "logZ_imp_U0_eps_m6_full": 286.33748479236243,
+      "logZ_imp_U0_eps_0_full": 192.2758421343724,
+      "logZ1_spinless_eps_m6": 65.01592829147293,
+      "logZ1_spinless_eps_0": 17.985106962477914
+    },
+    {
+      "n_bath": 4,
+      "logZ_full": 313.30022791658206,
+      "logZ_bath": 240.22347103578176,
+      "logZ_imp": 73.0767568808003,
+      "logZ_imp_U0_eps_m6_full": 366.1893306086117,
+      "logZ_imp_U0_eps_0_full": 255.22949618193732,
+      "logZ1_spinless_eps_m6": 62.982929786414985,
+      "logZ1_spinless_eps_0": 7.503012573077783
+    },
+    {
+      "n_bath": 5,
+      "logZ_full": 375.6334366681148,
+      "logZ_bath": 290.3161255699893,
+      "logZ_imp": 85.31731109812551,
+      "logZ_imp_U0_eps_m6_full": 418.53697760179597,
+      "logZ_imp_U0_eps_0_full": 321.70527354355585,
+      "logZ1_spinless_eps_m6": 64.11042601590333,
+      "logZ1_spinless_eps_0": 15.694573986783269
+    }
+  ],
+  "exact_reference": {
+    "method": "Continuum spinless impurity partition function Z_1(e) for the flat band, by two independent routes: (a) the Gauss-Legendre eigen ladder of the (n+1)x(n+1) single-particle matrix, and (b) the Matsubara determinant identity (2.1).  The chain's kernel is the continuum Hybridization.tau (src/phase_scan.py:295) and the raw data reaches k = 12, so the continuum is the right reference.",
+    "logZ1_route_eigen": {
+      "eps_m6": 63.205416987722856,
+      "eps_0": 11.129791139283043
+    },
+    "logZ1_route_matsubara": {
+      "eps_m6": 63.20540892483943,
+      "eps_0": 11.129783076396995
+    },
+    "logZ1_route_gap": 8.062886047710549e-06,
+    "logZ1_spinless_eps_m6": 63.205416987722856,
+    "logZ1_spinless_eps_0": 11.129791139283043,
+    "logZ_imp_ladder_NOT_used": [
+      70.49993104594054,
+      89.29523759654842,
+      73.0767568808003,
+      85.31731109812551
+    ],
+    "logZ_imp_ladder_spread": 18.795306550607876,
+    "logZ_imp_ladder_note": "n_bath = 2..5 ED rungs.  Retained as a systematic, not used as the reference: the ladder oscillates with node parity and its last rung is an outlier.  Measured against the two converged routes, n_bath = 4 is 0.22 / 3.63 low in log Z_1 at eps_d = -6 / 0 and n_bath = 5 is 0.91 / 4.56 high.",
+    "Z_at": 3.4260221694470524e+26,
+    "exp_minus_beta_eps_d": 1.1420073898156842e+26,
+    "predicted_ratios_Z_free": {
+      "P_up_empty_over_P_up_full": 0.0003618162211032597,
+      "P_joint_full_over_P_up_full": 1.4668750558351819e-05,
+      "P_both_k0_over_P_up_k0": 4.399033525818727e-05
+    },
+    "caveats": [
+      "n_bath ladder, not an exact continuum value: the reported spread across n_bath = 2..5 is the honest systematic uncertainty on log Z_imp.",
+      "The chain samples an O(h) lattice measure; P6-G measured the lattice-vs-continuum gap on M_loc^2 as ~4.5% at h = 1/64 and ~0 at h = 1/128.  A few percent on Z is a few percent on every sector probability, which does not move any conclusion here.",
+      "Z_imp enters every prediction as a common divisor, so the two measured sector rates below test it directly instead of it being assumed."
+    ]
+  },
+  "ratio_tests": [
+    {
+      "test": "P(up empty)/P(up full)",
+      "predicted": 0.0003618162211032597,
+      "measured": 0.013452914798206279,
+      "measured_counts": [
+        3,
+        223
+      ],
+      "measured_num_upper_95": 0.03440072385611886,
+      "consistent_at_95": true
+    },
+    {
+      "test": "P(joint-full)/P(up full)",
+      "predicted": 1.4668750558351819e-05,
+      "measured": 0.0,
+      "measured_counts": [
+        0,
+        223
+      ],
+      "measured_num_upper_95": 0.01334394653317319,
+      "consistent_at_95": true
+    },
+    {
+      "test": "P(both k=0)/P(up k=0)",
+      "predicted": 4.399033525818727e-05,
+      "measured": 0.0,
+      "measured_counts": [
+        0,
+        226
+      ],
+      "measured_num_upper_95": 0.013167985923235873,
+      "consistent_at_95": true
+    }
+  ],
+  "identity_test_P_E_over_P_F": {
+    "identity": "P(up empty, k_up=0) / P(up full, k_up=0) = E_{pi(.|up full)}[r], r = exp(beta eps_d + U l_dn); exact pointwise detailed balance across the M3 'up' complement involution",
+    "predicted_mean_r": 0.0003618162211032597,
+    "predicted_mean_r_squared": 0.00010502336057304312,
+    "single_draw_relative_sd": 28.306363567113152,
+    "data": {
+      "ch0": {
+        "n_F": 45,
+        "n_E": 0,
+        "count_ratio": 0.0,
+        "mean_r_over_F_sweeps": 0.004987259000586722,
+        "max_r": 0.060054667895307945,
+        "share_of_mean_from_top_5": 0.849554048453883
+      },
+      "ch1": {
+        "n_F": 178,
+        "n_E": 3,
+        "count_ratio": 0.016853932584269662,
+        "mean_r_over_F_sweeps": 0.005153583809739757,
+        "max_r": 0.15335496684492847,
+        "share_of_mean_from_top_5": 0.6481921002835993
+      },
+      "pooled": {
+        "n_F": 223,
+        "n_E": 3,
+        "count_ratio": 0.013452914798206279,
+        "mean_r_over_F_sweeps": 0.005120020507444301,
+        "max_r": 0.15335496684492847,
+        "share_of_mean_from_top_5": 0.5207826602809525
+      }
+    },
+    "note": "r = exp(-60 + 6 l_dn) spans e^{-60} to e^{0}; the mean is carried by the few up-full sweeps with l_dn -> beta, so the estimator is heavy-tailed.  The single-draw relative sd above is exact (it is Z_1(-2U)/Z_1(0) re-expressed), and the mean is dominated by the top handful of sweeps -- see share_of_mean_from_top_5."
+  },
+  "joint_full_probability": {
+    "definition": "equilibrium probability that k_up == 0, l_up > 0, k_dn == 0, l_dn > 0",
+    "estimate": 1.0222285545351424e-07,
+    "estimate_ln": -16.096110549604788,
+    "source": "measured P(up full, k_up=0) divided by the converged continuum Z_1(eps_d+U)",
+    "measured_count": 0,
+    "measured_N": 32000,
+    "measured_upper_95": 9.361225164826434e-05,
+    "expected_count_in_32000": 0.003271131374512456,
+    "poisson_prob_of_zero_observed": 0.9967342129468083,
+    "robustness_expected_count_across_Z1_ladder": {
+      "logZ1_0=5.9657": 0.572050372001549,
+      "logZ1_0=7.5030": 0.12296835556489927,
+      "logZ1_0=9.9898": 0.010227979472560784,
+      "logZ1_0=11.1298": 0.003271131374512456
+    },
+    "robustness_note": "the expected count stays far below 1 for every Z_1(eps_d+U) in the ED n_bath ladder and at the converged value, so the observed zero is not sensitive to which reference is used"
+  },
+  "spin_independence": {
+    "assumed_product_both_k0": 2.358875,
+    "observed_both_k0": 0,
+    "assumed_product_joint_full": 2.3275625000000004,
+    "observed_joint_full": 0,
+    "E_k_dn_given_up_full": [
+      5.777777777777778,
+      5.275280898876405
+    ],
+    "E_k_dn_given_up_not_full": [
+      4.3670949545596995,
+      4.347743648084945
+    ],
+    "note": "Independence predicts ~2.36 counts of k_up == k_dn == 0 in 32000 and 0 of them were observed, so independence is already rejected by the data.  The conditional means show the direction: k_dn is LARGER when up has k = 0, i.e. the joint k = 0 sector is suppressed relative to the product."
+  },
+  "weight_identity_check": {
+    "claim": "at x = 1 (eps_d = -U) the three occupied k = 0 configurations are degenerate",
+    "log_w_loc_full_full": 60.0,
+    "log_w_loc_full_empty": 60.0,
+    "log_w_loc_empty_full": 60.0,
+    "log_w_loc_empty_empty": 0.0,
+    "all_three_equal": true
+  }
+}

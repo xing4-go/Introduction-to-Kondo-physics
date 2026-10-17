@@ -1,0 +1,2121 @@
+{
+  "10_error_budget": {
+    "bath_truncation_percent_on_U0_occupation": 0.452,
+    "bath_truncation_source": "P6-G estimator doc section 8: n_bath = 4 vs the tau-continuum U = 0 occupation; shared by sampler and oracle, so invisible to the ED comparison and removable only by a bath ladder",
+    "lattice_bias_point_independence": "UNKNOWN -- P6-G measured one point deliberately",
+    "per_arm": {
+      "D": {
+        "chain_gap_pull": -2.1922659469642736,
+        "chain_scatter_over_statistical": 2.123367429736739,
+        "chain_scatter_two_chain": 0.009312255859375007,
+        "delta_vs_ED": -0.0007895017236101975,
+        "delta_vs_ED_in_sigma": -0.18002106803661452,
+        "lattice_bias_at_this_n_tau": -0.0007895017236101975,
+        "lattice_bias_z": -0.18002106803661452,
+        "statistical_tau_int": 0.004385607374852485
+      },
+      "E": {
+        "chain_gap_pull": -0.27543472179893963,
+        "chain_scatter_over_statistical": 0.258493603859134,
+        "chain_scatter_two_chain": 0.0012954101562500098,
+        "delta_vs_ED": 0.004251758042014775,
+        "delta_vs_ED_in_sigma": 0.848420288906042,
+        "lattice_bias_at_this_n_tau": -0.0007895017236101975,
+        "lattice_bias_z": -0.18002106803661452,
+        "statistical_tau_int": 0.0050113818559160295
+      }
+    },
+    "ranking": "at n_tau = 128 the statistical error dominates on both arms; at n_tau = 64 the lattice bias is 3-4x the statistical error and is the dominant term, which is why P6-G set production at 128"
+  },
+  "11_cross_era_check": {
+    "answer": "no",
+    "consequence": "there is no validated multi-point M_loc^2 data in the repository.  The map's point-dependence, and the point-dependence of the expansion-order tail's share of the observable, are therefore UNMEASURED -- which is a stronger reason not to assume a tail criterion transfers between points than any statement about the tail's size at (1,6).",
+    "difference": {
+      "D_occ": {
+        "difference": -0.049545410156249914,
+        "pull": -4.410300352161531,
+        "relative_percent": -7.214957656946596,
+        "se": 0.011234021767240233
+      },
+      "M_loc2": {
+        "difference": 0.05030224609375,
+        "pull": 4.472498781366549,
+        "relative_percent": 16.396544946100335,
+        "se": 0.011247011693624298
+      },
+      "n_dn": {
+        "difference": 0.0650161132812499,
+        "pull": 3.248513268958575,
+        "relative_percent": 7.676542076764832,
+        "se": 0.020014113503095864
+      },
+      "n_up": {
+        "difference": -0.11380468749999995,
+        "pull": -3.8953613889669088,
+        "relative_percent": -13.657952303349612,
+        "se": 0.029215437577200548
+      }
+    },
+    "not_a_relabelling": "P6-C/E2-F was already INCONCLUSIVE and its E2 decision rule was superseded by P6-G; nothing frozen changes here.  What is new is that the era's defect is visible in a physical observable, not only in a proposal-rate diagnostic.  The sampler class is not recorded in the E1 JSON, so this is a property of the run, not proof of a named cause.",
+    "other_e1_points": {
+      "x=0.00 y=1": {
+        "M_loc2": 0.49947021484375,
+        "M_loc2_error": 0.002999331259409211,
+        "M_loc2_status": "OK",
+        "U": 1.0,
+        "asymmetry": 0.001331542968749988,
+        "asymmetry_pull": 0.17528579583257403,
+        "eps_d": -0.0,
+        "h": 0.15625,
+        "max_total_order": 17,
+        "mean_total_order": 7.2439375,
+        "n_dn_status": "INSUFFICIENT",
+        "n_excursions_ktot_ge_14": 12,
+        "n_tau": 64,
+        "n_up_status": "INSUFFICIENT",
+        "source": "results/p6_e1_x0_y1.npz",
+        "tail_share_ktot_ge_14": 0.007430724938044706,
+        "tau_int_n_dn": 1.486163582685893,
+        "tau_int_n_up": 1.473869885892816
+      },
+      "x=0.25 y=6": {
+        "M_loc2": 0.89090576171875,
+        "M_loc2_error": 0.005400582015301482,
+        "M_loc2_status": "INSUFFICIENT",
+        "U": 6.0,
+        "asymmetry": 0.14751513671875,
+        "asymmetry_pull": 5.255877486884212,
+        "eps_d": -1.5,
+        "h": 0.15625,
+        "max_total_order": 12,
+        "mean_total_order": 4.912625,
+        "n_dn_status": "INSUFFICIENT",
+        "n_excursions_ktot_ge_14": 0,
+        "n_tau": 64,
+        "n_up_status": "OK",
+        "source": "results/p6_e1_x0.25_y6.npz",
+        "tail_share_ktot_ge_14": 0.0,
+        "tau_int_n_dn": 35.47627717922761,
+        "tau_int_n_up": 32.12121739762675
+      },
+      "x=0.50 y=6": {
+        "M_loc2": 0.8939306640625,
+        "M_loc2_error": 0.0041320048243084755,
+        "M_loc2_status": "INSUFFICIENT",
+        "U": 6.0,
+        "asymmetry": -0.004045898437500028,
+        "asymmetry_pull": -0.7543182884560707,
+        "eps_d": -3.0,
+        "h": 0.15625,
+        "max_total_order": 12,
+        "mean_total_order": 5.21078125,
+        "n_dn_status": "OK",
+        "n_excursions_ktot_ge_14": 0,
+        "n_tau": 64,
+        "n_up_status": "OK",
+        "source": "results/p6_e1_x0.5_y6.npz",
+        "tail_share_ktot_ge_14": 0.0,
+        "tau_int_n_dn": 0.9846133207128142,
+        "tau_int_n_up": 0.9834690663438005
+      },
+      "x=1.00 y=3": {
+        "M_loc2": 0.3950966796875,
+        "M_loc2_error": 0.00653207496111467,
+        "M_loc2_status": "INSUFFICIENT",
+        "U": 3.0,
+        "asymmetry": 0.040163085937500065,
+        "asymmetry_pull": 1.333653329614238,
+        "eps_d": -3.0,
+        "h": 0.15625,
+        "max_total_order": 12,
+        "mean_total_order": 6.31921875,
+        "n_dn_status": "INSUFFICIENT",
+        "n_excursions_ktot_ge_14": 0,
+        "n_tau": 64,
+        "n_up_status": "INSUFFICIENT",
+        "source": "results/p6_e1_x1_y3.npz",
+        "tail_share_ktot_ge_14": 0.0,
+        "tau_int_n_dn": 73.31259296250641,
+        "tau_int_n_up": 111.11004406837807
+      }
+    },
+    "question": "can the existing multi-point M_loc^2 scan (P6-C/E1, n_tau = 64) be used?",
+    "recomputation_matches_the_file": {
+      "M_loc2_mine": 0.357087890625,
+      "M_loc2_stored": 0.357087890625,
+      "note": "my pipeline reproduces the file's own arithmetic to all printed digits, so the discrepancy against the ladder is not an artefact of re-analysis"
+    },
+    "same_point_both_eras": {
+      "E1 (P6-C/E1 era)": {
+        "D_occ": {
+          "error": 0.010206628763082185,
+          "status": "OK",
+          "tau_int": 15.66151207939585,
+          "value": 0.63715869140625,
+          "window": 94
+        },
+        "M_loc2": {
+          "error": 0.010263662184603596,
+          "status": "OK",
+          "tau_int": 17.82826537606522,
+          "value": 0.357087890625,
+          "window": 107
+        },
+        "asymmetry": -0.19251757812499992,
+        "asymmetry_pull": -5.639463482365362,
+        "asymmetry_se": 0.03413756977538796,
+        "n_dn": {
+          "error": 0.018919338918941965,
+          "status": "INSUFFICIENT",
+          "tau_int": 213.8321286323935,
+          "value": 0.91196142578125,
+          "window": 1283
+        },
+        "n_up": {
+          "error": 0.02841535298108559,
+          "status": "INSUFFICIENT",
+          "tau_int": 140.9624971283269,
+          "value": 0.71944384765625,
+          "window": 846
+        },
+        "per_chain_asymmetry": {
+          "ch0": {
+            "asymmetry": -0.2375908203125,
+            "n_dn": 0.927076171875,
+            "n_up": 0.6894853515625,
+            "pull": -6.515840847971746,
+            "status_n_dn": "INSUFFICIENT",
+            "status_n_up": "INSUFFICIENT",
+            "tau_int_M_loc2": 10.465521728346708,
+            "tau_int_n_dn": 187.3112551477094,
+            "tau_int_n_up": 45.47005902291014
+          },
+          "ch1": {
+            "asymmetry": -0.14744433593749995,
+            "n_dn": 0.8968466796875,
+            "n_up": 0.74940234375,
+            "pull": -2.4973508556836532,
+            "status_n_dn": "INSUFFICIENT",
+            "status_n_up": "INSUFFICIENT",
+            "tau_int_M_loc2": 30.605651908100032,
+            "tau_int_n_dn": 213.45460119486884,
+            "tau_int_n_up": 304.6016744067573
+          }
+        }
+      },
+      "arm D ladder (P6-G)": {
+        "D_occ": {
+          "error": 0.004693396889189194,
+          "status": "OK",
+          "tau_int": 5.388238655566899,
+          "value": 0.6867041015625,
+          "window": 33
+        },
+        "M_loc2": {
+          "error": 0.004599185862395631,
+          "status": "OK",
+          "tau_int": 5.395806843984508,
+          "value": 0.30678564453125,
+          "window": 33
+        },
+        "asymmetry": -0.013696777343750077,
+        "asymmetry_pull": -1.4540393211717788,
+        "asymmetry_se": 0.009419812204742951,
+        "n_dn": {
+          "error": 0.00652865638435751,
+          "status": "OK",
+          "tau_int": 14.761253778324434,
+          "value": 0.8469453125,
+          "window": 89
+        },
+        "n_up": {
+          "error": 0.006790398205378841,
+          "status": "OK",
+          "tau_int": 15.283026874991473,
+          "value": 0.83324853515625,
+          "window": 92
+        },
+        "per_chain_asymmetry": {
+          "ch0": {
+            "asymmetry": -0.017302734374999962,
+            "n_dn": 0.8486513671875,
+            "n_up": 0.8313486328125,
+            "pull": -1.2539267756545733,
+            "status_n_dn": "OK",
+            "status_n_up": "OK",
+            "tau_int_M_loc2": 5.278584161474014,
+            "tau_int_n_dn": 17.63104867573787,
+            "tau_int_n_up": 16.104430221311734
+          },
+          "ch1": {
+            "asymmetry": -0.01009082031249997,
+            "n_dn": 0.8452392578125,
+            "n_up": 0.8351484375,
+            "pull": -0.7789788008298216,
+            "status_n_dn": "OK",
+            "status_n_up": "OK",
+            "tau_int_M_loc2": 5.458937629467734,
+            "tau_int_n_dn": 13.272391471728993,
+            "tau_int_n_up": 14.58262001971126
+          }
+        }
+      }
+    },
+    "stored_flags_from_the_e1_file": {
+      "D_occ": {
+        "bin_jackknife_error": 0.015916398536455538,
+        "binning_error": 0.010206628763082185,
+        "status": "OK",
+        "tau_int": 15.66151207939585,
+        "value": 0.63715869140625,
+        "window": 94
+      },
+      "M_loc^2": {
+        "bin_jackknife_error": 0.016262484765190505,
+        "binning_error": 0.010263662184603596,
+        "status": "OK",
+        "tau_int": 17.82826537606522,
+        "value": 0.357087890625,
+        "window": 107
+      },
+      "chi_loc": {
+        "bin_jackknife_error": 0.059720849219307565,
+        "binning_error": 0.033569417348195595,
+        "status": "INSUFFICIENT",
+        "tau_int": 186.64806474358969,
+        "value": 0.4583707809448242,
+        "window": 1120
+      },
+      "mean_sign": {
+        "bin_jackknife_error": 0.0,
+        "binning_error": 0.0,
+        "status": "OK",
+        "tau_int": 0.5,
+        "value": 1.0,
+        "window": 0
+      },
+      "n_dn": {
+        "bin_jackknife_error": 0.013935456297854946,
+        "binning_error": 0.008431334780082518,
+        "status": "INSUFFICIENT",
+        "tau_int": 213.8321286323935,
+        "value": 0.91196142578125,
+        "window": 1283
+      },
+      "n_up": {
+        "bin_jackknife_error": 0.022523921125160162,
+        "binning_error": 0.013593218094911213,
+        "status": "INSUFFICIENT",
+        "tau_int": 140.9624971283269,
+        "value": 0.71944384765625,
+        "window": 846
+      },
+      "order_dn": {
+        "bin_jackknife_error": 0.2587897740366055,
+        "binning_error": 0.13515376466109455,
+        "status": "INSUFFICIENT",
+        "tau_int": 1663.842396614342,
+        "value": 1.95553125,
+        "window": 4141
+      },
+      "order_up": {
+        "bin_jackknife_error": 0.2454453364406086,
+        "binning_error": 0.1463571083977592,
+        "status": "INSUFFICIENT",
+        "tau_int": 587.8841120895496,
+        "value": 4.1935625,
+        "window": 2104
+      }
+    },
+    "why": "its (1,6) point carries the same model and lattice as an accepted arm D rung and differs from it by 4.47 sigma (16.4 %) on M_loc^2, while violating the exact spin symmetry <n_up> = <n_dn> at 5.6-7.3 sigma; its own stored estimates mark n_up, n_dn, chi_loc, order_up and order_dn INSUFFICIENT"
+  },
+  "12_exposure_planning": {
+    "chain_scatter_caveat": {
+      "D": {
+        "ratio_to_statistical": 2.123367429736739,
+        "scatter_se_now": 0.009312255859375007
+      },
+      "E": {
+        "ratio_to_statistical": 0.258493603859134,
+        "scatter_se_now": 0.0012954101562500098
+      }
+    },
+    "cost_basis_s_per_measurement": {
+      "D": 0.00184,
+      "E": 0.00812
+    },
+    "per_arm": {
+      "D": {
+        "measured_n": 32000,
+        "measured_relative_error": 0.014976041937704434,
+        "measured_sigma": 0.004385607374852485,
+        "measured_value": 0.292841552734375,
+        "plan": {
+          "0.0025": {
+            "cpu_minutes": 35.215238067249736,
+            "cpu_seconds": 2112.914284034984,
+            "exposure_multiple_of_current": 35.885093139181116,
+            "n_chains_of_16000": 71.77018627836223,
+            "n_measurements_total": 1148322.9804537958,
+            "target_sigma": 0.0007321038818359375
+          },
+          "0.0050": {
+            "cpu_minutes": 8.803809516812434,
+            "cpu_seconds": 528.228571008746,
+            "exposure_multiple_of_current": 8.971273284795279,
+            "n_chains_of_16000": 17.942546569590558,
+            "n_measurements_total": 287080.74511344894,
+            "target_sigma": 0.001464207763671875
+          },
+          "0.0100": {
+            "cpu_minutes": 2.2009523792031085,
+            "cpu_seconds": 132.0571427521865,
+            "exposure_multiple_of_current": 2.2428183211988197,
+            "n_chains_of_16000": 4.4856366423976395,
+            "n_measurements_total": 71770.18627836223,
+            "target_sigma": 0.00292841552734375
+          },
+          "0.0200": {
+            "cpu_minutes": 0.5502380948007771,
+            "cpu_seconds": 33.01428568804663,
+            "exposure_multiple_of_current": 0.5607045802997049,
+            "n_chains_of_16000": 1.1214091605994099,
+            "n_measurements_total": 17942.54656959056,
+            "target_sigma": 0.0058568310546875
+          }
+        }
+      },
+      "E": {
+        "measured_n": 32000,
+        "measured_relative_error": 0.016823333356690492,
+        "measured_sigma": 0.0050113818559160295,
+        "measured_value": 0.2978828125,
+        "plan": {
+          "0.0025": {
+            "cpu_minutes": 196.10959422040065,
+            "cpu_seconds": 11766.57565322404,
+            "exposure_multiple_of_current": 45.2839272368536,
+            "n_chains_of_16000": 90.5678544737072,
+            "n_measurements_total": 1449085.671579315,
+            "target_sigma": 0.0007447070312499999
+          },
+          "0.0050": {
+            "cpu_minutes": 49.02739855510016,
+            "cpu_seconds": 2941.64391330601,
+            "exposure_multiple_of_current": 11.3209818092134,
+            "n_chains_of_16000": 22.6419636184268,
+            "n_measurements_total": 362271.4178948288,
+            "target_sigma": 0.0014894140624999999
+          },
+          "0.0100": {
+            "cpu_minutes": 12.25684963877504,
+            "cpu_seconds": 735.4109783265025,
+            "exposure_multiple_of_current": 2.83024545230335,
+            "n_chains_of_16000": 5.6604909046067,
+            "n_measurements_total": 90567.8544737072,
+            "target_sigma": 0.0029788281249999997
+          },
+          "0.0200": {
+            "cpu_minutes": 3.06421240969376,
+            "cpu_seconds": 183.85274458162561,
+            "exposure_multiple_of_current": 0.7075613630758375,
+            "n_chains_of_16000": 1.415122726151675,
+            "n_measurements_total": 22641.9636184268,
+            "target_sigma": 0.005957656249999999
+          }
+        }
+      }
+    },
+    "reading": "'n_chains_of_16000' is not the same as 'chains needed for a chain-level error': the statistical error falls as 1/sqrt(N) whether the exposure is spent on longer chains or on more of them, but only more chains let the chain-to-chain scatter be measured, which is the check arm D currently fails at two chains",
+    "strategy_A_reference": {
+      "chains_per_arm": 32,
+      "cpu_minutes_per_point": 84.992,
+      "cpu_seconds_per_point": 5099.52,
+      "n_measurements_per_arm": 512000,
+      "n_per_chain": 16000,
+      "sigma_implied_if_scaling_holds": {
+        "D": 0.0010964018437131212,
+        "E": 0.0012528454639790074
+      }
+    },
+    "targets_relative_error": [
+      0.02,
+      0.01,
+      0.005,
+      0.0025
+    ]
+  },
+  "13_gate_power": {
+    "alpha_chain_consistency": 0.01,
+    "chain_consistency": {
+      "10": {
+        "dof": 9,
+        "median_exposure_times_current": 5.0,
+        "power_f=1.00": 0.010000000000000009,
+        "power_f=1.25": 0.12716365241322414,
+        "power_f=1.50": 0.38131742793764767,
+        "power_f=2.00": 0.7965956606581496,
+        "power_f=3.00": 0.983272609873191,
+        "q_critical": 21.665994333461924
+      },
+      "12": {
+        "dof": 11,
+        "median_exposure_times_current": 6.0,
+        "power_f=1.00": 0.010000000000000023,
+        "power_f=1.25": 0.14779234532554716,
+        "power_f=1.50": 0.4441957120077553,
+        "power_f=2.00": 0.8610014810202569,
+        "power_f=3.00": 0.9936624150274306,
+        "q_critical": 24.724970311318277
+      },
+      "16": {
+        "dof": 15,
+        "median_exposure_times_current": 8.0,
+        "power_f=1.00": 0.010000000000000035,
+        "power_f=1.25": 0.18906125393961803,
+        "power_f=1.50": 0.5568096170974972,
+        "power_f=2.00": 0.9372440979466613,
+        "power_f=3.00": 0.999138408259855,
+        "q_critical": 30.57791416689249
+      },
+      "2": {
+        "dof": 1,
+        "median_exposure_times_current": 1.0,
+        "power_f=1.00": 0.009999999999999972,
+        "power_f=1.25": 0.03933515957326188,
+        "power_f=1.50": 0.0859390674094871,
+        "power_f=2.00": 0.19777567459582598,
+        "power_f=3.00": 0.39055584725792947,
+        "q_critical": 6.6348966010212145
+      },
+      "24": {
+        "dof": 23,
+        "median_exposure_times_current": 12.0,
+        "power_f=1.00": 0.01000000000000003,
+        "power_f=1.25": 0.27121450833630895,
+        "power_f=1.50": 0.7294968496224801,
+        "power_f=2.00": 0.9884450293615691,
+        "power_f=3.00": 0.9999863536599048,
+        "q_critical": 41.638398118858476
+      },
+      "3": {
+        "dof": 2,
+        "median_exposure_times_current": 1.5,
+        "power_f=1.00": 0.010000000000000014,
+        "power_f=1.25": 0.0524807460249773,
+        "power_f=1.50": 0.12915496650148844,
+        "power_f=2.00": 0.316227766016838,
+        "power_f=3.00": 0.599484250318941,
+        "q_critical": 9.21034037197618
+      },
+      "32": {
+        "dof": 31,
+        "median_exposure_times_current": 16.0,
+        "power_f=1.00": 0.009999999999999955,
+        "power_f=1.25": 0.3512912054434937,
+        "power_f=1.50": 0.8419253344193953,
+        "power_f=2.00": 0.9980682849341512,
+        "power_f=3.00": 0.9999998118510749,
+        "q_critical": 52.19139483319193
+      },
+      "4": {
+        "dof": 3,
+        "median_exposure_times_current": 2.0,
+        "power_f=1.00": 0.00999999999999999,
+        "power_f=1.25": 0.06403620795773629,
+        "power_f=1.50": 0.16873566983518895,
+        "power_f=2.00": 0.41757265540271404,
+        "power_f=3.00": 0.7385236975754923,
+        "q_critical": 11.344866730144373
+      },
+      "5": {
+        "dof": 4,
+        "median_exposure_times_current": 2.5,
+        "power_f=1.00": 0.010000000000000012,
+        "power_f=1.25": 0.07497546393214673,
+        "power_f=1.50": 0.2066833742075031,
+        "power_f=2.00": 0.5058997322051835,
+        "power_f=3.00": 0.8310270874167256,
+        "q_critical": 13.276704135987622
+      },
+      "6": {
+        "dof": 5,
+        "median_exposure_times_current": 3.0,
+        "power_f=1.00": 0.010000000000000005,
+        "power_f=1.25": 0.08561526038374667,
+        "power_f=1.50": 0.24351955339699174,
+        "power_f=2.00": 0.5827505066960905,
+        "power_f=3.00": 0.8918778532467568,
+        "q_critical": 15.08627246938899
+      },
+      "8": {
+        "dof": 7,
+        "median_exposure_times_current": 4.0,
+        "power_f=1.00": 0.01000000000000002,
+        "power_f=1.25": 0.10649051342333347,
+        "power_f=1.50": 0.3143355502445572,
+        "power_f=2.00": 0.7063653144075598,
+        "power_f=3.00": 0.9568595571080701,
+        "q_critical": 18.475306906582357
+      }
+    },
+    "chain_consistency_reading": "an arm whose true over-dispersion is f = 2.12 (arm D's measured value at two chains) is detected by the 1 % chain gate with the stated power; a gate that cannot reach 0.8 power at the measured f is not a gate, it is a coin toss",
+    "ed_agreement": {
+      "table": {
+        "true_over_dispersion_1.00": {
+          "b=0.0": 0.9973002039367398,
+          "b=0.5": 0.9935577055951883,
+          "b=1.0": 0.9772181968099877,
+          "b=1.5": 0.9331894010580172,
+          "b=2.0": 0.841344459416971,
+          "b=3.0": 0.4999999990134123,
+          "b=4.0": 0.1586552539301772,
+          "b=6.0": 0.0013498980316301035,
+          "bias_caught_90pct_in_true_sigma": 4.28155156554366,
+          "bias_caught_90pct_of_the_time_in_reported_sigma": 4.28155156554366
+        },
+        "true_over_dispersion_1.50": {
+          "b=0.0": 0.9544997361036416,
+          "b=0.5": 0.94239431909854,
+          "b=1.0": 0.9049583997065423,
+          "b=1.5": 0.8399948480369128,
+          "b=2.0": 0.7470784021198803,
+          "b=3.0": 0.4999683287581669,
+          "b=4.0": 0.25249100692018633,
+          "b=6.0": 0.022750130961591508,
+          "bias_caught_90pct_in_true_sigma": 3.2815512005991274,
+          "bias_caught_90pct_of_the_time_in_reported_sigma": 4.922326800898691
+        },
+        "true_over_dispersion_2.12": {
+          "b=0.0": 0.8429591623990911,
+          "b=0.5": 0.8314746735828342,
+          "b=1.0": 0.7976667403673475,
+          "b=1.5": 0.74349479293512,
+          "b=2.0": 0.6722541448712205,
+          "b=3.0": 0.4976739719626121,
+          "b=4.0": 0.3180909579264459,
+          "b=6.0": 0.07850950291627834,
+          "bias_caught_90pct_in_true_sigma": 2.6965339809580597,
+          "bias_caught_90pct_of_the_time_in_reported_sigma": 5.716652039631087
+        }
+      },
+      "z_crit": 3.0
+    },
+    "ed_agreement_reading": "the false-acceptance risk is not the nominal 3-sigma one when the reported error is understated; the bias a 3-sigma gate calls wrong 90 % of the time grows with f, which is the same statement as 'an understated error bar buys a looser gate'",
+    "over_dispersion_measured_at_two_chains": {
+      "D": 2.123367429736739,
+      "E": 0.258493603859134
+    }
+  },
+  "1_observable": {
+    "beta": 10.0,
+    "definition": "M_loc^2 = <(n_up - n_dn)^2> = l_single / beta, with l_single = l_up + l_dn - 2 l_up_dn",
+    "ed_oracle": 0.2936310544579852,
+    "ed_source": "docs/P6_E2_ed_oracle.json:27 / :97 (M_loc^2 and four_sz2 agree to the last digit)",
+    "identity_max_abs_residual": {
+      "D": 0.0,
+      "E": 0.0
+    },
+    "measured_not_reconstructed": true,
+    "no_negative_weights": true,
+    "per_chain": {
+      "D": {
+        "ch0": {
+          "binning_error": 0.005749235851961493,
+          "definition": "mean(l_single)/beta",
+          "error": 0.005749235851961493,
+          "n_eff": 1579.4044507999695,
+          "n_samples": 16000,
+          "plateau": [
+            64,
+            256
+          ],
+          "status": "OK",
+          "tau_int": 5.065200364572858,
+          "value": 0.283529296875,
+          "window": 31
+        },
+        "ch1": {
+          "binning_error": 0.006254655007281964,
+          "definition": "mean(l_single)/beta",
+          "error": 0.006254655007281964,
+          "n_eff": 1662.7883460344576,
+          "n_samples": 16000,
+          "plateau": [
+            128,
+            256
+          ],
+          "status": "OK",
+          "tau_int": 4.811195615532789,
+          "value": 0.30215380859375,
+          "window": 29
+        }
+      },
+      "E": {
+        "ch0": {
+          "binning_error": 0.006384806062635077,
+          "definition": "mean(l_single)/beta",
+          "error": 0.006384806062635077,
+          "n_eff": 1386.2863422860657,
+          "n_samples": 16000,
+          "plateau": [
+            128,
+            256
+          ],
+          "status": "OK",
+          "tau_int": 5.7708135440529125,
+          "value": 0.29658740234375,
+          "window": 35
+        },
+        "ch1": {
+          "binning_error": 0.006907433798348679,
+          "definition": "mean(l_single)/beta",
+          "error": 0.006907433798348679,
+          "n_eff": 1102.922638748064,
+          "n_samples": 16000,
+          "plateau": [
+            128,
+            256
+          ],
+          "status": "OK",
+          "tau_int": 7.253455246036895,
+          "value": 0.29917822265625,
+          "window": 44
+        }
+      }
+    },
+    "pooled": {
+      "D": {
+        "binning_error": 0.004385607374852485,
+        "chain_scatter": {
+          "abs_gap": 0.018624511718750014,
+          "chain_values": [
+            0.283529296875,
+            0.30215380859375
+          ],
+          "ratio_scatter_over_tau_int": 2.123367429736739,
+          "se_of_two_chain_mean": 0.009312255859375007
+        },
+        "definition": "mean(l_single)/beta",
+        "error": 0.004385607374852485,
+        "inverse_variance_of_chains": {
+          "error": 0.00423274229108776,
+          "value": 0.2920587626419939
+        },
+        "n_eff": 3210.005160176173,
+        "n_samples": 32000,
+        "plateau": [
+          128,
+          256
+        ],
+        "status": "OK",
+        "tau_int": 4.984415663407183,
+        "value": 0.292841552734375,
+        "window": 30
+      },
+      "E": {
+        "binning_error": 0.0050113818559160295,
+        "chain_scatter": {
+          "abs_gap": 0.0025908203125000195,
+          "chain_values": [
+            0.29658740234375,
+            0.29917822265625
+          ],
+          "ratio_scatter_over_tau_int": 0.258493603859134,
+          "se_of_two_chain_mean": 0.0012954101562500098
+        },
+        "definition": "mean(l_single)/beta",
+        "error": 0.0050113818559160295,
+        "inverse_variance_of_chains": {
+          "error": 0.004688628633183991,
+          "value": 0.29778110318974726
+        },
+        "n_eff": 2527.1554619505932,
+        "n_samples": 32000,
+        "plateau": [
+          256,
+          256
+        ],
+        "status": "OK",
+        "tau_int": 6.3312290204934,
+        "value": 0.2978828125,
+        "window": 38
+      }
+    },
+    "sign_max": {
+      "D": 1.0,
+      "E": 1.0
+    },
+    "sign_min": {
+      "D": 1.0,
+      "E": 1.0
+    }
+  },
+  "2_chain_consistency": {
+    "D": {
+      "agree_within_2sigma": false,
+      "chain_error_tau_int": [
+        0.005749235851961493,
+        0.006254655007281964
+      ],
+      "chain_status": [
+        "OK",
+        "OK"
+      ],
+      "chain_value": [
+        0.283529296875,
+        0.30215380859375
+      ],
+      "chi2_1dof": 4.806029982219164,
+      "chi2_p": 0.02836030909409923,
+      "gap": -0.018624511718750014,
+      "gap_pull": -2.1922659469642736,
+      "gap_se_hypot": 0.008495553080382509,
+      "pooled_error_tau_int": 0.004385607374852485,
+      "scatter_over_tau_int": 2.123367429736739,
+      "scatter_se": 0.009312255859375007
+    },
+    "E": {
+      "agree_within_2sigma": true,
+      "chain_error_tau_int": [
+        0.006384806062635077,
+        0.006907433798348679
+      ],
+      "chain_status": [
+        "OK",
+        "OK"
+      ],
+      "chain_value": [
+        0.29658740234375,
+        0.29917822265625
+      ],
+      "chi2_1dof": 0.07586428597245928,
+      "chi2_p": 0.7829822711601534,
+      "gap": -0.0025908203125000195,
+      "gap_pull": -0.27543472179893963,
+      "gap_se_hypot": 0.009406295239680248,
+      "pooled_error_tau_int": 0.0050113818559160295,
+      "scatter_over_tau_int": 0.258493603859134,
+      "scatter_se": 0.0012954101562500098
+    },
+    "note": "with two chains the scatter estimate has ~1 dof and cannot itself be trusted; the ratio is reported as a disagreement indicator, not as an error"
+  },
+  "3_autocorrelation": {
+    "D": {
+      "ch0": {
+        "binning_error": 0.005749235851961493,
+        "error": 0.005749235851961493,
+        "error_ratio_binning_over_tau": 1.0,
+        "n_eff": 1579.4044507999695,
+        "n_samples": 16000,
+        "spec_agreement_gap": 0.0,
+        "spec_agreement_ok": true,
+        "status": "OK",
+        "tau_int": 5.065200364572858,
+        "value": 0.283529296875,
+        "window": 31,
+        "window_fraction_of_chain": 0.0019375,
+        "window_ok": true
+      },
+      "ch1": {
+        "binning_error": 0.006254655007281964,
+        "error": 0.006254655007281964,
+        "error_ratio_binning_over_tau": 1.0,
+        "n_eff": 1662.7883460344576,
+        "n_samples": 16000,
+        "spec_agreement_gap": 0.0,
+        "spec_agreement_ok": true,
+        "status": "OK",
+        "tau_int": 4.811195615532789,
+        "value": 0.30215380859375,
+        "window": 29,
+        "window_fraction_of_chain": 0.0018125,
+        "window_ok": true
+      }
+    },
+    "E": {
+      "ch0": {
+        "binning_error": 0.006384806062635077,
+        "error": 0.006384806062635077,
+        "error_ratio_binning_over_tau": 1.0,
+        "n_eff": 1386.2863422860657,
+        "n_samples": 16000,
+        "spec_agreement_gap": 0.0,
+        "spec_agreement_ok": true,
+        "status": "OK",
+        "tau_int": 5.7708135440529125,
+        "value": 0.29658740234375,
+        "window": 35,
+        "window_fraction_of_chain": 0.0021875,
+        "window_ok": true
+      },
+      "ch1": {
+        "binning_error": 0.006907433798348679,
+        "error": 0.006907433798348679,
+        "error_ratio_binning_over_tau": 1.0,
+        "n_eff": 1102.922638748064,
+        "n_samples": 16000,
+        "spec_agreement_gap": 0.0,
+        "spec_agreement_ok": true,
+        "status": "OK",
+        "tau_int": 7.253455246036895,
+        "value": 0.29917822265625,
+        "window": 44,
+        "window_fraction_of_chain": 0.00275,
+        "window_ok": true
+      }
+    },
+    "convention": "statistics.estimate: robust to a constant factor 2 in tau_int; reports max(error_tau, error_binning) and flags INSUFFICIENT when window > N/10 (spec 7.3) or the two errors differ by more than 20 % (spec 7.4)"
+  },
+  "4_spin_symmetry": {
+    "D": {
+      "asymmetry_n_up_minus_n_dn": 0.0034768066406249964,
+      "asymmetry_pull": 0.3914017108564727,
+      "mean_k_dn": 4.18875,
+      "mean_k_gap": 0.2069687500000006,
+      "mean_k_gap_pull": 0.7664702098745613,
+      "mean_k_ratio_up_over_dn": 1.0494106236944196,
+      "mean_k_tau_int_dn": 161.27259786520247,
+      "mean_k_tau_int_up": 133.18043683170825,
+      "mean_k_up": 4.39571875,
+      "n_dn": 0.8448359375,
+      "n_dn_status": "OK",
+      "n_up": 0.848312744140625,
+      "n_up_status": "OK"
+    },
+    "E": {
+      "asymmetry_n_up_minus_n_dn": 0.002861328125000062,
+      "asymmetry_pull": 0.30238909781675216,
+      "mean_k_dn": 4.3645625,
+      "mean_k_gap": 0.1678437500000003,
+      "mean_k_gap_pull": 0.5614298890563693,
+      "mean_k_ratio_up_over_dn": 1.0384560308163764,
+      "mean_k_tau_int_dn": 143.43377544027018,
+      "mean_k_tau_int_up": 234.31112791000754,
+      "mean_k_up": 4.53240625,
+      "n_dn": 0.84155029296875,
+      "n_dn_status": "OK",
+      "n_up": 0.84441162109375,
+      "n_up_status": "OK"
+    },
+    "note": "the Hamiltonian has no field, so <n_up> = <n_dn> exactly; a resolved asymmetry is a sampler statement, not a physics one"
+  },
+  "5_ed_comparison": {
+    "D": {
+      "per_chain": {
+        "ch0": {
+          "delta": -0.010101757582985205,
+          "relative_percent": -3.4402892438036163,
+          "value": 0.283529296875,
+          "z": -1.757060910892835
+        },
+        "ch1": {
+          "delta": 0.00852275413576481,
+          "relative_percent": 2.902538408785473,
+          "value": 0.30215380859375,
+          "z": 1.3626257764564502
+        }
+      },
+      "pooled": {
+        "delta": -0.0007895017236101975,
+        "error": 0.004385607374852485,
+        "relative_percent": -0.26887541750907173,
+        "value": 0.292841552734375,
+        "z": -0.18002106803661452
+      }
+    },
+    "E": {
+      "per_chain": {
+        "ch0": {
+          "delta": 0.002956347885764765,
+          "relative_percent": 1.00682398570611,
+          "value": 0.29658740234375,
+          "z": 0.4630286114821551
+        },
+        "ch1": {
+          "delta": 0.005547168198264785,
+          "relative_percent": 1.8891626461323465,
+          "value": 0.29917822265625,
+          "z": 0.8030722204809135
+        }
+      },
+      "pooled": {
+        "delta": 0.004251758042014775,
+        "error": 0.0050113818559160295,
+        "relative_percent": 1.4479933159192282,
+        "value": 0.2978828125,
+        "z": 0.848420288906042
+      }
+    },
+    "does_not_see": "the n_bath = 4 truncation (+0.452 % on a U = 0 occupation, P6-G) is shared by the sampler and the oracle, so no comparison against this oracle can detect it",
+    "ed_oracle": 0.2936310544579852,
+    "source": "docs/P6_E2_ed_oracle.json:27 / :97 (M_loc^2 and four_sz2 agree to the last digit)"
+  },
+  "6_sector_accessibility": {
+    "D": {
+      "ch0": {
+        "both_k0": 0,
+        "joint_k0_occupancy": 0.0,
+        "spins": {
+          "dn": {
+            "counts": {
+              "empty": 0,
+              "full": 91,
+              "mixed": 15909
+            },
+            "max_residence": {
+              "empty": 0,
+              "full": 38,
+              "mixed": 9325
+            },
+            "mean_residence": {
+              "empty": null,
+              "full": 18.2,
+              "mixed": 2651.5
+            },
+            "n_excursions": {
+              "empty": 0,
+              "full": 5,
+              "mixed": 6
+            },
+            "occupancy": {
+              "empty": 0.0,
+              "full": 0.0056875,
+              "mixed": 0.9943125
+            },
+            "order_transitions": 1305
+          },
+          "up": {
+            "counts": {
+              "empty": 3,
+              "full": 207,
+              "mixed": 15790
+            },
+            "max_residence": {
+              "empty": 2,
+              "full": 66,
+              "mixed": 8359
+            },
+            "mean_residence": {
+              "empty": 1.5,
+              "full": 13.8,
+              "mixed": 1052.6666666666667
+            },
+            "n_excursions": {
+              "empty": 2,
+              "full": 15,
+              "mixed": 15
+            },
+            "occupancy": {
+              "empty": 0.0001875,
+              "full": 0.0129375,
+              "mixed": 0.986875
+            },
+            "order_transitions": 1286
+          }
+        }
+      },
+      "ch1": {
+        "both_k0": 0,
+        "joint_k0_occupancy": 0.0,
+        "spins": {
+          "dn": {
+            "counts": {
+              "empty": 4,
+              "full": 358,
+              "mixed": 15638
+            },
+            "max_residence": {
+              "empty": 2,
+              "full": 45,
+              "mixed": 3169
+            },
+            "mean_residence": {
+              "empty": 1.3333333333333333,
+              "full": 13.76923076923077,
+              "mixed": 625.52
+            },
+            "n_excursions": {
+              "empty": 3,
+              "full": 26,
+              "mixed": 25
+            },
+            "occupancy": {
+              "empty": 0.00025,
+              "full": 0.022375,
+              "mixed": 0.977375
+            },
+            "order_transitions": 1383
+          },
+          "up": {
+            "counts": {
+              "empty": 4,
+              "full": 306,
+              "mixed": 15690
+            },
+            "max_residence": {
+              "empty": 1,
+              "full": 56,
+              "mixed": 5904
+            },
+            "mean_residence": {
+              "empty": 1.0,
+              "full": 13.909090909090908,
+              "mixed": 713.1818181818181
+            },
+            "n_excursions": {
+              "empty": 4,
+              "full": 22,
+              "mixed": 22
+            },
+            "occupancy": {
+              "empty": 0.00025,
+              "full": 0.019125,
+              "mixed": 0.980625
+            },
+            "order_transitions": 1362
+          }
+        }
+      }
+    },
+    "E": {
+      "ch0": {
+        "both_k0": 0,
+        "joint_k0_occupancy": 0.0,
+        "spins": {
+          "dn": {
+            "counts": {
+              "empty": 0,
+              "full": 167,
+              "mixed": 15833
+            },
+            "max_residence": {
+              "empty": 0,
+              "full": 40,
+              "mixed": 4450
+            },
+            "mean_residence": {
+              "empty": null,
+              "full": 16.7,
+              "mixed": 1439.3636363636363
+            },
+            "n_excursions": {
+              "empty": 0,
+              "full": 10,
+              "mixed": 11
+            },
+            "occupancy": {
+              "empty": 0.0,
+              "full": 0.0104375,
+              "mixed": 0.9895625
+            },
+            "order_transitions": 1249
+          },
+          "up": {
+            "counts": {
+              "empty": 0,
+              "full": 45,
+              "mixed": 15955
+            },
+            "max_residence": {
+              "empty": 0,
+              "full": 36,
+              "mixed": 11831
+            },
+            "mean_residence": {
+              "empty": null,
+              "full": 15.0,
+              "mixed": 3988.75
+            },
+            "n_excursions": {
+              "empty": 0,
+              "full": 3,
+              "mixed": 4
+            },
+            "occupancy": {
+              "empty": 0.0,
+              "full": 0.0028125,
+              "mixed": 0.9971875
+            },
+            "order_transitions": 1131
+          }
+        }
+      },
+      "ch1": {
+        "both_k0": 0,
+        "joint_k0_occupancy": 0.0,
+        "spins": {
+          "dn": {
+            "counts": {
+              "empty": 0,
+              "full": 167,
+              "mixed": 15833
+            },
+            "max_residence": {
+              "empty": 0,
+              "full": 41,
+              "mixed": 5629
+            },
+            "mean_residence": {
+              "empty": null,
+              "full": 11.133333333333333,
+              "mixed": 989.5625
+            },
+            "n_excursions": {
+              "empty": 0,
+              "full": 15,
+              "mixed": 16
+            },
+            "occupancy": {
+              "empty": 0.0,
+              "full": 0.0104375,
+              "mixed": 0.9895625
+            },
+            "order_transitions": 1196
+          },
+          "up": {
+            "counts": {
+              "empty": 3,
+              "full": 178,
+              "mixed": 15819
+            },
+            "max_residence": {
+              "empty": 2,
+              "full": 65,
+              "mixed": 4809
+            },
+            "mean_residence": {
+              "empty": 1.5,
+              "full": 16.181818181818183,
+              "mixed": 1581.9
+            },
+            "n_excursions": {
+              "empty": 2,
+              "full": 11,
+              "mixed": 10
+            },
+            "occupancy": {
+              "empty": 0.0001875,
+              "full": 0.011125,
+              "mixed": 0.9886875
+            },
+            "order_transitions": 1159
+          }
+        }
+      }
+    },
+    "r3_floor_note": "P6-I R3: no test may require an event with expected count < 5.  The relevant count is *excursions*, not measurements: 20 correlated measurements inside one residence are one event."
+  },
+  "7_lattice_convergence": {
+    "cost": {
+      "C": {
+        "128": {
+          "cpu_seconds": 44.97,
+          "cpu_seconds_per_measurement": 0.0011834210526315788,
+          "n_chains": 2,
+          "n_meas_per_chain": 16000,
+          "n_sweeps_per_chain": 19000,
+          "n_tau": 128
+        },
+        "32": {
+          "cpu_seconds": 37.83,
+          "cpu_seconds_per_measurement": 0.0009955263157894736,
+          "n_chains": 2,
+          "n_meas_per_chain": 16000,
+          "n_sweeps_per_chain": 19000,
+          "n_tau": 32
+        },
+        "64": {
+          "cpu_seconds": 42.8,
+          "cpu_seconds_per_measurement": 0.001126315789473684,
+          "n_chains": 2,
+          "n_meas_per_chain": 16000,
+          "n_sweeps_per_chain": 19000,
+          "n_tau": 64
+        },
+        "n_tau_128_over_64": 1.0507009345794394
+      },
+      "D": {
+        "128": {
+          "cpu_seconds": 58.08,
+          "cpu_seconds_per_measurement": 0.0015284210526315789,
+          "n_chains": 2,
+          "n_meas_per_chain": 16000,
+          "n_sweeps_per_chain": 19000,
+          "n_tau": 128
+        },
+        "32": {
+          "cpu_seconds": 47.88,
+          "cpu_seconds_per_measurement": 0.00126,
+          "n_chains": 2,
+          "n_meas_per_chain": 16000,
+          "n_sweeps_per_chain": 19000,
+          "n_tau": 32
+        },
+        "64": {
+          "cpu_seconds": 55.3,
+          "cpu_seconds_per_measurement": 0.0014552631578947368,
+          "n_chains": 2,
+          "n_meas_per_chain": 16000,
+          "n_sweeps_per_chain": 19000,
+          "n_tau": 64
+        },
+        "n_tau_128_over_64": 1.0502712477396021
+      }
+    },
+    "rungs": {
+      "C": {
+        "128": {
+          "delta_vs_ed": 0.005205615463889812,
+          "delta_vs_n_tau_128": 0.0,
+          "h": 0.078125,
+          "n_tau": 128,
+          "relative_percent_vs_n_tau_128": 0.0,
+          "split": {
+            "binning_error": 0.00659047440146013,
+            "definition": "mean(l_single)/beta",
+            "error": 0.00659047440146013,
+            "n_eff": 1378.7474401009274,
+            "n_samples": 32000,
+            "plateau": [
+              256,
+              256
+            ],
+            "status": "OK",
+            "tau_int": 11.604735961525169,
+            "value": 0.298836669921875,
+            "window": 70
+          },
+          "z_vs_ed": 0.7898696128364447,
+          "z_vs_n_tau_128": 0.0
+        },
+        "32": {
+          "delta_vs_ed": 0.03102128929201481,
+          "delta_vs_n_tau_128": 0.025815673828124996,
+          "h": 0.3125,
+          "n_tau": 32,
+          "relative_percent_vs_n_tau_128": 8.638723565911103,
+          "split": {
+            "binning_error": 0.008596022348092038,
+            "definition": "mean(l_single)/beta",
+            "error": 0.008939391966262393,
+            "n_eff": 722.1981854488564,
+            "n_samples": 32000,
+            "plateau": [
+              256,
+              256
+            ],
+            "status": "OK",
+            "tau_int": 22.154583495741925,
+            "value": 0.32465234375,
+            "window": 133
+          },
+          "z_vs_ed": 3.4701788901404416,
+          "z_vs_n_tau_128": 2.3244436701252393
+        },
+        "64": {
+          "delta_vs_ed": -0.002127636489235196,
+          "delta_vs_n_tau_128": -0.0073332519531250084,
+          "h": 0.15625,
+          "n_tau": 64,
+          "relative_percent_vs_n_tau_128": -2.4539330983182697,
+          "split": {
+            "binning_error": 0.007119289879091187,
+            "definition": "mean(l_single)/beta",
+            "error": 0.007119289879091187,
+            "n_eff": 1377.7579961165657,
+            "n_samples": 32000,
+            "plateau": [
+              256,
+              256
+            ],
+            "status": "OK",
+            "tau_int": 11.613069962285536,
+            "value": 0.29150341796875,
+            "window": 70
+          },
+          "z_vs_ed": -0.2988551562542639,
+          "z_vs_n_tau_128": -0.7558903173447322
+        }
+      },
+      "D": {
+        "128": {
+          "delta_vs_ed": -0.0007895017236101975,
+          "delta_vs_n_tau_128": 0.0,
+          "h": 0.078125,
+          "n_tau": 128,
+          "relative_percent_vs_n_tau_128": 0.0,
+          "split": {
+            "binning_error": 0.004385607374852485,
+            "definition": "mean(l_single)/beta",
+            "error": 0.004385607374852485,
+            "n_eff": 3210.005160176173,
+            "n_samples": 32000,
+            "plateau": [
+              128,
+              256
+            ],
+            "status": "OK",
+            "tau_int": 4.984415663407183,
+            "value": 0.292841552734375,
+            "window": 30
+          },
+          "z_vs_ed": -0.18002106803661452,
+          "z_vs_n_tau_128": 0.0
+        },
+        "32": {
+          "delta_vs_ed": 0.04515214866701478,
+          "delta_vs_n_tau_128": 0.04594165039062498,
+          "h": 0.3125,
+          "n_tau": 32,
+          "relative_percent_vs_n_tau_128": 15.688227972311303,
+          "split": {
+            "binning_error": 0.006135339855508087,
+            "definition": "mean(l_single)/beta",
+            "error": 0.006135339855508087,
+            "n_eff": 2464.9905527520204,
+            "n_samples": 32000,
+            "plateau": [
+              128,
+              256
+            ],
+            "status": "OK",
+            "tau_int": 6.490897087673184,
+            "value": 0.338783203125,
+            "window": 39
+          },
+          "z_vs_ed": 7.359355753777651,
+          "z_vs_n_tau_128": 6.091752797725649
+        },
+        "64": {
+          "delta_vs_ed": 0.013154590073264805,
+          "delta_vs_n_tau_128": 0.013944091796875002,
+          "h": 0.15625,
+          "n_tau": 64,
+          "relative_percent_vs_n_tau_128": 4.76165068333835,
+          "split": {
+            "binning_error": 0.004599185862395631,
+            "definition": "mean(l_single)/beta",
+            "error": 0.004599185862395631,
+            "n_eff": 2965.2655224005157,
+            "n_samples": 32000,
+            "plateau": [
+              64,
+              256
+            ],
+            "status": "OK",
+            "tau_int": 5.395806843984508,
+            "value": 0.30678564453125,
+            "window": 33
+          },
+          "z_vs_ed": 2.8601997107402877,
+          "z_vs_n_tau_128": 2.194191234986315
+        }
+      }
+    },
+    "session_caveat": "cpu_seconds are single measurements taken in whichever session ran them; P6-H measured a session factor of 5.85x, so ratios inside one ladder are indicative, not precise"
+  },
+  "8_tail_propagation": {
+    "D": {
+      "band_table": {
+        "0-4": {
+          "fraction_of_measurements": 0.01659375,
+          "mean_k_dn": 1.527306967984934,
+          "mean_k_up": 1.0941619585687383,
+          "mean_l_single": 3.9396480696798495,
+          "n_measurements": 531,
+          "share_of_sum_l_single": 0.022323858942090692
+        },
+        "10-12": {
+          "fraction_of_measurements": 0.19740625,
+          "mean_k_dn": 5.118252334969131,
+          "mean_k_up": 5.330694950134558,
+          "mean_l_single": 2.903351076460345,
+          "n_measurements": 6317,
+          "share_of_sum_l_single": 0.1957166403080004
+        },
+        "12-14": {
+          "fraction_of_measurements": 0.1018125,
+          "mean_k_dn": 5.958563535911602,
+          "mean_k_up": 6.451503990178023,
+          "mean_l_single": 3.0550519874155926,
+          "n_measurements": 3258,
+          "share_of_sum_l_single": 0.10621528180151549
+        },
+        "14-16": {
+          "fraction_of_measurements": 0.031875,
+          "mean_k_dn": 6.944117647058824,
+          "mean_k_up": 7.407843137254902,
+          "mean_l_single": 3.2799479166666665,
+          "n_measurements": 1020,
+          "share_of_sum_l_single": 0.035701333662365074
+        },
+        "16-18": {
+          "fraction_of_measurements": 0.00878125,
+          "mean_k_dn": 8.622775800711743,
+          "mean_k_up": 7.797153024911032,
+          "mean_l_single": 3.2932050711743774,
+          "n_measurements": 281,
+          "share_of_sum_l_single": 0.009875120781606014
+        },
+        "18-20": {
+          "fraction_of_measurements": 0.00071875,
+          "mean_k_dn": 9.695652173913043,
+          "mean_k_up": 8.304347826086957,
+          "mean_l_single": 4.147418478260869,
+          "n_measurements": 23,
+          "share_of_sum_l_single": 0.001017941956466099
+        },
+        "4-6": {
+          "fraction_of_measurements": 0.10115625,
+          "mean_k_dn": 2.17732468334878,
+          "mean_k_up": 2.5140562248995986,
+          "mean_l_single": 3.079602062094532,
+          "n_measurements": 3237,
+          "share_of_sum_l_single": 0.10637868607953953
+        },
+        "6-8": {
+          "fraction_of_measurements": 0.24434375,
+          "mean_k_dn": 3.174318966619772,
+          "mean_k_up": 3.3834249904079807,
+          "mean_l_single": 2.795973749840133,
+          "n_measurements": 7819,
+          "share_of_sum_l_single": 0.23329295469116174
+        },
+        "8-10": {
+          "fraction_of_measurements": 0.2973125,
+          "mean_k_dn": 4.192453226823629,
+          "mean_k_up": 4.294513348749212,
+          "mean_l_single": 2.851250459848644,
+          "n_measurements": 9514,
+          "share_of_sum_l_single": 0.289478181777255
+        }
+      },
+      "base_M_loc2": {
+        "binning_error": 0.004385607374852485,
+        "definition": "mean(l_single)/beta",
+        "error": 0.004385607374852485,
+        "n_eff": 3210.005160176173,
+        "n_samples": 32000,
+        "plateau": [
+          128,
+          256
+        ],
+        "status": "OK",
+        "tau_int": 4.984415663407183,
+        "value": 0.292841552734375,
+        "window": 30
+      },
+      "max_total_order": 18,
+      "mean_total_order": 8.58446875,
+      "median_total_order": 8.0,
+      "n_measurements_with_l_single_zero": 0,
+      "pearson_r_ktot_l_single": 0.007147000138234618,
+      "perturbation_after_tail": {
+        "difference": 0.0019344391274507267,
+        "mean_l_single_after": 2.9143352730528203,
+        "mean_l_single_elsewhere": 2.9124008339253695,
+        "n_excursions": 75,
+        "n_window_measurements": 1117,
+        "pull": 0.02045961998146231,
+        "status_after": "INSUFFICIENT",
+        "status_elsewhere": "OK",
+        "threshold": 14,
+        "threshold_rule": "largest total-order threshold with >= 20 excursions",
+        "window": 20
+      },
+      "threshold_ladder": {
+        "12": {
+          "M_loc2_error_without_tail": 0.004778265984302962,
+          "M_loc2_without_tail": 0.28955288268655627,
+          "delta_M_loc2_if_tail_never_visited": -0.0032886700478187425,
+          "delta_in_units_of_arm_sigma": -0.7498778998494732,
+          "longest_excursion": 337,
+          "mean_l_single_in_tail": 3.125204604975993,
+          "mean_l_single_outside": 2.895528826865563,
+          "n_excursions": 181,
+          "n_measurements": 4582,
+          "share_of_M_loc2_percent": 15.280967820195269,
+          "share_of_sum_l_single": 0.15280967820195268,
+          "total_length": 4582
+        },
+        "14": {
+          "M_loc2_error_without_tail": 0.004393276511092271,
+          "M_loc2_without_tail": 0.29124712723301605,
+          "delta_M_loc2_if_tail_never_visited": -0.0015944255013589648,
+          "delta_in_units_of_arm_sigma": -0.36355865107796964,
+          "longest_excursion": 176,
+          "mean_l_single_in_tail": 3.297830910120846,
+          "mean_l_single_outside": 2.9124712723301602,
+          "n_excursions": 75,
+          "n_measurements": 1324,
+          "share_of_M_loc2_percent": 4.659439640043718,
+          "share_of_sum_l_single": 0.04659439640043719,
+          "total_length": 1324
+        },
+        "16": {
+          "M_loc2_error_without_tail": 0.004549438784493758,
+          "M_loc2_without_tail": 0.29242969341557296,
+          "delta_M_loc2_if_tail_never_visited": -0.00041185931880205473,
+          "delta_in_units_of_arm_sigma": -0.09391158022117932,
+          "longest_excursion": 76,
+          "mean_l_single_in_tail": 3.357833059210526,
+          "mean_l_single_outside": 2.924296934155729,
+          "n_excursions": 14,
+          "n_measurements": 304,
+          "share_of_M_loc2_percent": 1.0893062738072112,
+          "share_of_sum_l_single": 0.010893062738072112,
+          "total_length": 304
+        },
+        "18": {
+          "M_loc2_error_without_tail": 0.004394560303601371,
+          "M_loc2_without_tail": 0.29275387387809987,
+          "delta_M_loc2_if_tail_never_visited": -8.767885627514183e-05,
+          "delta_in_units_of_arm_sigma": -0.0199924089825964,
+          "longest_excursion": 16,
+          "mean_l_single_in_tail": 4.147418478260869,
+          "mean_l_single_outside": 2.927538738780999,
+          "n_excursions": 2,
+          "n_measurements": 23,
+          "share_of_M_loc2_percent": 0.10179419564660991,
+          "share_of_sum_l_single": 0.001017941956466099,
+          "total_length": 23
+        }
+      },
+      "total_sum_l_single": 93709.296875
+    },
+    "E": {
+      "band_table": {
+        "0-4": {
+          "fraction_of_measurements": 0.00521875,
+          "mean_k_dn": 1.5868263473053892,
+          "mean_k_up": 1.3532934131736527,
+          "mean_l_single": 3.9984094311377247,
+          "n_measurements": 167,
+          "share_of_sum_l_single": 0.0070050027538094365
+        },
+        "10-12": {
+          "fraction_of_measurements": 0.2598125,
+          "mean_k_dn": 5.206639403415925,
+          "mean_k_up": 5.258479672840991,
+          "mean_l_single": 2.7692653205436613,
+          "n_measurements": 8314,
+          "share_of_sum_l_single": 0.24153449474153532
+        },
+        "12-14": {
+          "fraction_of_measurements": 0.12215625,
+          "mean_k_dn": 6.012023535431057,
+          "mean_k_up": 6.346380148375544,
+          "mean_l_single": 3.164192408544385,
+          "n_measurements": 3909,
+          "share_of_sum_l_single": 0.12975769755304362
+        },
+        "14-16": {
+          "fraction_of_measurements": 0.03190625,
+          "mean_k_dn": 6.875612144955926,
+          "mean_k_up": 7.356513222331048,
+          "mean_l_single": 3.216439152791381,
+          "n_measurements": 1021,
+          "share_of_sum_l_single": 0.03445130346979989
+        },
+        "16-18": {
+          "fraction_of_measurements": 0.00115625,
+          "mean_k_dn": 7.513513513513513,
+          "mean_k_up": 8.486486486486486,
+          "mean_l_single": 3.363597972972973,
+          "n_measurements": 37,
+          "share_of_sum_l_single": 0.0013056007238584804
+        },
+        "4-6": {
+          "fraction_of_measurements": 0.08790625,
+          "mean_k_dn": 2.3707785282616425,
+          "mean_k_up": 2.369356558833985,
+          "mean_l_single": 3.298691343761109,
+          "n_measurements": 2813,
+          "share_of_sum_l_single": 0.09734552440399696
+        },
+        "6-8": {
+          "fraction_of_measurements": 0.21765625,
+          "mean_k_dn": 3.055994256999282,
+          "mean_k_up": 3.524192390524049,
+          "mean_l_single": 3.0609072146446517,
+          "n_measurements": 6965,
+          "share_of_sum_l_single": 0.2236535838862808
+        },
+        "8-10": {
+          "fraction_of_measurements": 0.2741875,
+          "mean_k_dn": 4.258035103715523,
+          "mean_k_up": 4.245270116252565,
+          "mean_l_single": 2.878435220537953,
+          "n_measurements": 8774,
+          "share_of_sum_l_single": 0.2649467924676755
+        }
+      },
+      "base_M_loc2": {
+        "binning_error": 0.0050113818559160295,
+        "definition": "mean(l_single)/beta",
+        "error": 0.0050113818559160295,
+        "n_eff": 2527.1554619505932,
+        "n_samples": 32000,
+        "plateau": [
+          256,
+          256
+        ],
+        "status": "OK",
+        "tau_int": 6.3312290204934,
+        "value": 0.2978828125,
+        "window": 38
+      },
+      "max_total_order": 16,
+      "mean_total_order": 8.89696875,
+      "median_total_order": 9.0,
+      "n_measurements_with_l_single_zero": 0,
+      "pearson_r_ktot_l_single": -0.02668203187926475,
+      "perturbation_after_tail": {
+        "difference": 0.32114846050133883,
+        "mean_l_single_after": 3.2818262644889358,
+        "mean_l_single_elsewhere": 2.960677803987597,
+        "n_excursions": 68,
+        "n_window_measurements": 949,
+        "pull": 0.8802918887484709,
+        "status_after": "INSUFFICIENT",
+        "status_elsewhere": "OK",
+        "threshold": 14,
+        "threshold_rule": "largest total-order threshold with >= 20 excursions",
+        "window": 20
+      },
+      "threshold_ladder": {
+        "12": {
+          "M_loc2_error_without_tail": 0.005435568863034249,
+          "M_loc2_without_tail": 0.29425233742093,
+          "delta_M_loc2_if_tail_never_visited": -0.0036304750790699947,
+          "delta_in_units_of_arm_sigma": -0.7244459080251789,
+          "longest_excursion": 244,
+          "mean_l_single_in_tail": 3.176417480370445,
+          "mean_l_single_outside": 2.9425233742092995,
+          "n_excursions": 243,
+          "n_measurements": 4967,
+          "share_of_M_loc2_percent": 16.5514601746702,
+          "share_of_sum_l_single": 0.165514601746702,
+          "total_length": 4967
+        },
+        "14": {
+          "M_loc2_error_without_tail": 0.0050691289696715765,
+          "M_loc2_without_tail": 0.2970527519229526,
+          "delta_M_loc2_if_tail_never_visited": -0.0008300605770473757,
+          "delta_in_units_of_arm_sigma": -0.16563506851258475,
+          "longest_excursion": 108,
+          "mean_l_single_in_tail": 3.221585538752363,
+          "mean_l_single_outside": 2.970527519229526,
+          "n_excursions": 68,
+          "n_measurements": 1058,
+          "share_of_M_loc2_percent": 3.5756904193658374,
+          "share_of_sum_l_single": 0.03575690419365837,
+          "total_length": 1058
+        },
+        "16": {
+          "M_loc2_error_without_tail": 0.0051114048622141,
+          "M_loc2_without_tail": 0.2978382719863592,
+          "delta_M_loc2_if_tail_never_visited": -4.454051364077838e-05,
+          "delta_in_units_of_arm_sigma": -0.008887870635560824,
+          "longest_excursion": 17,
+          "mean_l_single_in_tail": 3.363597972972973,
+          "mean_l_single_outside": 2.978382719863592,
+          "n_excursions": 4,
+          "n_measurements": 37,
+          "share_of_M_loc2_percent": 0.13056007238584805,
+          "share_of_sum_l_single": 0.0013056007238584804,
+          "total_length": 37
+        }
+      },
+      "total_sum_l_single": 95322.5
+    },
+    "lattice_dependence": {
+      "C": {
+        "128": {
+          "h": 0.078125,
+          "joint_k0_occupancy": 3.125e-05,
+          "l_single_mean": 2.98836669921875,
+          "max_total_order": 19,
+          "mean_total_order": 9.024375,
+          "n_excursions_ktot_ge_14": 7,
+          "n_excursions_ktot_ge_16": 10,
+          "tail_share_ktot_ge_14": 0.14020514119285804,
+          "tail_share_ktot_ge_16": 0.04979432777657502
+        },
+        "32": {
+          "h": 0.3125,
+          "joint_k0_occupancy": 0.00459375,
+          "l_single_mean": 3.2465234375,
+          "max_total_order": 11,
+          "mean_total_order": 5.3358125,
+          "n_excursions_ktot_ge_14": 0,
+          "n_excursions_ktot_ge_16": 0,
+          "tail_share_ktot_ge_14": 0.0,
+          "tail_share_ktot_ge_16": 0.0
+        },
+        "64": {
+          "h": 0.15625,
+          "joint_k0_occupancy": 0.0005625,
+          "l_single_mean": 2.9150341796875,
+          "max_total_order": 13,
+          "mean_total_order": 6.81915625,
+          "n_excursions_ktot_ge_14": 0,
+          "n_excursions_ktot_ge_16": 0,
+          "tail_share_ktot_ge_14": 0.0,
+          "tail_share_ktot_ge_16": 0.0
+        }
+      },
+      "D": {
+        "128": {
+          "h": 0.078125,
+          "joint_k0_occupancy": 0.0,
+          "l_single_mean": 2.92841552734375,
+          "max_total_order": 18,
+          "mean_total_order": 8.58446875,
+          "n_excursions_ktot_ge_14": 75,
+          "n_excursions_ktot_ge_16": 14,
+          "tail_share_ktot_ge_14": 0.04659439640043719,
+          "tail_share_ktot_ge_16": 0.010893062738072112
+        },
+        "32": {
+          "h": 0.3125,
+          "joint_k0_occupancy": 0.0084375,
+          "l_single_mean": 3.38783203125,
+          "max_total_order": 11,
+          "mean_total_order": 4.37659375,
+          "n_excursions_ktot_ge_14": 0,
+          "n_excursions_ktot_ge_16": 0,
+          "tail_share_ktot_ge_14": 0.0,
+          "tail_share_ktot_ge_16": 0.0
+        },
+        "64": {
+          "h": 0.15625,
+          "joint_k0_occupancy": 0.000875,
+          "l_single_mean": 3.0678564453125,
+          "max_total_order": 15,
+          "mean_total_order": 6.6909375,
+          "n_excursions_ktot_ge_14": 4,
+          "n_excursions_ktot_ge_16": 0,
+          "tail_share_ktot_ge_14": 0.0012637335527624675,
+          "tail_share_ktot_ge_16": 0.0
+        }
+      }
+    },
+    "lattice_reading": "the tail's share of sum(l_single) is a property of the lattice as well as of the sampler; a share that moves with h means a tail certification taken at one h does not transfer to another",
+    "per_spin": {
+      "D": {
+        "dn": {
+          "ladder": {
+            "10": {
+              "n_excursions": 16,
+              "n_measurements": 245,
+              "share_of_sum_l_single": 0.011794287353092467
+            },
+            "11": {
+              "n_excursions": 6,
+              "n_measurements": 65,
+              "share_of_sum_l_single": 0.003126357360153867
+            },
+            "12": {
+              "n_excursions": 2,
+              "n_measurements": 35,
+              "share_of_sum_l_single": 0.0014389580809668198
+            },
+            "8": {
+              "n_excursions": 75,
+              "n_measurements": 1733,
+              "share_of_sum_l_single": 0.06519163736922447
+            },
+            "9": {
+              "n_excursions": 34,
+              "n_measurements": 812,
+              "share_of_sum_l_single": 0.03244825461721297
+            }
+          },
+          "max_order": 12,
+          "mean_order": 4.18875,
+          "order_histogram": [
+            453,
+            1964,
+            4154,
+            5634,
+            6791,
+            5149,
+            3918,
+            2204,
+            921,
+            567,
+            180,
+            30,
+            35
+          ]
+        },
+        "up": {
+          "ladder": {
+            "10": {
+              "n_excursions": 16,
+              "n_measurements": 288,
+              "share_of_sum_l_single": 0.010666297617548953
+            },
+            "11": {
+              "n_excursions": 3,
+              "n_measurements": 16,
+              "share_of_sum_l_single": 0.0006427790732476351
+            },
+            "12": {
+              "n_excursions": 0,
+              "n_measurements": 0,
+              "share_of_sum_l_single": 0.0
+            },
+            "8": {
+              "n_excursions": 92,
+              "n_measurements": 2279,
+              "share_of_sum_l_single": 0.08201977691981269
+            },
+            "9": {
+              "n_excursions": 41,
+              "n_measurements": 929,
+              "share_of_sum_l_single": 0.03285676531227308
+            }
+          },
+          "max_order": 11,
+          "mean_order": 4.39571875,
+          "order_histogram": [
+            520,
+            1563,
+            3187,
+            5418,
+            7210,
+            5401,
+            3792,
+            2630,
+            1350,
+            641,
+            272,
+            16
+          ]
+        }
+      },
+      "E": {
+        "dn": {
+          "ladder": {
+            "10": {
+              "n_excursions": 10,
+              "n_measurements": 192,
+              "share_of_sum_l_single": 0.008290933410265152
+            },
+            "11": {
+              "n_excursions": 1,
+              "n_measurements": 10,
+              "share_of_sum_l_single": 0.0004319218967190328
+            },
+            "12": {
+              "n_excursions": 0,
+              "n_measurements": 0,
+              "share_of_sum_l_single": 0.0
+            },
+            "8": {
+              "n_excursions": 74,
+              "n_measurements": 1908,
+              "share_of_sum_l_single": 0.07377832489705997
+            },
+            "9": {
+              "n_excursions": 29,
+              "n_measurements": 570,
+              "share_of_sum_l_single": 0.02383520417529964
+            }
+          },
+          "max_order": 11,
+          "mean_order": 4.3645625,
+          "order_histogram": [
+            334,
+            1926,
+            3235,
+            5433,
+            6263,
+            5925,
+            4574,
+            2402,
+            1338,
+            378,
+            182,
+            10
+          ]
+        },
+        "up": {
+          "ladder": {
+            "10": {
+              "n_excursions": 14,
+              "n_measurements": 239,
+              "share_of_sum_l_single": 0.008840875711400771
+            },
+            "11": {
+              "n_excursions": 1,
+              "n_measurements": 29,
+              "share_of_sum_l_single": 0.001147420598494584
+            },
+            "12": {
+              "n_excursions": 1,
+              "n_measurements": 3,
+              "share_of_sum_l_single": 0.00010818537071520365
+            },
+            "8": {
+              "n_excursions": 65,
+              "n_measurements": 2249,
+              "share_of_sum_l_single": 0.0755650226861444
+            },
+            "9": {
+              "n_excursions": 30,
+              "n_measurements": 903,
+              "share_of_sum_l_single": 0.03125081958614178
+            }
+          },
+          "max_order": 12,
+          "mean_order": 4.53240625,
+          "order_histogram": [
+            226,
+            1283,
+            3360,
+            5104,
+            6480,
+            6137,
+            4176,
+            2985,
+            1346,
+            664,
+            210,
+            26,
+            3
+          ]
+        }
+      }
+    },
+    "reading": "the question is not how rarely the tail is visited but how much of sum(l_single) it carries; a share below the observable's own error bar is a bound on the bias a sampler could incur by never visiting it"
+  },
+  "9_efficiency_per_cost": {
+    "D": {
+      "n_eff_per_measurement": 0.1003126612555054,
+      "n_eff_pooled": 3210.005160176173,
+      "n_measurements_pooled": 32000,
+      "pooled_error": 0.004385607374852485,
+      "relative_error_percent": 1.4976041937704434,
+      "seconds_per_independent_sample": 0.018342649641338433,
+      "tau_int_pooled": 4.984415663407183
+    },
+    "E": {
+      "n_eff_per_measurement": 0.07897360818595604,
+      "n_eff_pooled": 2527.1554619505932,
+      "n_measurements_pooled": 32000,
+      "pooled_error": 0.0050113818559160295,
+      "relative_error_percent": 1.6823333356690493,
+      "seconds_per_independent_sample": 0.10281915929281281,
+      "tau_int_pooled": 6.3312290204934
+    },
+    "cost_basis": {
+      "D": 0.00184,
+      "E": 0.00812
+    },
+    "cost_source": "P6-J decision report Q7, from the P5-production timings; reported against the per-file cpu_seconds/n_sweeps of the ladder provenance as a cross-check",
+    "note": "'per computational cost' is expressed two ways: N_eff per scored proposal is P6-H C7's frozen metric (eta_E/eta_D = 1.1875), while seconds per independent sample is what a production budget spends.  P6-I records that they point in opposite directions for arm E, and that is not re-litigated here."
+  },
+  "created_utc": "2026-10-13T01:26:27.558003+00:00",
+  "e1_inputs": {
+    "x=0.00 y=1": {
+      "bytes": 641922,
+      "path": "E:/physics notes/condensed matter physics/Kondo effect/QMC/anderson_cthyb/results/p6_e1_x0_y1.npz",
+      "sha256": "fb017a5fe5439110806c1e5099bd06a3370ca1e2ae70aff5c1ca59e139d01511"
+    },
+    "x=0.25 y=6": {
+      "bytes": 546409,
+      "path": "E:/physics notes/condensed matter physics/Kondo effect/QMC/anderson_cthyb/results/p6_e1_x0.25_y6.npz",
+      "sha256": "9e23291ee884bc7148841688c6f13d6b4d7a8c67f41bae9a1d3961478a14563b"
+    },
+    "x=0.50 y=6": {
+      "bytes": 577383,
+      "path": "E:/physics notes/condensed matter physics/Kondo effect/QMC/anderson_cthyb/results/p6_e1_x0.5_y6.npz",
+      "sha256": "5f92b4924eaa4bb65fc3307e91c150bad46f4b36b104a7deacb37b14d9bb4116"
+    },
+    "x=1.00 y=3": {
+      "bytes": 583670,
+      "path": "E:/physics notes/condensed matter physics/Kondo effect/QMC/anderson_cthyb/results/p6_e1_x1_y3.npz",
+      "sha256": "d9eaf368303e30a6005cc9c56b05b2002ab8c79261f9aa7bf36072d8a58cc7af"
+    },
+    "x=1.00 y=6": {
+      "bytes": 555374,
+      "path": "E:/physics notes/condensed matter physics/Kondo effect/QMC/anderson_cthyb/results/p6_e1_x1_y6.npz",
+      "sha256": "3a19ce12ea68e9479bd7e45763f1560fe80577894156d1968b409b10444f6c40"
+    }
+  },
+  "inputs": {
+    "D": {
+      "bytes": 1795522,
+      "path": "E:/physics notes/condensed matter physics/Kondo effect/QMC/anderson_cthyb/results/p6g_ladder_armD_ntau128.npz",
+      "sha256": "37eabf5c985466055939b80ef3a1ec0a60ab88bfab121516d49d4da5cd192ce6"
+    },
+    "E": {
+      "bytes": 84668,
+      "path": "E:/physics notes/condensed matter physics/Kondo effect/QMC/anderson_cthyb/results/p6h_arm_e_ntau128.npz",
+      "sha256": "ea7cd5a19bb5249604fe978cf19e6c0cfbe4f24d6418a42dec7886ac6484d1ff"
+    }
+  },
+  "ladder_inputs": {
+    "C": {
+      "128": {
+        "bytes": 1795522,
+        "path": "E:/physics notes/condensed matter physics/Kondo effect/QMC/anderson_cthyb/results/p6g_ladder_armC_ntau128.npz",
+        "sha256": "3da714fa5308d457b162a4bc7866590ccab74fa294bdc8f7072b6c73cd71592d"
+      },
+      "32": {
+        "bytes": 1795522,
+        "path": "E:/physics notes/condensed matter physics/Kondo effect/QMC/anderson_cthyb/results/p6g_ladder_armC_ntau32.npz",
+        "sha256": "d1133395c3b3ae7a2fa4cd65ca2ef6dcd2f39301db510cc2382bc9fb2ed8d1ad"
+      },
+      "64": {
+        "bytes": 1795522,
+        "path": "E:/physics notes/condensed matter physics/Kondo effect/QMC/anderson_cthyb/results/p6g_ladder_armC_ntau64.npz",
+        "sha256": "2e28c6f41a9c986d357ff36fb1dfe87b31332f8eeb931c7db6f36573ad447474"
+      }
+    },
+    "D": {
+      "128": {
+        "bytes": 1795522,
+        "path": "E:/physics notes/condensed matter physics/Kondo effect/QMC/anderson_cthyb/results/p6g_ladder_armD_ntau128.npz",
+        "sha256": "37eabf5c985466055939b80ef3a1ec0a60ab88bfab121516d49d4da5cd192ce6"
+      },
+      "32": {
+        "bytes": 1795522,
+        "path": "E:/physics notes/condensed matter physics/Kondo effect/QMC/anderson_cthyb/results/p6g_ladder_armD_ntau32.npz",
+        "sha256": "193178e75a6c2a7958abb28b3e009a8f43bbc7803ade884b2ee263327a1cc069"
+      },
+      "64": {
+        "bytes": 1795522,
+        "path": "E:/physics notes/condensed matter physics/Kondo effect/QMC/anderson_cthyb/results/p6g_ladder_armD_ntau64.npz",
+        "sha256": "7b965991f766cea512c48e26496ea5746284fd5085eb8d8701baf8cc071cf05d"
+      }
+    }
+  },
+  "new_sampling": false,
+  "no_sampler_constructed": true,
+  "note": "Every number is re-derived from artifacts already on the P6-H/P6-G/P6-C record. No frozen verdict is relabelled: P6-H stays FAIL at C2 and P6-I stays FAIL at S5.",
+  "point": {
+    "D": 10.0,
+    "U": 6.0,
+    "amplitude": 2.0,
+    "beta": 10.0,
+    "eps_d": -6.0,
+    "gamma": 1.0,
+    "h": 0.078125,
+    "measure_every": 1,
+    "n_bath": 4,
+    "n_chains_per_arm": 2,
+    "n_meas_per_chain": 16000,
+    "n_tau": 128,
+    "n_therm": 3000,
+    "p_complement": 1.0,
+    "x": 1.0,
+    "y": 6.0
+  },
+  "section": "Tasks 1-3 -- observable-focused evidence review",
+  "stage": "P6-K"
+}

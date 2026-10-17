@@ -1,0 +1,199 @@
+{
+  "stage": "P7-A1R",
+  "section": "2 -- correct the U = 0 reference",
+  "created_utc": "2026-10-13T14:25:57.116640+00:00",
+  "point": {
+    "beta": 10.0,
+    "eps_d": -1.0,
+    "gamma": 1.0,
+    "D": 10.0
+  },
+  "formula": "G_d(i omega_n) = 1/(i omega_n - eps_d - Delta(i omega_n)); n = 1/2 + (1/beta) sum_n [G_d(i omega_n) - 1/(i omega_n)]",
+  "n_reference": 0.7618846834377085,
+  "n_reference_raw_uncorrected": 0.7618822770659137,
+  "routes": {
+    "matsubara_with_exact_tail": 0.7618846834377085,
+    "dense_bath_ladder": {
+      "500": 0.7618583532908884,
+      "1000": 0.761871586593321,
+      "2000": 0.7618781995680682,
+      "3000": 0.7618804033478278
+    },
+    "real_axis_spectral": 0.7618847050268779
+  },
+  "comparison_to_the_recorded_chain": {
+    "n_reference": 0.7618846834377085,
+    "n_measured": 0.75591,
+    "err": 0.005055,
+    "sigma": 1.1819353981619334,
+    "smoke_payload_read": true
+  },
+  "gates": {
+    "R1_kernel_forms_agree": {
+      "closed_form_vs_stable_at_D_10": 1.1510117827971347e-16,
+      "D_ladder_max_abs_diff": {
+        "100": 1.1414222115307482e-16,
+        "10000": 7.389446865070816e-17,
+        "1e+08": 6.466545127940635e-17,
+        "1e+10": 3.921335950210781e-18,
+        "1e+12": 3.92133595021078e-22,
+        "1e+15": 3.921335950210781e-28,
+        "1e+18": 3.92133595021078e-34
+      },
+      "worst_over_ladder": 1.1414222115307482e-16,
+      "naive_real_part_at_D_1e18": 3.92133595021078e-34,
+      "pass": true,
+      "criterion": "the two algebraically independent forms agree to < 1e-12 at D = 10 and to < 1e-15 across D = 1e2..1e18. The ladder is not monotone in quality -- at moderate D the agreement sits at the log's own round-off floor (~1e-16), and it *improves* as D grows, which is the opposite of the cancellation this form was expected to suffer. AGENTS.md asks that two independent forms of Delta that disagree be treated as a quadrature bug; these are recorded as agreeing, so there is no quadrature bug to grade. The stable form is the one the reference sums with because its real part is zero by construction -- the log form's is measured at 3.9e-34 at D = 1e18 and 1.1e-16 at D = 100 -- not because the log form is wrong."
+    },
+    "R1b_transform_of_the_kernel": {
+      "midpoint_n_tau": {
+        "20000": 3.1249982324066394e-07,
+        "200000": 3.1250004806083677e-09
+      },
+      "midpoint_order_ratio_per_10x": 99.99992805755576,
+      "simpson_with_endpoints_n_tau": {
+        "200000": 0.00010610329539536986
+      },
+      "simpson_over_midpoint": 33953.04930472008,
+      "tolerance_used": 1e-08,
+      "endpoint_convention": {
+        "Delta_0_plus": -3.183098861837907,
+        "minus_Gamma_D_over_pi": -3.183098861837907,
+        "Delta_beta": 3.183098861837907,
+        "plus_Gamma_D_over_pi": 3.183098861837907,
+        "Delta_beta_minus": -3.1830988618219944,
+        "seam_jump": 6.366197723675814
+      },
+      "pass": true,
+      "criterion": "the midpoint transform matches the closed form to < tol (1e-08 when n_tau = 200000) with the error falling by ~100 per 10x refinement, i.e. O(h^2), which is what an analytic integrand must give; the endpoint-sampling rule must be visibly worse (> 10x) because the kernel's antiperiodic seam sits at tau = beta, where the kernel returns -Delta(0+). That seam is the documented endpoint convention (hybridization.py's docstring), verified by G1, and re-measured in 'endpoint_convention' above."
+    },
+    "R2_particle_hole_point_is_one_half": {
+      "values": {
+        "beta=10,Gamma=1": {
+          "n": 0.5,
+          "abs_err": 0.0
+        },
+        "beta=10,Gamma=0.3": {
+          "n": 0.5,
+          "abs_err": 0.0
+        },
+        "beta=1,Gamma=1": {
+          "n": 0.5,
+          "abs_err": 0.0
+        },
+        "beta=1,Gamma=0.3": {
+          "n": 0.5,
+          "abs_err": 0.0
+        },
+        "beta=0.05,Gamma=1": {
+          "n": 0.5,
+          "abs_err": 0.0
+        },
+        "beta=0.05,Gamma=0.3": {
+          "n": 0.5,
+          "abs_err": 0.0
+        }
+      },
+      "worst_abs_err": 0.0,
+      "pass": true,
+      "criterion": "|n(eps_d=0) - 1/2| < 1e-12 at three temperatures and two hybridizations. The identity is exact, not asymptotic: with eps_d = 0 the self-energy is purely imaginary and odd in omega_n, so Re G(i omega_n) = 0 term by term and the sum vanishes identically. It therefore tests the *prescription* -- the symmetric summation and the 1/2 -- rather than the model."
+    },
+    "R3_tail_correction_is_real": {
+      "raw_at_N": 0.7618822770659137,
+      "corrected_at_N": 0.7618846834377085,
+      "raw_minus_corrected": -2.4063717948275e-06,
+      "corrected_at_8N": 0.7618846834377078,
+      "corrected_drift_N_to_8N": 7.771561172376096e-16,
+      "exact_tail_sum": 2.533023258877165e-05,
+      "N": 200000,
+      "pass": true,
+      "criterion": "|n_corrected(N) - n_corrected(8N)| < 1e-08"
+    },
+    "R4_dense_bath_route_agrees": {
+      "convergence": {
+        "500": {
+          "n": 0.7618583532908884,
+          "weight_sum": 1.0000000000000004
+        },
+        "1000": {
+          "n": 0.761871586593321,
+          "weight_sum": 1.0000000000000013
+        },
+        "2000": {
+          "n": 0.7618781995680682,
+          "weight_sum": 1.0000000000000007
+        },
+        "3000": {
+          "n": 0.7618804033478278,
+          "weight_sum": 0.9999999999999997
+        }
+      },
+      "matsubara": 0.7618846834377085,
+      "gap_at_largest_Nb": 4.280089880737137e-06,
+      "pass": true,
+      "criterion": "|n(Nb=3000) - n_matsubara| < 3e-03, with the N_b ladder monotone toward it"
+    },
+    "R5_free_impurity_limit": {
+      "values": {
+        "beta=10": {
+          "n_computed": 0.9999545385035711,
+          "fermi_function": 0.9999546021312976,
+          "abs_err": 6.362772653201176e-08
+        },
+        "beta=0.05": {
+          "n_computed": 0.5124973961675487,
+          "fermi_function": 0.5124973964842103,
+          "abs_err": 3.1666158584187087e-10
+        }
+      },
+      "worst_abs_err": 6.362772653201176e-08,
+      "pass": true,
+      "criterion": "|n(Gamma->0) - 1/(1+e^{beta eps_d})| < 1e-05 at beta = 10 and beta = 0.05. With Gamma = 0 the sum has a closed form, so this pins the 1/2 and the symmetric summation against an independent analytic result, at a temperature far from the one the reference is used at."
+    },
+    "R6_spectral_route_agrees": {
+      "n_spectral": 0.7618847050268779,
+      "n_matsubara": 0.7618846834377085,
+      "gap": 2.1589169341140746e-08,
+      "detail": {
+        "n_band": 0.761884704993852,
+        "n_bound": 3.3025929232870785e-11,
+        "poles": [
+          {
+            "omega": -10.000000000010512,
+            "Z": 3.3025929232870785e-11,
+            "occupation": 1.0
+          }
+        ]
+      },
+      "pass": true,
+      "criterion": "|n_spectral - n_matsubara| < 1e-05 with the bound states included; the measured grid drift is recorded under R7"
+    },
+    "R7_spectral_grid_converged": {
+      "band_integral": {
+        "2000000": 0.7618847050268779,
+        "8000000": 0.7618847769039436,
+        "drift": 7.187706574374175e-08
+      },
+      "matsubara": 0.7618846834377085,
+      "both_grids_within_of_matsubara": {
+        "at_lo": 2.1589169341140746e-08,
+        "at_hi": 9.34662350848825e-08
+      },
+      "pass": true,
+      "criterion": "the real-axis route agrees with the Matsubara route to < 1e-05 at *both* grids, and refining the grid by 4x moves it by < 1e-05. This is a convergence statement about the trapezoid rule, not an order-of-accuracy claim: the band integrand has a log divergence at omega = +/-D, so the measured drift (~5e-07) refines slowly and the loose tolerance is the honest one. The reference itself is route 1, whose convergence is the exact tail of R3."
+    },
+    "R8_reference_is_sampler_independent": {
+      "sampler_imports_in_this_module": [],
+      "pass": true,
+      "criterion": "no module under src/ that samples, and no Monte Carlo result, is imported or read by the reference: the benchmark cannot have been calibrated on the quantity it is used to test"
+    }
+  },
+  "all_gates_pass": true,
+  "what_the_original_test_compared": {
+    "n_ref_as_recorded": 0.9404396578996268,
+    "that_number_is": "the exact U = 0 occupation of a two-level bath E_K=[-1,1], V_K=0.5",
+    "this_reference": 0.7618846834377085,
+    "difference": 0.17855497446191826
+  },
+  "note": "The Monte Carlo value is not an input to the reference. It is read from the preserved P7-A1 failure excerpt and used only as the quantity under test."
+}

@@ -1,0 +1,1013 @@
+{
+  "stage": "P7-A0",
+  "section": "architecture audit for a continuous bath and continuous imaginary time",
+  "created_utc": "2026-10-13T09:05:40.453701+00:00",
+  "sampling_performed": false,
+  "note": "No Markov chain is run by this tool.  Every number below is either a static inspection of existing source or the evaluation of an existing function on explicit inputs.",
+  "reference_parameters": {
+    "beta": 10.0,
+    "gamma": 1.0,
+    "D": 10.0,
+    "n_tau_reference": 128
+  },
+  "A_static_audit": {
+    "Grid (src/updates.py)": {
+      "n_lines": 73,
+      "n_lattice_hits": 22,
+      "lattice_hits": [
+        {
+          "line": 4,
+          "token": "n_tau",
+          "text": "The *position* density is ``1/beta`` in both cases -- a lattice of ``n_tau`` sites of width"
+        },
+        {
+          "line": 5,
+          "token": "n_tau",
+          "text": "``h = beta/n_tau`` gives each site probability ``1/n_tau = h/beta``, i.e. the same density --"
+        },
+        {
+          "line": 11,
+          "token": "n_tau",
+          "text": "__slots__ = (\"beta\", \"n_tau\")"
+        },
+        {
+          "line": 13,
+          "token": "n_tau",
+          "text": "def __init__(self, beta: float, n_tau: int | None = None):"
+        },
+        {
+          "line": 15,
+          "token": "n_tau",
+          "text": "if n_tau is not None:"
+        },
+        {
+          "line": 16,
+          "token": "n_tau",
+          "text": "n_tau = int(n_tau)"
+        },
+        {
+          "line": 17,
+          "token": "n_tau",
+          "text": "if n_tau < 1:"
+        },
+        {
+          "line": 18,
+          "token": "n_tau",
+          "text": "raise ValueError(f\"n_tau must be >= 1, got {n_tau}\")"
+        },
+        {
+          "line": 19,
+          "token": "n_tau",
+          "text": "self.n_tau = n_tau"
+        },
+        {
+          "line": 24,
+          "token": "n_tau",
+          "text": "if self.n_tau is None:"
+        },
+        {
+          "line": 26,
+          "token": "n_tau",
+          "text": "return self.beta / self.n_tau"
+        },
+        {
+          "line": 29,
+          "token": "is_lattice",
+          "text": "def is_lattice(self) -> bool:"
+        },
+        {
+          "line": 30,
+          "token": "n_tau",
+          "text": "return self.n_tau is not None"
+        },
+        {
+          "line": 35,
+          "token": "n_tau",
+          "text": "if self.n_tau is None:"
+        },
+        {
+          "line": 37,
+          "token": "n_tau",
+          "text": "return np.arange(self.n_tau, dtype=float) * self.h"
+        },
+        {
+          "line": 40,
+          "token": "n_tau",
+          "text": "if self.n_tau is None:"
+        },
+        {
+          "line": 42,
+          "token": "n_tau",
+          "text": "return float(rng.integers(self.n_tau)) * self.h"
+        },
+        {
+          "line": 49,
+          "token": "n_tau",
+          "text": "if self.n_tau is None:"
+        },
+        {
+          "line": 56,
+          "token": "shift_values",
+          "text": "def shift_values(self, amplitude: float) -> np.ndarray:"
+        },
+        {
+          "line": 58,
+          "token": "n_tau",
+          "text": "if self.n_tau is None:"
+        },
+        {
+          "line": 67,
+          "token": "n_tau",
+          "text": "if self.n_tau is None:"
+        },
+        {
+          "line": 73,
+          "token": "n_tau",
+          "text": "return f\"Grid(beta={self.beta!r}, n_tau={self.n_tau!r})\""
+        }
+      ],
+      "names_no_lattice_token": false
+    },
+    "UniformLength (src/updates.py)": {
+      "n_lines": 27,
+      "n_lattice_hits": 10,
+      "lattice_hits": [
+        {
+          "line": 1,
+          "token": "UniformLength",
+          "text": "class UniformLength(LengthProposal):"
+        },
+        {
+          "line": 2,
+          "token": "n_tau",
+          "text": "\"\"\"Uniform on the lattice values ``{h, 2h, ..., (n_tau-1)h}``."
+        },
+        {
+          "line": 4,
+          "token": "n_tau",
+          "text": "Density ``1/(beta - h)``: each of the ``n_tau - 1`` values carries probability ``1/(n_tau-1)``"
+        },
+        {
+          "line": 5,
+          "token": "n_tau",
+          "text": "in a cell of width ``h``, so ``pdf = 1/((n_tau-1) h) = 1/(beta - h)``.  With"
+        },
+        {
+          "line": 14,
+          "token": "n_tau",
+          "text": "def __init__(self, beta: float, n_tau: int):"
+        },
+        {
+          "line": 15,
+          "token": "n_tau",
+          "text": "self.beta, self.n_tau = float(beta), int(n_tau)"
+        },
+        {
+          "line": 16,
+          "token": "n_tau",
+          "text": "self.h = self.beta / self.n_tau"
+        },
+        {
+          "line": 17,
+          "token": "n_tau",
+          "text": "if self.n_tau < 2:"
+        },
+        {
+          "line": 24,
+          "token": "n_tau",
+          "text": "return float(rng.integers(1, self.n_tau)) * self.h"
+        },
+        {
+          "line": 27,
+          "token": "n_tau",
+          "text": "return np.arange(1, self.n_tau, dtype=float) * self.h"
+        }
+      ],
+      "names_no_lattice_token": false
+    },
+    "TruncatedExponential (src/updates.py)": {
+      "n_lines": 24,
+      "n_lattice_hits": 0,
+      "lattice_hits": [],
+      "names_no_lattice_token": true
+    },
+    "lattice_kernel (src/sampler.py)": {
+      "n_lines": 29,
+      "n_lattice_hits": 9,
+      "lattice_hits": [
+        {
+          "line": 1,
+          "token": "n_tau",
+          "text": "def lattice_kernel(kern, beta: float, n_tau: int):"
+        },
+        {
+          "line": 5,
+          "token": "n_tau",
+          "text": "of distinct values is exactly the ``2 n_tau`` multiples of ``h`` in ``(-beta, beta)``.  The"
+        },
+        {
+          "line": 11,
+          "token": "n_tau",
+          "text": "h = beta / n_tau"
+        },
+        {
+          "line": 12,
+          "token": "n_tau",
+          "text": "offsets = np.arange(-n_tau, n_tau + 1, dtype=float) * h"
+        },
+        {
+          "line": 19,
+          "token": "rint\\(",
+          "text": "idx = np.rint(arr / h).astype(np.int64)"
+        },
+        {
+          "line": 21,
+          "token": "lattice_kernel",
+          "text": "raise ValueError(\"lattice_kernel was called off the lattice\")"
+        },
+        {
+          "line": 22,
+          "token": "n_tau",
+          "text": "if np.any(idx < -n_tau) or np.any(idx > n_tau):"
+        },
+        {
+          "line": 23,
+          "token": "lattice_kernel",
+          "text": "raise ValueError(\"lattice_kernel argument outside (-beta, beta)\")"
+        },
+        {
+          "line": 24,
+          "token": "n_tau",
+          "text": "return table[idx + n_tau]"
+        }
+      ],
+      "names_no_lattice_token": false
+    },
+    "insert_remove (src/updates.py)": {
+      "n_lines": 123,
+      "n_lattice_hits": 9,
+      "lattice_hits": [
+        {
+          "line": 21,
+          "token": "_insert_proposals",
+          "text": "def _insert_proposals(self, sector: SpinConfig):"
+        },
+        {
+          "line": 24,
+          "token": "n_tau",
+          "text": "Enumerating the gap structure instead of scanning all ``n_tau (n_tau - 1)`` pairs keeps"
+        },
+        {
+          "line": 26,
+          "token": "n_tau",
+          "text": "``(g-1)(g-2)/2`` intervals, not ``n_tau^2`` candidates that are then filtered."
+        },
+        {
+          "line": 31,
+          "token": "self\\.grid\\.h",
+          "text": "h = self.grid.h"
+        },
+        {
+          "line": 35,
+          "token": "n_tau",
+          "text": "n = self.grid.n_tau"
+        },
+        {
+          "line": 39,
+          "token": "round\\(.*?/\\s*h",
+          "text": "g = int(round(gl / h))"
+        },
+        {
+          "line": 54,
+          "token": "is_lattice",
+          "text": "if not self.grid.is_lattice:"
+        },
+        {
+          "line": 58,
+          "token": "n_tau",
+          "text": "total = self.grid.n_tau * (self.grid.n_tau - 1)"
+        },
+        {
+          "line": 62,
+          "token": "_insert_proposals",
+          "text": "props = self._insert_proposals(sector)"
+        }
+      ],
+      "names_no_lattice_token": false
+    },
+    "shift (src/updates.py)": {
+      "n_lines": 62,
+      "n_lattice_hits": 2,
+      "lattice_hits": [
+        {
+          "line": 16,
+          "token": "is_lattice",
+          "text": "if grid.is_lattice and int(round(self.amplitude / grid.h)) < 1:"
+        },
+        {
+          "line": 39,
+          "token": "shift_values",
+          "text": "deltas = self.grid.shift_values(self.amplitude)"
+        }
+      ],
+      "names_no_lattice_token": false
+    },
+    "complement (src/updates.py)": {
+      "n_lines": 17,
+      "n_lattice_hits": 0,
+      "lattice_hits": [],
+      "names_no_lattice_token": true
+    },
+    "pair_complement (src/updates.py)": {
+      "n_lines": 57,
+      "n_lattice_hits": 0,
+      "lattice_hits": [],
+      "names_no_lattice_token": true
+    },
+    "split_merge (tools/p6_e2f_updates.py)": {
+      "n_lines": 113,
+      "n_lattice_hits": 3,
+      "lattice_hits": [
+        {
+          "line": 30,
+          "token": "_insert_proposals",
+          "text": "return self._m1._insert_proposals(sector.complement())"
+        },
+        {
+          "line": 37,
+          "token": "is_lattice",
+          "text": "if not self.grid.is_lattice:"
+        },
+        {
+          "line": 42,
+          "token": "n_tau",
+          "text": "total = self.grid.n_tau * (self.grid.n_tau - 1)"
+        }
+      ],
+      "names_no_lattice_token": false
+    }
+  },
+  "B_kernel": {
+    "limits_and_identities": {
+      "endpoint": {
+        "Delta(0+)": -3.183098861837907,
+        "Delta(beta-)": 3.183098861837907,
+        "expected_0+": -3.183098861837907,
+        "expected_beta-": 3.183098861837907,
+        "abs_err_0": 0.0,
+        "abs_err_beta": 0.0,
+        "jump": -6.366197723675814
+      },
+      "antiperiodicity": {
+        "n_points": 4000,
+        "max_abs_residual": 2.7977620220553945e-14
+      },
+      "tau_symmetry": {
+        "n_points": 4000,
+        "max_abs_residual": 1.199040866595169e-14
+      },
+      "sign": {
+        "max_value_on_interior": -0.10000000012935122,
+        "negative_everywhere_interior": true
+      },
+      "high_frequency": {
+        "omega": [
+          1000.0,
+          100000.0,
+          10000000.0,
+          1000000000.0
+        ],
+        "Delta_matsubara_imag": [
+          -0.006365985529816376,
+          -6.3661977024565e-05,
+          -6.366197723428613e-07,
+          -6.366197680129915e-09
+        ],
+        "asymptote_imag": [
+          -0.006366197723675814,
+          -6.366197723675813e-05,
+          -6.366197723675814e-07,
+          -6.366197723675814e-09
+        ],
+        "relative_error": [
+          3.333133349741978e-05,
+          3.333122008147337e-09,
+          3.8830284956577554e-11,
+          6.840173866468067e-09
+        ],
+        "note": "Delta(iw) = -i Gamma sgn(w)[1 - (2/pi) arctan(|w|/D)] -> -2 i D Gamma/(pi w)"
+      },
+      "matsubara_real_part_max": 0.0,
+      "endpoint_ladder": {
+        "exact_value": -3.183098861837907,
+        "by_beta": {
+          "5": -3.183098861837907,
+          "10": -3.183098861837907,
+          "20": -3.183098861837907,
+          "50": -3.183098861837907,
+          "100": -3.183098861837907,
+          "1000": -3.183098861837907,
+          "10000": -3.183098861837907
+        },
+        "max_abs_deviation": 0.0
+      },
+      "bulk_one_over_tau": {
+        "beta": 1000.0,
+        "tau": [
+          0.5,
+          1.0,
+          2.0,
+          5.0,
+          10.0
+        ],
+        "Delta_tau": [
+          -0.632330523882262,
+          -0.31829595853669373,
+          -0.15915598996622699,
+          -0.06366459530600056,
+          -0.031836225209097624
+        ],
+        "Delta_tau_direct_quadrature": [
+          -0.6323305238825676,
+          -0.31829595853709514,
+          -0.15915598996667898,
+          -0.06366459530648343,
+          -0.03183622520959058
+        ],
+        "max_abs_deviation_vs_direct_quadrature": 4.929529007213773e-13,
+        "minus_Gamma_over_pi_tau": [
+          -0.6366197723675814,
+          -0.3183098861837907,
+          -0.15915494309189535,
+          -0.06366197723675814,
+          -0.03183098861837907
+        ],
+        "ratio": [
+          0.9932624642345497,
+          0.9999562450061984,
+          1.000006577705419,
+          1.000041124535493,
+          1.0001645123493128
+        ],
+        "one_minus_exp_minus_Dtau": [
+          0.9932620530009145,
+          0.9999546000702375,
+          0.9999999979388464,
+          1.0,
+          1.0
+        ],
+        "closed_form": [
+          -0.6323302620827987,
+          -0.3182954349373152,
+          -0.15915494276385256,
+          -0.06366197723675814,
+          -0.03183098861837907
+        ],
+        "residual_above_closed_form": [
+          4.140233023086637e-07,
+          1.6450106443688384e-06,
+          6.5797665862454835e-06,
+          4.112453549298678e-05,
+          0.00016451234931280645
+        ],
+        "production_beta_10": {
+          "tau": [
+            0.5,
+            1.0,
+            2.0,
+            5.0,
+            10.0
+          ],
+          "Delta_tau": [
+            -0.6349558118651836,
+            -0.32359234650350355,
+            -0.17013016134236522,
+            -0.1,
+            3.183098861837907
+          ],
+          "ratio_to_asymptote": [
+            0.9973862569549017,
+            1.0165953385332895,
+            1.0689593300544415,
+            1.5707963267948968,
+            -100.00000000000001
+          ]
+        }
+      },
+      "short_time_expansion": {
+        "tau": 1e-09,
+        "Delta_tau_beta1000": -3.1830988459224137,
+        "endpoint_plus_slope_tau": -3.1830988459224128,
+        "predicted_correction": 1.5915494309189538e-08,
+        "abs_deviation": 8.881784197001252e-16
+      },
+      "low_temperature": {
+        "100.0": {
+          "finite": true,
+          "Delta(0+)": -3.183098861837907,
+          "Delta(1e-9)": -3.1830988459224656,
+          "Delta(beta/2)": -0.010000000000000002,
+          "Delta(beta-)": -3.1830988459224074,
+          "within_endpoint_band": true,
+          "half_beta_over_minus_Gamma_over_beta": 1.0000000000000002,
+          "endpoint_left": 3.183098861837907
+        },
+        "1000.0": {
+          "finite": true,
+          "Delta(0+)": -3.183098861837907,
+          "Delta(1e-9)": -3.1830988459224137,
+          "Delta(beta/2)": -0.001,
+          "Delta(beta-)": -3.1830988459225815,
+          "within_endpoint_band": true,
+          "half_beta_over_minus_Gamma_over_beta": 1.0,
+          "endpoint_left": 3.183098861837907
+        },
+        "10000.0": {
+          "finite": true,
+          "Delta(0+)": -3.183098861837907,
+          "Delta(1e-9)": -3.1830988459224128,
+          "Delta(beta/2)": -0.0001,
+          "Delta(beta-)": -3.1830988459153433,
+          "within_endpoint_band": true,
+          "half_beta_over_minus_Gamma_over_beta": 1.0,
+          "endpoint_left": 3.183098861837907
+        }
+      },
+      "quadrature_agreement": {
+        "tau": [
+          -1.170035618040758,
+          -0.32359234650350355,
+          -0.14142135623554125,
+          -0.1,
+          -0.14142135623554125,
+          -1.170035618040758
+        ],
+        "max_rel_tau_vs_softplus": 2.0163693232510418e-16,
+        "max_rel_tau_vs_series": 2.372199203824755e-17,
+        "n_points": 6
+      },
+      "D_to_infinity": {
+        "Delta_infinite_band(tau=2)": -0.17013016167040798,
+        "finite_D": {
+          "10.0": -0.1701301613423652,
+          "50.0": -0.17013016167040798,
+          "200.0": -0.17013016167040798,
+          "1000.0": -0.17013016167040798
+        }
+      }
+    },
+    "cost": {
+      "Hybridization.tau (exact, production continuum form (2.4))": {
+        "seconds_for_n": 20000,
+        "per_eval_us_min": 51.96817500036559,
+        "speedup_vs_exact_min": 1.0,
+        "speedup_vs_exact_median_of_ratios": 1.0,
+        "speedup_vs_exact_iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "TauCache(4096) cubic spline (measured-error interpolant)": {
+        "seconds_for_n": 20000,
+        "per_eval_us_min": 0.25136999975075014,
+        "speedup_vs_exact_min": 206.7397662883218,
+        "speedup_vs_exact_median_of_ratios": 193.18569989953218,
+        "speedup_vs_exact_iqr": [
+          187.7536762781864,
+          204.00522062406557
+        ]
+      },
+      "lattice_kernel table lookup (discrete bath, lattice-only)": {
+        "seconds_for_n": 20000,
+        "per_eval_us_min": 0.02097000033245422,
+        "speedup_vs_exact_min": 2478.215268310561,
+        "speedup_vs_exact_median_of_ratios": 2095.933288759899,
+        "speedup_vs_exact_iqr": [
+          1872.2641793723287,
+          2475.1014044697886
+        ]
+      },
+      "Hybridization.tau_discrete (4-level sum, no table)": {
+        "seconds_for_n": 20000,
+        "per_eval_us_min": 0.1905150005768519,
+        "speedup_vs_exact_min": 272.77733954288885,
+        "speedup_vs_exact_median_of_ratios": 245.64422935310373,
+        "speedup_vs_exact_iqr": [
+          228.4218333265071,
+          283.59450308745375
+        ]
+      },
+      "n": 20000,
+      "rounds": 7,
+      "exact_us_max_over_min": 1.1938003402966826
+    },
+    "tacache_interpolation_error": {
+      "1024": {
+        "max_abs": 4.8208552705375496e-09,
+        "max_rel": 1.5652109225431743e-08,
+        "at_abs": 9.368277944051144,
+        "at_rel": 4.947345456897501
+      },
+      "4096": {
+        "max_abs": 3.02977642974156e-11,
+        "max_rel": 1.0027894677960681e-10,
+        "at_abs": 0.6270666564472316,
+        "at_rel": 5.015012216270398
+      },
+      "16384": {
+        "max_abs": 1.816324868286756e-13,
+        "max_rel": 6.039608015395895e-13,
+        "at_abs": 0.6264867998668877,
+        "at_rel": 5.004192439059276
+      }
+    }
+  },
+  "C_proposals": {
+    "densities": {
+      "position_density_lattice": -2.302585092994046,
+      "position_density_continuum": -2.302585092994046,
+      "position_density_identical": true,
+      "lattice_site_probability": 0.0078125,
+      "h_times_continuum_density": 0.007812499999999998,
+      "note_position": "1/n_tau = h/beta exactly, so the lattice site probability IS the continuum density times the cell width -- positions need no special handling, and log_position_density() is -log(beta) in both cases.",
+      "length_uniform": {
+        "lattice_values": 127,
+        "lattice_probability_each": 0.007874015748031496,
+        "h_times_pdf": 0.007874015748031496,
+        "sum_h_times_pdf": 0.9999999999999999,
+        "matches": true
+      },
+      "length_truncated_exponential": {
+        "trapz_integral": 1.0000000198332424,
+        "analytic_mean": 0.9995459800899031,
+        "sample_mean": 1.0005008110997506,
+        "max_length_sampled": 9.85206894570015
+      },
+      "shift": {
+        "lattice_log_density": -3.970291913552122,
+        "continuum_log_density": -1.3862943611198906,
+        "continuum_uniform_pdf": 0.25,
+        "matches": true
+      }
+    },
+    "probe_configuration": {
+      "beta": 10.0,
+      "up": "one segment (start 0.5, length 2.5)",
+      "dn": "one segment (start 2.0, length 2.0)"
+    },
+    "invalid_mass": {
+      "beta": 10.0,
+      "tau_prop": 1.0,
+      "cells": {
+        "two_short_segments": {
+          "up": {
+            "void_branch_mass": 0.0,
+            "k": 1,
+            "m1_n48": 0.1907506917897474,
+            "m4_n48": 0.4352023787872671,
+            "m1_n128": 0.18083805181068602,
+            "m4_n128": 0.4262678253793589,
+            "m1_n256": 0.17789151779136037,
+            "m4_n256": 0.4235807958267467,
+            "m1_n512": 0.17642297714858146,
+            "m4_n512": 0.42223662997882383,
+            "m1_n4096": 0.17514058998826687,
+            "m4_n4096": 0.4210602310086302,
+            "m1_continuum": 0.1749576474428457,
+            "m4_continuum": 0.4208921645546412,
+            "m1_n48_enumerated_vs_restated": [
+              0.36812943262411346,
+              0.36812943262411346,
+              0.0
+            ],
+            "m4_n48_enumerated_vs_restated": [
+              0.48781028368794327,
+              0.48781028368794327,
+              0.0
+            ]
+          },
+          "dn": {
+            "void_branch_mass": 0.0,
+            "k": 1,
+            "m1_n48": 0.1699290512446292,
+            "m4_n48": 0.45314224192378244,
+            "m1_n128": 0.1574110341434775,
+            "m4_n128": 0.4469475728919266,
+            "m1_n256": 0.1525113699973495,
+            "m4_n256": 0.4460932096326431,
+            "m1_n512": 0.15104251596546303,
+            "m4_n512": 0.44483202379706277,
+            "m1_n4096": 0.15012596671085582,
+            "m4_n4096": 0.4434100633564763,
+            "m1_continuum": 0.14996740205752845,
+            "m4_continuum": 0.4432306621169864,
+            "m1_n48_enumerated_vs_restated": [
+              0.3523936170212766,
+              0.3523936170212766,
+              0.0
+            ],
+            "m4_n48_enumerated_vs_restated": [
+              0.4920212765957447,
+              0.4920212765957447,
+              0.0
+            ]
+          }
+        },
+        "up_sector_full": {
+          "up": {
+            "void_branch_mass": 0.5,
+            "k": 0,
+            "m1_n48": 1.0,
+            "m4_n48": 0.5,
+            "m1_n128": 1.0,
+            "m4_n128": 0.5,
+            "m1_n256": 1.0,
+            "m4_n256": 0.5,
+            "m1_n512": 1.0,
+            "m4_n512": 0.5,
+            "m1_n4096": 1.0,
+            "m4_n4096": 0.5,
+            "m1_continuum": 1.0,
+            "m4_continuum": 0.5,
+            "m1_n48_enumerated_vs_restated": [
+              1.0,
+              1.0,
+              0.0
+            ],
+            "m4_n48_enumerated_vs_restated": [
+              0.5,
+              0.5,
+              0.0
+            ]
+          },
+          "dn": {
+            "void_branch_mass": 0.0,
+            "k": 1,
+            "m1_n48": 0.1699290512446292,
+            "m4_n48": 0.45314224192378244,
+            "m1_n128": 0.1574110341434775,
+            "m4_n128": 0.4469475728919266,
+            "m1_n256": 0.1525113699973495,
+            "m4_n256": 0.4460932096326431,
+            "m1_n512": 0.15104251596546303,
+            "m4_n512": 0.44483202379706277,
+            "m1_n4096": 0.15012596671085582,
+            "m4_n4096": 0.4434100633564763,
+            "m1_continuum": 0.14996740205752845,
+            "m4_continuum": 0.4432306621169864,
+            "m1_n48_enumerated_vs_restated": [
+              0.3523936170212766,
+              0.3523936170212766,
+              0.0
+            ],
+            "m4_n48_enumerated_vs_restated": [
+              0.4920212765957447,
+              0.4920212765957447,
+              0.0
+            ]
+          }
+        }
+      },
+      "note": "beta = 10, tau_prop = 1.  'lattice n' uses the h-discretisation of the SAME truncated-exponential length law the continuum uses, so the difference between the columns is the time discretisation and nothing else."
+    }
+  },
+  "D_complement": {
+    "n_configurations_tested": 400,
+    "K_circ_K_bitwise_exact_on_all": false,
+    "n_bitwise_failures_vs_exact_eq": 392,
+    "n_structural_failures": 0,
+    "K_circ_K_matches_in_k_and_full_on_all": true,
+    "max_coordinate_residual_abs": 2.6645352591003757e-15,
+    "max_coordinate_residual_rel": 2.6645352591003756e-16,
+    "KINK_TOLERANCE": 1e-12,
+    "residual_over_kink_tolerance": 0.00026645352591003757,
+    "n_jacobian_configs": 400,
+    "n_jacobian_dropped": 0,
+    "min_absdet": 0.9999999972859541,
+    "max_absdet": 1.0000000021709354,
+    "max_abs_absdet_minus_1": 2.7140458769281395e-09,
+    "note": "|det DK| = 1 to finite-difference accuracy, and the identity K.K = id makes it exactly +-1 in real arithmetic.  So no Jacobian factor is required in M4's acceptance beyond the (k+1) already present in log_q_reverse.  The Jacobian is computed on the h-free chart (starts, lengths) in time units: it contains no h, which is the point -- there is nothing lattice-specific to cancel.  The one caveat this block establishes is that K.K = id is a *round-off* identity, not a bitwise one, while __eq__/__hash__ on SpinConfig are bitwise."
+  },
+  "E_estimator_and_determinant": {
+    "estimator": {
+      "n_configurations": 300,
+      "k_pairs_covered": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "max_abs_l_single_minus_identity": 3.552713678800501e-15,
+      "uses_measurement_grid": false,
+      "note": "Configuration.single_occupation_length cuts the circle at every segment end of EITHER spin and sums positive interval widths; no tau grid and no O(beta) subtraction enters.  The identity l_single = l_up + l_dn - 2 l_up_dn holds to round-off, but is NOT the route used."
+    },
+    "determinant": {
+      "signature": "(delta, s, e) -> 'np.ndarray'",
+      "template_tokens_present": {
+        "n_tau": false,
+        "is_lattice": false,
+        "eps_k": false,
+        "V_k": false,
+        "h": false,
+        "Grid": false,
+        "beta (physical, control)": true
+      },
+      "example_matrix": [
+        [
+          0.36230566265284303,
+          0.11843739497369056,
+          1.1347003862804972
+        ],
+        [
+          -0.19749777061418333,
+          0.5156218652732287,
+          0.12845837209928118
+        ],
+        [
+          -0.10110008899714931,
+          -0.15570196477097964,
+          0.10232606342963568
+        ]
+      ],
+      "example_is_off_lattice": true,
+      "example_all_finite": true,
+      "logabsdet_sign": [
+        -2.1098023938600114,
+        1.0
+      ],
+      "note": "hybridization_matrix(delta, s, e) takes the kernel as an opaque callable and the times as plain floats; it references no lattice, no n_tau, no bath orbitals, and the docstring already requires only that delta wrap antiperiodically."
+    }
+  },
+  "F_verification_instrument": {
+    "D2_state_label": {
+      "source": "def _state_of(sector: SpinConfig) -> int:\n    return int(\"\".join(str(b) for b in _bits_of(sector)), 2)",
+      "uses_bit_string": true,
+      "delegates_to": "_bits_of"
+    },
+    "D2_bits_of": {
+      "source": "def _bits_of(sector: SpinConfig) -> tuple:\n    \"\"\"The reference bit string of a spin sector, including the ``k = 0`` sectors.\"\"\"\n    return ref.bits_of_segments(\n        sector.starts, sector.unwrapped_ends(), BETA, N_TAU, full=sector.is_full\n    )",
+      "uses_N_TAU": true,
+      "uses_lattice_grid": true
+    },
+    "D2_config_key": {
+      "source": "def _key(config: Configuration) -> tuple:\n    return (_bits_of(config.spin(\"up\")), _bits_of(config.spin(\"dn\")))",
+      "uses_N_TAU": true,
+      "note": "D2 compares configurations by LATTICE BIT STRING, never by SpinConfig.__eq__.  That is why the K.K round-off (block D) cannot show up in D2 -- and why D2 has no continuum analogue: a bit string presupposes that every segment endpoint is a multiple of h."
+    },
+    "E2F_conjugation_identity_uses": {
+      "references_bit_strings": true,
+      "references_n_tau": true,
+      "n_lines": 36
+    },
+    "consequence": "The accepted M4 conjugation evidence (P6-E2F) is keyed on lattice bit strings.  In continuous time the state space is uncountable, the transition matrix of Test D2 does not exist, and the continuum detailed-balance test must be a different instrument -- a tolerance-canonicalised state key plus a statistical stationarity test, not an exact enumeration.  This is a P7-A1 obligation, not a P7-A0 one."
+  },
+  "G_weight_cost": {
+    "beta": 10.0,
+    "n_tau_placement": 128,
+    "k_up": 8,
+    "k_dn": 8,
+    "reps_per_round": 100,
+    "rounds": 9,
+    "interleaved": true,
+    "common_config": "on-lattice (jitter=0)",
+    "rows": {
+      "lattice_kernel + memoize (accepted production route)": 0.000308589999913238,
+      "lattice_kernel, no memoize": 0.0002802280000469182,
+      "TauCache(4096) + memoize": 0.00012469499997678213,
+      "TauCache(4096), no memoize (the honest continuum route)": 0.00018135199992684646,
+      "Hybridization.tau exact, no memoize": 0.008127157999988413
+    },
+    "median_us": {
+      "lattice_kernel + memoize (accepted production route)": 374.25799993798137,
+      "lattice_kernel, no memoize": 514.6439999225549,
+      "TauCache(4096) + memoize": 364.45899997488596,
+      "TauCache(4096), no memoize (the honest continuum route)": 481.8389999854844,
+      "Hybridization.tau exact, no memoize": 8609.701999957906
+    },
+    "ratio_vs_accepted_production": {
+      "lattice_kernel + memoize (accepted production route)": 1.0,
+      "lattice_kernel, no memoize": 0.9080916430399755,
+      "TauCache(4096) + memoize": 0.4040798470846136,
+      "TauCache(4096), no memoize (the honest continuum route)": 0.5876794451467472,
+      "Hybridization.tau exact, no memoize": 26.336426981669575
+    },
+    "ratio_vs_accepted_production_median": {
+      "lattice_kernel + memoize (accepted production route)": 1.0,
+      "lattice_kernel, no memoize": 1.2520821634286352,
+      "TauCache(4096) + memoize": 0.9738175270409203,
+      "TauCache(4096), no memoize (the honest continuum route)": 1.2359014373241362,
+      "Hybridization.tau exact, no memoize": 24.498231043894293
+    },
+    "ratio_vs_accepted_production_iqr": {
+      "lattice_kernel + memoize (accepted production route)": [
+        1.0,
+        1.0
+      ],
+      "lattice_kernel, no memoize": [
+        1.1853440015206231,
+        1.5047630183013867
+      ],
+      "TauCache(4096) + memoize": [
+        0.7659534316550579,
+        1.1008909615477358
+      ],
+      "TauCache(4096), no memoize (the honest continuum route)": [
+        1.0591938471618147,
+        1.4252156368246067
+      ],
+      "Hybridization.tau exact, no memoize": [
+        17.084436948572613,
+        25.276656749107193
+      ]
+    },
+    "load_check": {
+      "per_round_baseline_us": [
+        399.1800000949297,
+        529.8860000038985,
+        374.25799993798137,
+        365.419000008842,
+        503.94999998388806,
+        308.589999913238,
+        506.2910000560805,
+        342.0100000221282,
+        340.1509999821428
+      ],
+      "baseline_max_over_min": 1.717119803470233
+    },
+    "continuum_route_on_jittered_config_s": 0.0005228649999480695,
+    "continuum_route_on_lattice_config_s": 0.00018135199992684646,
+    "memo": {
+      "delta_calls_per_weight_eval": 2,
+      "matrix_entries_per_weight_eval": 128,
+      "miss_fraction": {
+        "on_lattice": 0.002109375,
+        "continuous": 0.99
+      },
+      "note": "measured on Hybridization.tau over distinct configurations, one weight each; lattice_kernel cannot be evaluated off the lattice at all, and on the lattice the coordinates repeat so heavily that this route is nearly free"
+    },
+    "sweep_cost_estimate_s": {
+      "accepted_production_landscape": 0.000308589999913238,
+      "continuum_TauCache": 0.00018135199992684646
+    }
+  }
+}

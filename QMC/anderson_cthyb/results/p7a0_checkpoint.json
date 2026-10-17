@@ -1,0 +1,595 @@
+{
+  "stage": "P7-A0",
+  "section": "sections 6 and 7 -- preserve the suspended finite-bath Pilot, separate the two physical models, produce the five deliverables, create the P7-A0 checkpoint",
+  "created_utc": "2026-10-13T09:12:45.120677+00:00",
+  "sampling_performed_before_this_record": false,
+  "note": "P7-A0 is an architecture audit and design stage for a continuous-bath, continuous-time CT-HYB solver.  No Monte Carlo sampling was launched, no file under src/ was modified, and no P5/P6 baseline artifact was touched.  The finite-bath P7-A Pilot is SUSPENDED -- preserved byte-identical, not deleted, not failed.  Every claim in the five deliverables is either an exact identity evaluated in results/p7a0_audit.json or a mechanical read of the source recorded there.",
+  "authorization_constraints": {
+    "p7a1_implementation": "NOT AUTHORIZED",
+    "new_monte_carlo_production_sampling": "NOT AUTHORIZED",
+    "modification_of_accepted_p5_p6_baselines": "FORBIDDEN",
+    "editing_AUTONOMOUS_PROGRESS_md": "FORBIDDEN",
+    "relabelling_of_any_earlier_verdict": "FORBIDDEN",
+    "four_level_ed_oracle_as_a_continuous_bath_benchmark": "FORBIDDEN",
+    "finite_bath_discretisation_in_the_production_kernel": "FORBIDDEN",
+    "stops_at": "the P7-A0 decision gate"
+  },
+  "pilot_suspension": {
+    "superseded_authorization": "P7-A -- Statistically controlled 2D local-moment map: frozen Pilot design.  Its section 11 was received truncated at 'G4 -- Primary-observable statistical diagnostics', so its own precondition (a frozen design AND frozen acceptance criteria) was unmet and it never sampled; see tools/p7a_checkpoint.py::AUTHORIZATION_STATUS.",
+    "superseding_authorization": "P7-A0 -- Continuous-Bath, Continuous-Time CT-HYB Architecture.  Verbatim: 'Suspend the previously authorized finite-bath P7-A Pilot.  Execute P7-A0 only.'",
+    "status": "SUSPENDED -- not withdrawn, not failed, not superseded by a better result",
+    "why": "The ultimate physical target changed: the researcher requires a continuous metallic conduction bath, not a finite-bath approximation.  The Pilot's four new points, its chain count, its budget and its arm choice were all designed around a four-level discretised bath; a map drawn on that bath answers a question about a different Hamiltonian.  The Pilot is therefore not wrong, it is aimed at a superseded target.",
+    "was_ever_executed": false,
+    "chains_sampled_by_the_pilot": 0,
+    "consequence_for_its_design": "Its physics conclusions remain valid for the finite-bath model, which is still a supported model: docs/P7_A0_migration_plan.md section 2 keeps the finite-bath production path executable as the 'finite_discrete' branch, and section 3 makes an unknown model key raise rather than fall back.  Its two coordinate findings -- that the ED four-level bath has no constant low-energy width while the continuous target does, and that the two therefore differ in Delta(tau) by 12 % max / 7.4 % rms at n_bath = 4 -- are what P7-A0 documents 4 and 5 read through.",
+    "artifact_policy": "preserved byte-identical; nothing deleted, nothing moved, nothing re-cut.  Hashes are re-verified against the Pilot's own manifest in pilot_preservation()."
+  },
+  "pilot_preservation": {
+    "artifacts": {
+      "docs/P7_A_design.md": {
+        "recorded_sha256": "82911d7f268f1151afebf3cbf538251289b6aecedb7def4b3ccffc27bb59114b",
+        "sha256_now": "82911d7f268f1151afebf3cbf538251289b6aecedb7def4b3ccffc27bb59114b",
+        "bytes": 28652,
+        "status": "byte-identical to the Pilot's recorded hash"
+      },
+      "tools/p7a_mapping.py": {
+        "recorded_sha256": "63955ebbea5b1b5819654b48a91512a8dfba79e175f8d51c9020e46e8fd3fa59",
+        "sha256_now": "63955ebbea5b1b5819654b48a91512a8dfba79e175f8d51c9020e46e8fd3fa59",
+        "bytes": 17101,
+        "status": "byte-identical to the Pilot's recorded hash"
+      },
+      "tools/p7a_registry.py": {
+        "recorded_sha256": "bfcaffa97dc31b30fcdbb9f266497cbc8c26b11b34290058920a14c09dfadffa",
+        "sha256_now": "bfcaffa97dc31b30fcdbb9f266497cbc8c26b11b34290058920a14c09dfadffa",
+        "bytes": 19370,
+        "status": "byte-identical to the Pilot's recorded hash"
+      },
+      "tools/p7a_checkpoint.py": {
+        "recorded_sha256": "6ee4afbfd997893669209656213de1078b28b160f89bec93339441a6e83ecd82",
+        "sha256_now": "6ee4afbfd997893669209656213de1078b28b160f89bec93339441a6e83ecd82",
+        "bytes": 30649,
+        "status": "byte-identical to the Pilot's recorded hash"
+      },
+      "results/p7a_mapping.json": {
+        "recorded_sha256": "9f244bb04c6d0a98dc140f7207b5a53b7041a9bef6e0965dbf10df74105f1d85",
+        "sha256_now": "9f244bb04c6d0a98dc140f7207b5a53b7041a9bef6e0965dbf10df74105f1d85",
+        "bytes": 22414,
+        "status": "byte-identical to the Pilot's recorded hash"
+      },
+      "results/p7a_point_registry.json": {
+        "recorded_sha256": "63dc9da75510414fbcaaed82bccff5790921b9113b7a9c8b60669c5b4e6ac599",
+        "sha256_now": "63dc9da75510414fbcaaed82bccff5790921b9113b7a9c8b60669c5b4e6ac599",
+        "bytes": 95085,
+        "status": "byte-identical to the Pilot's recorded hash"
+      },
+      "checkpoints/P7_A_manifest/p7a_artifacts_sha256_v1.txt": {
+        "recorded_sha256": null,
+        "sha256_now": "1465820af4b3dc18ca1846aa84a42142a2a28cb289ad8655f9d7dd6deba6a18d",
+        "bytes": 53391,
+        "status": "not covered by the Pilot's own manifest (a manifest cannot contain its own hash); present on disk, hash recorded here"
+      }
+    },
+    "n_artifacts": 7,
+    "n_byte_identical": 6,
+    "changed": [],
+    "missing_from_disk": [],
+    "pilot_manifest": {
+      "path": "checkpoints/P7_A_manifest/p7a_artifacts_sha256_v1.txt",
+      "recorded": 538,
+      "ok": 538,
+      "changed": 0,
+      "missing": 0,
+      "verifies_clean": true
+    },
+    "pilot_provenance_record": {
+      "path": "results/p7a_checkpoint.json",
+      "present": false,
+      "written_by": "tools/p7a_checkpoint.py::build, immediately after the manifest it cuts",
+      "status": "ABSENT ON DISK -- recorded, not repaired; see this tool's module docstring for why neither re-running the tool nor hand-writing the record is acceptable",
+      "does_the_preservation_claim_depend_on_it": false,
+      "what_carries_the_claim_instead": "this checkpoint's direct re-verification of the Pilot's manifest, reported above"
+    },
+    "preserved": true
+  },
+  "frozen_pins": {
+    "p7a0_bath_design": {
+      "path": "docs/P7_A0_continuous_bath_design.md",
+      "sha256": "55d2a8ee9da7e3448de0ad47b55bd35f498f0dd8c19f52fb3980568bbb547ee1",
+      "bytes": 17916
+    },
+    "p7a0_updates": {
+      "path": "docs/P7_A0_continuous_time_updates.md",
+      "sha256": "2a87aa7e3ee2a3d7328c093294d8588676b9d85946f81f9f8d0af6d2f982a679",
+      "bytes": 25679
+    },
+    "p7a0_validation": {
+      "path": "docs/P7_A0_validation_plan.md",
+      "sha256": "2041fa9681e25f3e3ca5c71c154bc9dfbb97e1dd3bb9219b8925f979609a531c",
+      "bytes": 21179
+    },
+    "p7a0_migration": {
+      "path": "docs/P7_A0_migration_plan.md",
+      "sha256": "5cb0d8276da1d5634ff17524244deb9f88f120b5023bc4ef49bc970df7ffc0c5",
+      "bytes": 16064
+    },
+    "p7a0_decision": {
+      "path": "docs/P7_A0_decision_report.md",
+      "sha256": "7ac3bf7ce7ee3f34fe21f54c3e88164070d9e2d7688cbb958206df802d74b770",
+      "bytes": 35289
+    },
+    "p7a0_audit_tool": {
+      "path": "tools/p7a0_audit.py",
+      "sha256": "9e1a44c8528bce231c305f4ac9ffea0d55b381ba0b3428cead72a7db447014e7",
+      "bytes": 55469
+    },
+    "p7a0_audit_results": {
+      "path": "results/p7a0_audit.json",
+      "sha256": "b80216ae633b6f67e541cfe996e620e7e404a9a0a34807c657335072bf914721",
+      "bytes": 31551
+    },
+    "p7a0_checkpoint_tool": {
+      "path": "tools/p7a0_checkpoint.py",
+      "sha256": "6c624b1b4d40fbb2cbaf291c9c0524095b4f83561ad50cbdb4a9f78785ebb47c",
+      "bytes": 37495
+    },
+    "pilot_design": {
+      "path": "docs/P7_A_design.md",
+      "sha256": "82911d7f268f1151afebf3cbf538251289b6aecedb7def4b3ccffc27bb59114b",
+      "bytes": 28652
+    },
+    "pilot_manifest": {
+      "path": "checkpoints/P7_A_manifest/p7a_artifacts_sha256_v1.txt",
+      "sha256": "1465820af4b3dc18ca1846aa84a42142a2a28cb289ad8655f9d7dd6deba6a18d",
+      "bytes": 53391
+    },
+    "p5_baseline": {
+      "path": "checkpoints/P6_baseline/p5_baseline_sha256.txt",
+      "sha256": "4c19e4afcf3d182f664f097014759f1754c89f87f9e583c3231e956cfa1b9dcf",
+      "bytes": 12694
+    },
+    "p6h_manifest": {
+      "path": "checkpoints/P6_H_manifest/p6_artifacts_sha256.txt",
+      "sha256": "deba4302594952e19dfd7b244818aa748f00abc525893aba88ded2ae7a1c6ab7",
+      "bytes": 31698
+    },
+    "manifest_tool": {
+      "path": "tools/p6h_manifest.py",
+      "sha256": "ff0594e25f634f6f0388dab2a7b3c29f7fbc82d807e36589ec69a17015fb83d4",
+      "bytes": 9652
+    },
+    "provenance_checker": {
+      "path": "tools/p6h_provenance_check.py",
+      "sha256": "0c5e61cb68d8ccf5f80f2ba26bbcfb31dd477f00edf30ad4612f0a6af0fd2074",
+      "bytes": 14674
+    },
+    "determinant": {
+      "path": "src/determinant.py",
+      "sha256": "89be4b0f3842495f60bb587e7aa8a4a21a676b419726cdebb9f5285d07dd3da5",
+      "bytes": 4676
+    },
+    "hybridization": {
+      "path": "src/hybridization.py",
+      "sha256": "473c0a14fcb2630ca65b52748f2a2ee6e91202ef3eddd416338c59f0fa6edb21",
+      "bytes": 26173
+    },
+    "local_weight": {
+      "path": "src/local_weight.py",
+      "sha256": "9c06bf1677f596ec7257dabc5c0de9d9b8bedc14baa81aef554a71a83fae9452",
+      "bytes": 9134
+    },
+    "segments": {
+      "path": "src/segments.py",
+      "sha256": "6f68900aa2edbb3780b91434690863d139c40d8c45a1865b4326b0437785313e",
+      "bytes": 28536
+    },
+    "sampler": {
+      "path": "src/sampler.py",
+      "sha256": "0ce57c8d8bef04f49a76eefa094cbd52f4350f62a80712e47876876a2eaddf70",
+      "bytes": 19216
+    },
+    "updates": {
+      "path": "src/updates.py",
+      "sha256": "8551d2a1192d4320bbcae49c71e76d5dae157f301329543512af938f41e22e89",
+      "bytes": 24787
+    },
+    "phase_scan": {
+      "path": "src/phase_scan.py",
+      "sha256": "f91d2f66f460b19b24bf62a9ac9f4e499528f958d8e756ac19618fa66cb9339d",
+      "bytes": 24944
+    },
+    "small_bath_ed": {
+      "path": "src/small_bath_ed.py",
+      "sha256": "e23287408431930855bb21f563426437f78729e14636bdd32dad70daa3e76f4f",
+      "bytes": 16347
+    },
+    "p6_e2f_updates": {
+      "path": "tools/p6_e2f_updates.py",
+      "sha256": "635dbeff0478f0af12a9e73338b2781dfa3a0277fcc9cb78f15d9fa277ef0714",
+      "bytes": 12275
+    }
+  },
+  "prior_manifests": {
+    "p5_baseline": {
+      "path": "checkpoints/P6_baseline/p5_baseline_sha256.txt",
+      "sha256": "4c19e4afcf3d182f664f097014759f1754c89f87f9e583c3231e956cfa1b9dcf",
+      "recorded": 133,
+      "ok": 133,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6h_v1": {
+      "path": "checkpoints/P6_H_manifest/p6_artifacts_sha256.txt",
+      "sha256": "deba4302594952e19dfd7b244818aa748f00abc525893aba88ded2ae7a1c6ab7",
+      "recorded": 308,
+      "ok": 308,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6h_v2": {
+      "path": "checkpoints/P6_H_manifest/p6_artifacts_sha256_v2.txt",
+      "sha256": "d569b77105101b6d6df2a8eadf974cc162f8bb23985f10978bea8542f428c459",
+      "recorded": 319,
+      "ok": 319,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6i_v1": {
+      "path": "checkpoints/P6_I_manifest/p6i_artifacts_sha256_v1.txt",
+      "sha256": "7c7c6f45b5ac96e81306174e040350399a9f8c9713dcd862542e0f51faacac76",
+      "recorded": 326,
+      "ok": 324,
+      "changed": [
+        {
+          "path": "tools/p6i_checkpoint.py",
+          "recorded": "78fd47ff64949ce33032bfa3a9f1e4d2dab002878146035da95f82126b734e23",
+          "now": "6a51cc3e68f895ad073618b4db2d897cb5261fbe46965ea12799d14e76d24047"
+        },
+        {
+          "path": "tools/p6i_return_time.py",
+          "recorded": "790b9406ef78a35d6b7b52c6490e8fd8017e68b9594cc7040af91b0abb07b1f0",
+          "now": "caad5a499f39f93f208ab31dd9cac26c4622fe7cdd1e36e21af85482ac80100a"
+        }
+      ],
+      "missing": [],
+      "declared_changes": [
+        {
+          "path": "tools/p6i_checkpoint.py",
+          "recorded": "78fd47ff64949ce33032bfa3a9f1e4d2dab002878146035da95f82126b734e23",
+          "now": "6a51cc3e68f895ad073618b4db2d897cb5261fbe46965ea12799d14e76d24047",
+          "declared_by": "p6i_v1",
+          "reason": "this tool itself.  The v2 verification mode was added after the v1 run because the v1 manifest cannot contain a hash of the checker's final state; hashing the checker is self-referential.  Its final hash is in the v2 manifest."
+        },
+        {
+          "path": "tools/p6i_return_time.py",
+          "recorded": "790b9406ef78a35d6b7b52c6490e8fd8017e68b9594cc7040af91b0abb07b1f0",
+          "now": "caad5a499f39f93f208ab31dd9cac26c4622fe7cdd1e36e21af85482ac80100a",
+          "declared_by": "p6i_v1",
+          "reason": "instrument repair, made before the experiment ran and recorded in the artifact it produced (results/p6i_return_time.json -> instrument_repair: run_replicated gained a mode='exit' branch, data_seen_before_repair = none), plus the sector-label pre-flight comparison fixed before the successful launch (the failed launch bv94joqn9 consumed zero sweeps).  Section 5 freezes the *criteria* before data -- verified separately below -- it does not freeze the instrument."
+        }
+      ],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6i_v2": {
+      "path": "checkpoints/P6_I_manifest/p6i_artifacts_sha256_v2.txt",
+      "sha256": "c1fccb7eff741abc1ebcf5e67179fce8f3559d26ea6510138bcc87d6b7520971",
+      "recorded": 336,
+      "ok": 336,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6j_v1": {
+      "path": "checkpoints/P6_J_manifest/p6j_artifacts_sha256_v1.txt",
+      "sha256": "dc8e583b6085f46c103051ff980fa45297edc47757d5a92ba6de0beab13ce58d",
+      "recorded": 339,
+      "ok": 338,
+      "changed": [
+        {
+          "path": "tools/p6j_checkpoint.py",
+          "recorded": "15be818cfed9bbcf9db27b14dd0e8ae8ee497982c4a66a1b4f797ecdeb5e23ea",
+          "now": "a9a241e3058d81f676c33a3b34909175a2f77f6672c219bb5a1bf19681cb7286"
+        }
+      ],
+      "missing": [],
+      "declared_changes": [
+        {
+          "path": "tools/p6j_checkpoint.py",
+          "recorded": "15be818cfed9bbcf9db27b14dd0e8ae8ee497982c4a66a1b4f797ecdeb5e23ea",
+          "now": "a9a241e3058d81f676c33a3b34909175a2f77f6672c219bb5a1bf19681cb7286",
+          "declared_by": "p6j_v1",
+          "reason": "this tool itself: the --v2 mode was added after the v1 run, because a manifest cannot contain a hash of the checker's final state.  Its final hash is in the v2 manifest."
+        }
+      ],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6j_v2": {
+      "path": "checkpoints/P6_J_manifest/p6j_artifacts_sha256_v2.txt",
+      "sha256": "ab6c3a31c2d8bcb16b8db72aecb2760f1e7b5e373ea7d39e27863563f278d70c",
+      "recorded": 345,
+      "ok": 345,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6k_v1": {
+      "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v1.txt",
+      "sha256": "9c8d8c46489e15fff2899dd0c77b32d158525f260f7bab0d08b5cfab6b8a47c3",
+      "recorded": 356,
+      "ok": 354,
+      "changed": [
+        {
+          "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+          "recorded": "f06e087362b1ff7b188c037af0c99ad9d2ba3c41bc9aedac5f10036397f19bd7",
+          "now": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6"
+        },
+        {
+          "path": "results/p6k_checkpoint_v2.json",
+          "recorded": "3008bc4b271c717acbefd1c734ed1b292a25d6dc573e479545da1a70ea0dfe2a",
+          "now": "bf824eb075421cc22cc453b6b819717e54e014d99262120d8f9e615da8f14662"
+        }
+      ],
+      "missing": [],
+      "declared_changes": [
+        {
+          "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+          "recorded": "f06e087362b1ff7b188c037af0c99ad9d2ba3c41bc9aedac5f10036397f19bd7",
+          "now": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6",
+          "declared_by": "p6k_v1",
+          "reason": "written by P6-K's own --v2 run, after the v1 manifest that recorded its earlier state. Its final content is the P6-K v2 manifest, which verifies clean."
+        },
+        {
+          "path": "results/p6k_checkpoint_v2.json",
+          "recorded": "3008bc4b271c717acbefd1c734ed1b292a25d6dc573e479545da1a70ea0dfe2a",
+          "now": "bf824eb075421cc22cc453b6b819717e54e014d99262120d8f9e615da8f14662",
+          "declared_by": "p6k_v1",
+          "reason": "the P6-K v2 record, rewritten by the run that produced it, after the v1 manifest recorded its earlier state.  Attested by p6k_artifacts_sha256_v2.txt, which verifies clean."
+        }
+      ],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6k_v2": {
+      "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+      "sha256": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6",
+      "recorded": 355,
+      "ok": 355,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6l1_v1": {
+      "path": "checkpoints/P6_L1_manifest/p6l1_artifacts_sha256_v1.txt",
+      "sha256": "13e457b2c641a18e29e6327ff40d405fd6b5aba8e75ab57db36646df78cc2170",
+      "recorded": 456,
+      "ok": 456,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6l1_v2": {
+      "path": "checkpoints/P6_L1_manifest/p6l1_artifacts_sha256_v2.txt",
+      "sha256": "46467972eca4d7d5381f1b3adb4c51f4a7207289cf29a78b884fec6b37654014",
+      "recorded": 457,
+      "ok": 457,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6l2_v1": {
+      "path": "checkpoints/P6_L2_manifest/p6l2_artifacts_sha256_v1.txt",
+      "sha256": "c7f32ea69154b2520c59e262dc284c79520cf55b4c54a9265d1c556d1d36746b",
+      "recorded": 481,
+      "ok": 481,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6l2_v2": {
+      "path": "checkpoints/P6_L2_manifest/p6l2_artifacts_sha256_v2.txt",
+      "sha256": "ac7d1f8805b94b6d5d16c82310db0f79159c3cfebb899130fea8d7615c0e85b8",
+      "recorded": 483,
+      "ok": 483,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6m_pre": {
+      "path": "checkpoints/P6_M_manifest/p6m_artifacts_sha256_pre.txt",
+      "sha256": "811dd25ee9f7bdf2b5efc03ed983f0713bb3302559ad1e4536080004a0d101a4",
+      "recorded": 489,
+      "ok": 489,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6m_v1": {
+      "path": "checkpoints/P6_M_manifest/p6m_artifacts_sha256_v1.txt",
+      "sha256": "38aedc14fd61a1bda7b4fddf71c6b8f3480b150829c93f91dfdbb327ecaa7fbd",
+      "recorded": 528,
+      "ok": 528,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6m_v2": {
+      "path": "checkpoints/P6_M_manifest/p6m_artifacts_sha256_v2.txt",
+      "sha256": "f1ece29d3e971c0a67955c56df113b53ae079cc9298e420c6c5cb6f6d77e6eac",
+      "recorded": 530,
+      "ok": 530,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p7a_v1": {
+      "path": "checkpoints/P7_A_manifest/p7a_artifacts_sha256_v1.txt",
+      "sha256": "1465820af4b3dc18ca1846aa84a42142a2a28cb289ad8655f9d7dd6deba6a18d",
+      "recorded": 538,
+      "ok": 538,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    }
+  },
+  "frozen_deliverables": {
+    "docs/P7_A0_continuous_bath_design.md": {
+      "why": "deliverable 1: the exact definition of Gamma(epsilon) and Delta(tau), the derived properties, the graded quadrature, and the CORRECTED closed form.  Its section 2.4 carried an erroneous e^{-2 D tau} bulk law before this stage's direct quadrature cross-check; the corrected statement is what is frozen here, and the error is recorded in the document rather than quietly overwritten.",
+      "sha256": "55d2a8ee9da7e3448de0ad47b55bd35f498f0dd8c19f52fb3980568bbb547ee1",
+      "n_sections": 5,
+      "sections": {
+        "## 1. Definition": "d422690ab04571337f994510fa23f85e0d988dd817007019ec716726106bdec6",
+        "## 2. Exact properties (each derived, then measured)": "4aec4b722e9d9d811d50d86ea552dfe525e03d7d94c962c132fbb653518f37ba",
+        "## 3. Numerical evaluation": "c1f588edb2c75e0a67327281d9bce3b1bb8f26063d0cfdf0a31ee7f2f4c7c676",
+        "## 4. What is continuous and what is not": "abc4bbf1975fe6b050c5eb4d146dbb831b610a421e039da500a47068ad8b905d",
+        "## 5. Risks specific to the kernel": "d2b65cf04bf6091b8af686587ae7138652ae3983edd6ab2cff592be922eb8fe8"
+      }
+    },
+    "docs/P7_A0_continuous_time_updates.md": {
+      "why": "deliverable 2: the component audit, the measure and Jacobian argument, the five acceptance ratios derived, the detailed-balance proofs and the fate of M4 split_merge.  This is the document a later implementer must satisfy, so it is pinned before any implementation exists.",
+      "sha256": "2a87aa7e3ee2a3d7328c093294d8588676b9d85946f81f9f8d0af6d2f982a679",
+      "n_sections": 9,
+      "sections": {
+        "## 1. The configuration space": "64c356efb311748a58587a06ba94503310a2251ebbba4e285488a6a1dedbca07",
+        "## 2. Component audit": "d76d04bf07b9bcbb62279b446ebc88d2512a7589d621f1e448ffec43ecbdf70c",
+        "## 3. The measure and the Jacobian question": "ae5bb8609e4e5c7c2050ce868c49ef5d6435cbac29eb3896c2764f65f84b8f13",
+        "## 4. Acceptance ratios, derived": "6dbbf43cd682bab9a4176af2b1eb4e22d55f15573c6da7d8f8167b8171842189",
+        "## 5. Detailed-balance proofs": "15619808e6feca40011348051f7101c3410f12a6fe696a21e11331e2dcbb3807",
+        "## 6. Sector accessibility and ergodicity": "716aa91087dbb75bd4b604db144832760574f99f08ac4f24b35373433642602d",
+        "## 7. Two things that are not quite true, and what they cost": "da9ac513e3d23c445b89bc66440b266b02213fe83613882330029b6128c3e911",
+        "## 8. What does *not* need to change": "21a1a664baa7ec5190c72ecebdb0538186806ecf2fed1472f512778534a0d5f9",
+        "## 9. Risks specific to the updates": "52a312d562965a74dd4158ce158df588a47976b10ab0ad642f83f406137c014d"
+      }
+    },
+    "docs/P7_A0_validation_plan.md": {
+      "why": "deliverable 3: V1-V10 with independence classes, the replacement instruments for the two accepted lattice instruments, and the stated V9 blockage.  A validation plan that could be edited after the validation runs is not a plan.",
+      "sha256": "2041fa9681e25f3e3ca5c71c154bc9dfbb97e1dd3bb9219b8925f979609a531c",
+      "n_sections": 6,
+      "sections": {
+        "## 0. The one hard constraint, and what replaces the oracle": "c909b9ab96f6f1843cbf27b29a2fbbaeb1791b17481efeba8eb316402b8cfa9f",
+        "## 1. The dependency graph": "0ba63424b74348353ad599f09f9e6c316421be9bc5157aa4b59c69c604eec9ea",
+        "## 2. The tests": "9c687081718883ea33f6eb36d098e88aeeba28e2a8ba5842ab6a91278141d17c",
+        "## 3. What the continuum invalidates, and the replacement instruments": "d2b9c4c5941a132ae9d7590d571eab515f7803dad50199781dc2fe29a2daa7c1",
+        "## 4. Ordering, and what is a gate for what": "0a54bd967404c3e73130dad64a553ba07ac9c9c5c72f876083ce00a83fe96c1f",
+        "## 5. Limitations of this plan, stated now": "3c07a67150fffd1cc1661baea63916605f71756292df3d8758d0cbc10006c968"
+      }
+    },
+    "docs/P7_A0_migration_plan.md": {
+      "why": "deliverable 4: the preservation table, the three-function/one-dataclass migration surface and the configuration schema.  The schema is the mechanism that keeps finite-bath and continuous-bath results from ever being pooled, so it is frozen before either exists.",
+      "sha256": "5cb0d8276da1d5634ff17524244deb9f88f120b5023bc4ef49bc970df7ffc0c5",
+      "n_sections": 7,
+      "sections": {
+        "## 1. The principle": "e91883e17abaabc4aef5e161252fea956af2b37d078deb932c72dfdfc8d7666a",
+        "## 2. What is preserved, and how": "2faffc487427d95d09fc351aa3544ab45315113b57460bffe3603aba6af22b62",
+        "## 3. Minimum source changes": "22effae3b00e7951b2e4d9d92bca6cf440ec9e011726a046b8f65b25b4e4b561",
+        "## 4. Configuration schema": "529905cc891141ccf80ef1e2ef7bbbe358c67135bd2ca82e7c6602f04cbb2bb7",
+        "## 5. Dependency graph of the migration": "3280d698ea3dd0c37efeb61d69053a628d7daa9d9234533da775a103941d5f5e",
+        "## 6. Provenance and the checkpoint obligation": "af1453b0e127888983068b5c763ebf91715e834c4e103aa4c9069f4d347246da",
+        "## 7. Risks specific to the migration": "9c59f2a8d9a6eb6c526810ff0e3e028917aea0ec53be911f7b9f62aae3edee3e"
+      }
+    },
+    "docs/P7_A0_decision_report.md": {
+      "why": "deliverable 5: the nine decision-gate answers, the AGENTS.md end-of-stage report and the verdict.  Frozen with its verdict so that the verdict cannot be edited without the edit being visible.",
+      "sha256": "7ac3bf7ce7ee3f34fe21f54c3e88164070d9e2d7688cbb958206df802d74b770",
+      "n_sections": 13,
+      "sections": {
+        "## 0. What kind of evidence this is": "372a113d0047531e435f3439b4af0098d7ba893b110b90021e7d451dc2ed648c",
+        "## 1. Q1 \u2014 Can the existing determinant engine accept a continuous bath kernel without structural": "1601bdcc784f03316aa6d5683e9a0175588de7a31092d2ae27bfc6479b8d7ab5",
+        "## 2. Q2 \u2014 Which update proposals require mathematical changes?": "8e16163dee695891bd232947a21798e096d19975df186cb0e1442b4e8fa8c19b",
+        "## 3. Q3 \u2014 Can M4 `split_merge` be generalised to continuous time preserving detailed balance?": "db5ddf9b4f363485c2795b2847d664814023bda6e90fdd19e127d6cacc341fa1",
+        "## 4. Q4 \u2014 What is the minimum safe implementation path?": "a74e2742eaf23983c7315e48643fb5e4ab1b2110e980df61978073343fb5c736",
+        "## 5. Q5 \u2014 Which exact limits and reference calculations will validate the new solver?": "a941c1440e1cdf201f3750f61984bf275c6f6eb6257488a90abc36a6cf40dafa",
+        "## 6. Q6 \u2014 How will finite-bath and continuous-bath results be separated?": "0ec623cc2e9c360aa66f7794d8600b8d53f73596a6a3bc9ea86066aa9dbc48a8",
+        "## 7. Q7 \u2014 What are the main numerical risks?": "bc8af777a6897569ddb12bb8e5ae63f74d90897aa1f17f733994c6d6c3586207",
+        "## 8. Q8 \u2014 Estimated cost of implementation and validation": "051fb062a8d0fbd6e426c6d445baaa5e6ace5dcb1fd3df5533b8067f17c846d9",
+        "## 9. Q9 \u2014 Is the project ready for P7-A1 implementation?": "58c6905fec71eb5844a9a408f34e0ca46239768cd4f762bcc841e6e2f81e2daa",
+        "## 10. Proposed implementation stages": "e5af2dfca9906c2a8be604913ec696e358f35c0abe344547b15bbb70c2828551",
+        "## 11. End-of-stage report (AGENTS.md format)": "dc1822e8a64ed5ea20d3b7f54b121c387d6862b6b5607f5d9f72e05dde39b1a0",
+        "## 12. Provenance": "5fe035b7c6f150595d15dbbd643b35b4f1d850ae4306c4da0b0b9411f6a2196d"
+      }
+    }
+  },
+  "required_substrings_missing": [],
+  "required_substrings_present": true,
+  "sampling_preflight": {
+    "allowed_results_files": [
+      "p7a0_audit.json",
+      "p7a0_checkpoint.json"
+    ],
+    "stray_p7a0_results_files": [],
+    "ledger_path": "results/p7a0_run_ledger.json",
+    "ledger_present": false,
+    "audit_payload": {
+      "path": "p7a0_audit.json",
+      "present": true,
+      "stage": "P7-A0",
+      "sampling_performed": false,
+      "declares_no_sampling": true
+    },
+    "pilot_preflight_rechecked": {
+      "n_present_before_sampling": 0,
+      "ledger_present_before_sampling": false,
+      "stray_p7a_results_files": [],
+      "no_sampling_has_occurred": true
+    },
+    "no_sampling_by_this_stage": true,
+    "why": "P7-A0 is an architecture audit and design stage: 'Do not launch new Monte Carlo production sampling' is an explicit authorization constraint, so the absence checked here is what makes 'no sampling' a fact about the filesystem rather than a sentence in a document.  The third check -- reading the audit payload's own flag back -- is what prevents the absence of *files* from standing in for the absence of *runs*."
+  },
+  "this_stage_declared_edits": {
+    "tools/p7a0_checkpoint.py": "this tool itself: it is written once and its content is fixed before the manifest is cut, so unlike P6-M's --v2 step it CAN be hashed by its own manifest.  Declared here only so that any later edit to it is visible as drift rather than silent."
+  },
+  "all_priors_intact": true,
+  "deliverables_pinned": true,
+  "src_unchanged_pins_present": true,
+  "checkpoint": {
+    "path": "checkpoints/P7_A0_manifest/p7a0_artifacts_sha256_v1.txt",
+    "created_utc": "2026-10-13T09:12:45.209322+00:00",
+    "n_files": 547,
+    "n_in_p5_baseline": 133,
+    "n_previously_uncovered": 414,
+    "excluded_self_references": [
+      "checkpoints/P7_A0_manifest/p7a0_artifacts_sha256_v1.txt",
+      "results/p7a0_checkpoint.json"
+    ],
+    "chains_sampled_at_creation": 0,
+    "self_check": {
+      "recorded": 547,
+      "ok": 547,
+      "changed": [],
+      "missing": [],
+      "clean": true
+    }
+  },
+  "all_checks_pass": true
+}

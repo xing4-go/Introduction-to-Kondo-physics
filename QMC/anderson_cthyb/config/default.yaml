@@ -1,0 +1,81 @@
+# Default run configuration.
+# Every run writes this file back out fully resolved, next to its results.
+
+units:
+  energy: gamma        # all energies in units of Gamma
+  gamma: 1.0           # the energy unit; D, U, eps_d, temperature are expressed relative to it
+
+model:
+  eps_d: -1.0          # impurity level (units of Gamma), measured from mu = 0
+  U: 4.0               # interaction (units of Gamma)
+  D: 10.0              # conduction-band half-width (units of Gamma)
+  beta: 10.0           # inverse temperature (units of 1/Gamma)
+  mu: 0.0              # fixed; chemical potential
+  h: 0.0               # fixed; magnetic field (zero throughout)
+
+hybridization:
+  band: flat           # flat density of states on [-D, D]
+  kernel: stable_split # use the overflow-free form, spec eq. (2.4)
+  quadrature:
+    epsabs: 1.0e-12
+    epsrel: 1.0e-12
+    limit: 200
+  cache: true
+  cache_size: 200000   # entries keyed on (tau mod beta); invalidated on beta/D change
+
+monte_carlo:
+  rng: PCG64
+  seed: 20261010       # per-chain seed = seed + 10**6 * chain_id + point_index
+  substreams: true     # SeedSequence.spawn per move type
+  n_therm: 20000       # sweeps discarded
+  n_sweeps: 40         # sweeps between measurements
+  n_meas: 5000         # measurements per chain
+  n_chains: 4
+  moves:
+    insert_remove: 0.6     # probability of attempting M1 in a sweep
+    endpoint_shift: 0.4    # probability of attempting M2 in a sweep
+    complement_every: 10   # attempt M3 every N sweeps
+  proposal:
+    tau_prop: 0.5        # mean length of the truncated-exponential length proposal, in 1/Gamma
+    shift_width: 0.3     # half-width a of the uniform shift proposal, in 1/Gamma
+  sign_tracking: true
+  measure_tau_resolved_czz: true
+  czz_n_tau: 100
+
+statistics:
+  binning:
+    n_bins_max: 64
+    min_bins: 8
+  autocorr:
+    window_c: 6.0
+    max_window_frac: 0.1   # require W < max_window_frac * N
+  jackknife: true
+  consistency_tol: 0.2     # binning vs tau_int must agree within 20%
+
+phase_scan:
+  x: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+  y: [1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0]
+  fixed:
+    D: 10.0
+    beta: 20.0
+  derived:
+    eps_d: "-x*U"        # never evaluated at U = 0; the U=0 slice is a separate run
+    Gamma: "U/y"
+  guard:
+    forbid_U_zero: true
+    coarsen_first: true  # coarse grid + short test runs before the production scan
+  require_validation: true   # every grid point must carry a PASS for tests A,B0,B1,B2,B3,C,D1,D2,E1,E2,F,G1,G4,H
+
+validation:
+  tests: [A, A2, A3, B0, B1, B1a, B2, B3, C, D1, D2, D3, E1, E2, E3, E4, F, G1, G2, G3, G4, H]
+  require_pass_before_scan: true
+
+output:
+  results_dir: results
+  save_seeds: true
+  save_config: true
+  save_acceptance_rates: true
+  save_order_histogram: true
+  save_sign: true
+  save_tau_int: true
+  save_validation_status: true

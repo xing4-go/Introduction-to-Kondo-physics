@@ -1,0 +1,326 @@
+{
+  "all_anchors_bitwise_identical": true,
+  "cells": {
+    "x1_y6_ntau128_D": {
+      "accepted": "results/p6g_ladder_armD_ntau128.npz",
+      "accepted_chain_ids": [
+        "ch0",
+        "ch1"
+      ],
+      "accepted_channels": [
+        "k_dn",
+        "k_up",
+        "l_dn",
+        "l_single",
+        "l_up",
+        "l_up_dn",
+        "sign"
+      ],
+      "all_channels_identical": true,
+      "cell": "x1_y6_ntau128_D",
+      "chains": {
+        "chain0": {
+          "channels": {
+            "k_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "k_up": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_single": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_up": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_up_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "sign": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            }
+          },
+          "identical": true,
+          "present": true
+        },
+        "chain1": {
+          "channels": {
+            "k_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "k_up": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_single": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_up": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_up_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "sign": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            }
+          },
+          "identical": true,
+          "present": true
+        }
+      },
+      "channels_recorded_here_but_not_accepted": [
+        "occupation_up_zero",
+        "occupation_dn_zero"
+      ]
+    },
+    "x1_y6_ntau128_E": {
+      "accepted": "results/p6h_arm_e_ntau128.npz",
+      "accepted_chain_ids": [
+        "ch0",
+        "ch1"
+      ],
+      "accepted_channels": [
+        "k_dn",
+        "k_up",
+        "l_dn",
+        "l_single",
+        "l_up",
+        "l_up_dn",
+        "sign"
+      ],
+      "all_channels_identical": true,
+      "cell": "x1_y6_ntau128_E",
+      "chains": {
+        "chain0": {
+          "channels": {
+            "k_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "k_up": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_single": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_up": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_up_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "sign": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            }
+          },
+          "identical": true,
+          "present": true
+        },
+        "chain1": {
+          "channels": {
+            "k_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "k_up": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_single": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_up": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_up_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "sign": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            }
+          },
+          "identical": true,
+          "present": true
+        }
+      },
+      "channels_recorded_here_but_not_accepted": [
+        "occupation_up_zero",
+        "occupation_dn_zero"
+      ]
+    },
+    "x1_y6_ntau64_D": {
+      "accepted": "results/p6g_ladder_armD_ntau64.npz",
+      "accepted_chain_ids": [
+        "ch0",
+        "ch1"
+      ],
+      "accepted_channels": [
+        "k_dn",
+        "k_up",
+        "l_dn",
+        "l_single",
+        "l_up",
+        "l_up_dn",
+        "sign"
+      ],
+      "all_channels_identical": true,
+      "cell": "x1_y6_ntau64_D",
+      "chains": {
+        "chain0": {
+          "channels": {
+            "k_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "k_up": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_single": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_up": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_up_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "sign": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            }
+          },
+          "identical": true,
+          "present": true
+        },
+        "chain1": {
+          "channels": {
+            "k_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "k_up": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_single": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_up": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "l_up_dn": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            },
+            "sign": {
+              "compared": true,
+              "identical": true,
+              "n": 16000
+            }
+          },
+          "identical": true,
+          "present": true
+        }
+      },
+      "channels_recorded_here_but_not_accepted": [
+        "occupation_up_zero",
+        "occupation_dn_zero"
+      ]
+    }
+  },
+  "created_utc": "2026-10-13T03:08:02.505052+00:00",
+  "kind": "anchor bitwise verification",
+  "stage": "P6-L1"
+}

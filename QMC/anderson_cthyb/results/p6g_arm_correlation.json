@@ -1,0 +1,137 @@
+{
+  "experiment": "P6-G",
+  "note": "does not modify any predeclared criterion; measures the worth of T3's error bar",
+  "rung_correlation": {
+    "C": {
+      "chain0": {
+        "r_64_128": 0.029118864141741814,
+        "r_64_32": -0.009242239369314741
+      },
+      "chain1": {
+        "r_64_128": 0.0016226878551165525,
+        "r_64_32": 0.01219857331285524
+      }
+    },
+    "D": {
+      "chain0": {
+        "r_64_128": -0.011798628505950332,
+        "r_64_32": 0.01148393151487358
+      },
+      "chain1": {
+        "r_64_128": -0.004279624416235686,
+        "r_64_32": 0.0056679686967186435
+      }
+    }
+  },
+  "rungs": {
+    "128": {
+      "beta": 10.0,
+      "per_chain": {
+        "chain0": {
+          "hypot_over_paired": 0.8748468684917875,
+          "mean_D_minus_C_paired": -0.003373046875,
+          "pearson_r_M_C_M_D": -0.03629036791816054,
+          "sigma_C": 0.009113015997273544,
+          "sigma_D": 0.00594955344175024,
+          "sigma_D_minus_C_if_independent_hypot": 0.010883209394420638,
+          "sigma_D_minus_C_paired": 0.012440130709026826
+        },
+        "chain1": {
+          "hypot_over_paired": 1.011844993932181,
+          "mean_D_minus_C_paired": -0.0086171875,
+          "pearson_r_M_C_M_D": 0.002629047794384531,
+          "sigma_C": 0.012429212081911903,
+          "sigma_D": 0.006182775483602192,
+          "sigma_D_minus_C_if_independent_hypot": 0.013882075697019417,
+          "sigma_D_minus_C_paired": 0.01371956750319196
+        }
+      },
+      "pooled": {
+        "M_C": 0.298836669921875,
+        "M_D": 0.292841552734375,
+        "hypot_over_paired": 0.9963698804969325,
+        "mean_D_minus_C_paired": -0.0059951171875,
+        "pearson_r_M_C_M_D": -0.009135401354978067,
+        "sigma_C": 0.00817758444268301,
+        "sigma_D": 0.00440534938085802,
+        "sigma_D_minus_C_paired": 0.009322544253297755,
+        "sigma_if_independent_hypot": 0.009288702303585649,
+        "z_paired": -0.6430773643556896
+      },
+      "units": "M_loc^2 = l_single/beta"
+    },
+    "32": {
+      "beta": 10.0,
+      "per_chain": {
+        "chain0": {
+          "hypot_over_paired": 0.9880363913283681,
+          "mean_D_minus_C_paired": -0.015025390625,
+          "pearson_r_M_C_M_D": -0.008617932974005527,
+          "sigma_C": 0.01877934777943693,
+          "sigma_D": 0.00801135566990147,
+          "sigma_D_minus_C_if_independent_hypot": 0.020416800011037607,
+          "sigma_D_minus_C_paired": 0.0206640162146135
+        },
+        "chain1": {
+          "hypot_over_paired": 0.9890514787266583,
+          "mean_D_minus_C_paired": 0.043287109375,
+          "pearson_r_M_C_M_D": -0.0010789830084834361,
+          "sigma_C": 0.008285906709588264,
+          "sigma_D": 0.008027005843525215,
+          "sigma_D_minus_C_if_independent_hypot": 0.011536423744470716,
+          "sigma_D_minus_C_paired": 0.011664128705740512
+        }
+      },
+      "pooled": {
+        "M_C": 0.32465234375,
+        "M_D": 0.338783203125,
+        "hypot_over_paired": 0.973074729436779,
+        "mean_D_minus_C_paired": 0.014130859375,
+        "pearson_r_M_C_M_D": -0.004999447501187942,
+        "sigma_C": 0.013744970123215933,
+        "sigma_D": 0.004975579448513296,
+        "sigma_D_minus_C_paired": 0.015022297122232043,
+        "sigma_if_independent_hypot": 0.014617817707734848,
+        "z_paired": 0.9406590257149973
+      },
+      "units": "M_loc^2 = l_single/beta"
+    },
+    "64": {
+      "beta": 10.0,
+      "per_chain": {
+        "chain0": {
+          "hypot_over_paired": 1.0615199399751771,
+          "mean_D_minus_C_paired": 0.0248544921875,
+          "pearson_r_M_C_M_D": 0.001772014923587209,
+          "sigma_C": 0.011863992019526742,
+          "sigma_D": 0.006464503899982038,
+          "sigma_D_minus_C_if_independent_hypot": 0.013510888842421773,
+          "sigma_D_minus_C_paired": 0.01272787098350476
+        },
+        "chain1": {
+          "hypot_over_paired": 0.8341867015069283,
+          "mean_D_minus_C_paired": 0.0057099609375,
+          "pearson_r_M_C_M_D": -0.00783351321251931,
+          "sigma_C": 0.011553185225826886,
+          "sigma_D": 0.006777942277764711,
+          "sigma_D_minus_C_if_independent_hypot": 0.013394647826015245,
+          "sigma_D_minus_C_paired": 0.016057134214460977
+        }
+      },
+      "pooled": {
+        "M_C": 0.29150341796875,
+        "M_D": 0.30678564453125,
+        "hypot_over_paired": 0.9266281257454679,
+        "mean_D_minus_C_paired": 0.0152822265625,
+        "pearson_r_M_C_M_D": -0.0029554490731315687,
+        "sigma_C": 0.009573304485562917,
+        "sigma_D": 0.0044568442899993324,
+        "sigma_D_minus_C_paired": 0.011396056245921007,
+        "sigma_if_independent_hypot": 0.010559906240047717,
+        "z_paired": 1.3410101032074118
+      },
+      "units": "M_loc^2 = l_single/beta"
+    }
+  },
+  "task": "post-hoc check of the T3 independence assumption"
+}

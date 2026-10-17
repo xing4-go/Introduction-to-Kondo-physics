@@ -1,0 +1,358 @@
+{
+  "stage": "P7-A1R",
+  "section": "1 -- preserve evidence",
+  "created_utc": "2026-10-13T14:13:46.558603+00:00",
+  "prior_manifests_ok": true,
+  "prior_manifests": {
+    "p5_baseline": {
+      "path": "checkpoints/P6_baseline/p5_baseline_sha256.txt",
+      "sha256": "4c19e4afcf3d182f664f097014759f1754c89f87f9e583c3231e956cfa1b9dcf",
+      "recorded": 133,
+      "ok": 133,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6h_v1": {
+      "path": "checkpoints/P6_H_manifest/p6_artifacts_sha256.txt",
+      "sha256": "deba4302594952e19dfd7b244818aa748f00abc525893aba88ded2ae7a1c6ab7",
+      "recorded": 308,
+      "ok": 308,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6h_v2": {
+      "path": "checkpoints/P6_H_manifest/p6_artifacts_sha256_v2.txt",
+      "sha256": "d569b77105101b6d6df2a8eadf974cc162f8bb23985f10978bea8542f428c459",
+      "recorded": 319,
+      "ok": 319,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6i_v1": {
+      "path": "checkpoints/P6_I_manifest/p6i_artifacts_sha256_v1.txt",
+      "sha256": "7c7c6f45b5ac96e81306174e040350399a9f8c9713dcd862542e0f51faacac76",
+      "recorded": 326,
+      "ok": 324,
+      "changed": [
+        {
+          "path": "tools/p6i_checkpoint.py",
+          "recorded": "78fd47ff64949ce33032bfa3a9f1e4d2dab002878146035da95f82126b734e23",
+          "now": "6a51cc3e68f895ad073618b4db2d897cb5261fbe46965ea12799d14e76d24047"
+        },
+        {
+          "path": "tools/p6i_return_time.py",
+          "recorded": "790b9406ef78a35d6b7b52c6490e8fd8017e68b9594cc7040af91b0abb07b1f0",
+          "now": "caad5a499f39f93f208ab31dd9cac26c4622fe7cdd1e36e21af85482ac80100a"
+        }
+      ],
+      "missing": [],
+      "declared_changes": [
+        {
+          "path": "tools/p6i_checkpoint.py",
+          "recorded": "78fd47ff64949ce33032bfa3a9f1e4d2dab002878146035da95f82126b734e23",
+          "now": "6a51cc3e68f895ad073618b4db2d897cb5261fbe46965ea12799d14e76d24047",
+          "declared_by": "p6i_v1",
+          "reason": "this tool itself.  The v2 verification mode was added after the v1 run because the v1 manifest cannot contain a hash of the checker's final state; hashing the checker is self-referential.  Its final hash is in the v2 manifest."
+        },
+        {
+          "path": "tools/p6i_return_time.py",
+          "recorded": "790b9406ef78a35d6b7b52c6490e8fd8017e68b9594cc7040af91b0abb07b1f0",
+          "now": "caad5a499f39f93f208ab31dd9cac26c4622fe7cdd1e36e21af85482ac80100a",
+          "declared_by": "p6i_v1",
+          "reason": "instrument repair, made before the experiment ran and recorded in the artifact it produced (results/p6i_return_time.json -> instrument_repair: run_replicated gained a mode='exit' branch, data_seen_before_repair = none), plus the sector-label pre-flight comparison fixed before the successful launch (the failed launch bv94joqn9 consumed zero sweeps).  Section 5 freezes the *criteria* before data -- verified separately below -- it does not freeze the instrument."
+        }
+      ],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6i_v2": {
+      "path": "checkpoints/P6_I_manifest/p6i_artifacts_sha256_v2.txt",
+      "sha256": "c1fccb7eff741abc1ebcf5e67179fce8f3559d26ea6510138bcc87d6b7520971",
+      "recorded": 336,
+      "ok": 336,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6j_v1": {
+      "path": "checkpoints/P6_J_manifest/p6j_artifacts_sha256_v1.txt",
+      "sha256": "dc8e583b6085f46c103051ff980fa45297edc47757d5a92ba6de0beab13ce58d",
+      "recorded": 339,
+      "ok": 338,
+      "changed": [
+        {
+          "path": "tools/p6j_checkpoint.py",
+          "recorded": "15be818cfed9bbcf9db27b14dd0e8ae8ee497982c4a66a1b4f797ecdeb5e23ea",
+          "now": "a9a241e3058d81f676c33a3b34909175a2f77f6672c219bb5a1bf19681cb7286"
+        }
+      ],
+      "missing": [],
+      "declared_changes": [
+        {
+          "path": "tools/p6j_checkpoint.py",
+          "recorded": "15be818cfed9bbcf9db27b14dd0e8ae8ee497982c4a66a1b4f797ecdeb5e23ea",
+          "now": "a9a241e3058d81f676c33a3b34909175a2f77f6672c219bb5a1bf19681cb7286",
+          "declared_by": "p6j_v1",
+          "reason": "this tool itself: the --v2 mode was added after the v1 run, because a manifest cannot contain a hash of the checker's final state.  Its final hash is in the v2 manifest."
+        }
+      ],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6j_v2": {
+      "path": "checkpoints/P6_J_manifest/p6j_artifacts_sha256_v2.txt",
+      "sha256": "ab6c3a31c2d8bcb16b8db72aecb2760f1e7b5e373ea7d39e27863563f278d70c",
+      "recorded": 345,
+      "ok": 345,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6k_v1": {
+      "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v1.txt",
+      "sha256": "9c8d8c46489e15fff2899dd0c77b32d158525f260f7bab0d08b5cfab6b8a47c3",
+      "recorded": 356,
+      "ok": 354,
+      "changed": [
+        {
+          "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+          "recorded": "f06e087362b1ff7b188c037af0c99ad9d2ba3c41bc9aedac5f10036397f19bd7",
+          "now": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6"
+        },
+        {
+          "path": "results/p6k_checkpoint_v2.json",
+          "recorded": "3008bc4b271c717acbefd1c734ed1b292a25d6dc573e479545da1a70ea0dfe2a",
+          "now": "bf824eb075421cc22cc453b6b819717e54e014d99262120d8f9e615da8f14662"
+        }
+      ],
+      "missing": [],
+      "declared_changes": [
+        {
+          "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+          "recorded": "f06e087362b1ff7b188c037af0c99ad9d2ba3c41bc9aedac5f10036397f19bd7",
+          "now": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6",
+          "declared_by": "p6k_v1",
+          "reason": "written by P6-K's own --v2 run, after the v1 manifest that recorded its earlier state. Its final content is the P6-K v2 manifest, which verifies clean."
+        },
+        {
+          "path": "results/p6k_checkpoint_v2.json",
+          "recorded": "3008bc4b271c717acbefd1c734ed1b292a25d6dc573e479545da1a70ea0dfe2a",
+          "now": "bf824eb075421cc22cc453b6b819717e54e014d99262120d8f9e615da8f14662",
+          "declared_by": "p6k_v1",
+          "reason": "the P6-K v2 record, rewritten by the run that produced it, after the v1 manifest recorded its earlier state.  Attested by p6k_artifacts_sha256_v2.txt, which verifies clean."
+        }
+      ],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6k_v2": {
+      "path": "checkpoints/P6_K_manifest/p6k_artifacts_sha256_v2.txt",
+      "sha256": "3682287bf086f4dd1ad611f17d0c9371a74d7161a4585bafc9f13812eb04cbe6",
+      "recorded": 355,
+      "ok": 355,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6l1_v1": {
+      "path": "checkpoints/P6_L1_manifest/p6l1_artifacts_sha256_v1.txt",
+      "sha256": "13e457b2c641a18e29e6327ff40d405fd6b5aba8e75ab57db36646df78cc2170",
+      "recorded": 456,
+      "ok": 456,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6l1_v2": {
+      "path": "checkpoints/P6_L1_manifest/p6l1_artifacts_sha256_v2.txt",
+      "sha256": "46467972eca4d7d5381f1b3adb4c51f4a7207289cf29a78b884fec6b37654014",
+      "recorded": 457,
+      "ok": 457,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6l2_v1": {
+      "path": "checkpoints/P6_L2_manifest/p6l2_artifacts_sha256_v1.txt",
+      "sha256": "c7f32ea69154b2520c59e262dc284c79520cf55b4c54a9265d1c556d1d36746b",
+      "recorded": 481,
+      "ok": 481,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6l2_v2": {
+      "path": "checkpoints/P6_L2_manifest/p6l2_artifacts_sha256_v2.txt",
+      "sha256": "ac7d1f8805b94b6d5d16c82310db0f79159c3cfebb899130fea8d7615c0e85b8",
+      "recorded": 483,
+      "ok": 483,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6m_pre": {
+      "path": "checkpoints/P6_M_manifest/p6m_artifacts_sha256_pre.txt",
+      "sha256": "811dd25ee9f7bdf2b5efc03ed983f0713bb3302559ad1e4536080004a0d101a4",
+      "recorded": 489,
+      "ok": 489,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6m_v1": {
+      "path": "checkpoints/P6_M_manifest/p6m_artifacts_sha256_v1.txt",
+      "sha256": "38aedc14fd61a1bda7b4fddf71c6b8f3480b150829c93f91dfdbb327ecaa7fbd",
+      "recorded": 528,
+      "ok": 528,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p6m_v2": {
+      "path": "checkpoints/P6_M_manifest/p6m_artifacts_sha256_v2.txt",
+      "sha256": "f1ece29d3e971c0a67955c56df113b53ae079cc9298e420c6c5cb6f6d77e6eac",
+      "recorded": 530,
+      "ok": 530,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p7a_v1": {
+      "path": "checkpoints/P7_A_manifest/p7a_artifacts_sha256_v1.txt",
+      "sha256": "1465820af4b3dc18ca1846aa84a42142a2a28cb289ad8655f9d7dd6deba6a18d",
+      "recorded": 538,
+      "ok": 538,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    },
+    "p7a0_v1": {
+      "path": "checkpoints/P7_A0_manifest/p7a0_artifacts_sha256_v1.txt",
+      "sha256": "01b7b15d02633cdd05e0edc1e085d6d482d3b96638d06946dab754e48c6c4250",
+      "recorded": 547,
+      "ok": 547,
+      "changed": [],
+      "missing": [],
+      "declared_changes": [],
+      "undeclared_changes": [],
+      "intact": true
+    }
+  },
+  "frozen_hashes": {
+    "src/continuum.py": "68978667241b09e96631fd02a6cb08f64f3053d9ebe2fdd6884d523591334dc0",
+    "tests/test_p7a1_kernel.py": "c9448cd54e007a1cdab30676d26c36be7c4928412e2ddc64950c316452aa79c2",
+    "tests/test_p7a1_proposals.py": "ecfa62a5039e52c0095c7a09e06791a28454563df21110d7c967f0c932c1d025",
+    "tests/test_p7a1_balance.py": "261b8dbe179fac2742bdc9e268b7212e87fb14f6de306a344e84cbdd7de2421d",
+    "tests/test_p7a1_geometry.py": "9090546b5658b81ee76f6cf2f537a1c261a826195346ab37a75865c69b825b80",
+    "tests/test_p7a1_limits.py": "c8cfb72e703fa998d5121c4e5df82b62f5fc95e30167c3484736ff820fdb2b2d",
+    "tests/test_p7a1_regression.py": "eb39437fb685e317eb7435af89e4008bf7e2c1fab4df10c46ad6373148fedb27",
+    "tools/p7a1_kernel_validation.py": "9c03664e04c57acd4637f1e070e1bb44494da94dcf1cdece2b5042bf019369f8",
+    "tools/p7a1_balance.py": "e5ec034d5277bc78040c15d4c9420b51264ae84651b6bf329029005094bdc731",
+    "tools/p7a1_smoke.py": "a0208c519e78e79e0c0d59ebdfb4e21cc7cd214917f316663c9aed78f68e3227",
+    "tools/p7a1_regression.py": "17cf76e9bbd4c70c7c6f9b0703da610de497c33fa5890f95bef7eaff592d07c7",
+    "tools/p7a1_checkpoint.py": "8f81e5e0b8931aa1ed7e3f96a758a3c3d7d3d8df746037d43866d2946115791a",
+    "config/p7a1_smoke.json": "35e76f1a42f637d32ba43f367d7ae2c8e3e61ca74b5cf16abc0aad22bf6041bc",
+    "results/p7a1_kernel_validation.json": "e7c8396ea711498cdb0d64c06e1a4cd7ffa03db931af17455a9d504e54ef36c6",
+    "results/p7a1_detailed_balance.json": "973214185cbdeb1b87580255745e676a39d273dfefed90ac1bc6b8637492a44b",
+    "results/p7a1_smoke.json": "30ef0e2097cd0aabb73254d7707662850457450f7cce7c8951f854d2f7a467f3",
+    "results/p7a1_smoke_chains.npz": "f0463a55a6d482b15efa370b196f0961c6d3d6ff1e20386c65c8344cf616ca99",
+    "results/p7a1_regression_tests.txt": "ab58d94ff8049b34852ad58cd5bebe18456e66d1a8c4151bb9e3c897439aa935",
+    "results/p7a1_checkpoint.json": "2b6c6a836bde8fa23799eb004e24d1787dd271077542c7084ec13c904e5ca864",
+    "checkpoints/P7_A1_manifest/p7a1_artifacts_sha256_v1.txt": "75ab9cc88480acd2f30a1f962cfacb0447389c4e6c5925ae3f7b39969f80e8e1",
+    "docs/P7_A1_implementation_report.md": "b619877cf3efffb060882cfb88f9c5b2445e719f43e9d7250dfcd4f59c08a359",
+    "docs/P7_A1_kernel_validation.md": "e552dd30a4b68560236a9bdd1deeb9d93e1537fa8b6075e57ed65cf46f489d88",
+    "docs/P7_A1_detailed_balance_validation.md": "5f074ff2fbe334cc5c009cae04e8066048fabf9b20f2364dfe7ea33fe9c1168e",
+    "docs/P7_A1_smoke_test.md": "739dcdfec3788119c3a6cefb7f7d41b132d0f23a17fafb8315f331a3a95df7d7",
+    "docs/P7_A1_decision_report.md": "7cb0be815541f4f84aa35f9b5102db216287656f7c7bb83e9b86d81387caed60"
+  },
+  "frozen_missing": [],
+  "copies": [
+    [
+      "original_tests/test_p7a1_limits.py",
+      "tests/test_p7a1_limits.py",
+      "the file containing the failing U = 0 assertion, byte-for-byte as the P7-A1 manifest hashed it.  This stage edits the working-tree copy, so this is the only surviving record of what actually failed."
+    ],
+    [
+      "original_log/p7a1_regression_tests.txt",
+      "results/p7a1_regression_tests.txt",
+      "the recorded P7-A1 regression log -- the historical FAIL verdict's own evidence.  It is copied because P7-A1R writes its own log, and a stage that overwrites the log of the failure it was authorized to repair has destroyed the comparison."
+    ],
+    [
+      "original_results/p7a1_smoke.json",
+      "results/p7a1_smoke.json",
+      "the recorded G7 gate payload, including the G7d/G7e failures section 3 audits."
+    ],
+    [
+      "original_results/p7a1_smoke_chains.npz",
+      "results/p7a1_smoke_chains.npz",
+      "the 32 000 retained P7-A1 measurements.  Section 3's sector audit recomputes the sector table from these, and section 4's spin-offset reassessment re-uses them; both need the exact bytes."
+    ],
+    [
+      "original_results/p7a1_detailed_balance.json",
+      "results/p7a1_detailed_balance.json",
+      "the G3/G4/G5 record, re-read by section 8's question 6 rather than trusted from the prose."
+    ],
+    [
+      "original_results/p7a1_kernel_validation.json",
+      "results/p7a1_kernel_validation.json",
+      "the G1/G2 record, same purpose."
+    ],
+    [
+      "original_config/p7a1_smoke.json",
+      "config/p7a1_smoke.json",
+      "the pre-registered P7-A1 smoke configuration, so the P7-A1R run can be shown to use the same physical point rather than a re-typed one."
+    ]
+  ],
+  "copies_by_digest": {
+    "original_tests/test_p7a1_limits.py": "c8cfb72e703fa998d5121c4e5df82b62f5fc95e30167c3484736ff820fdb2b2d",
+    "original_log/p7a1_regression_tests.txt": "ab58d94ff8049b34852ad58cd5bebe18456e66d1a8c4151bb9e3c897439aa935",
+    "original_results/p7a1_smoke.json": "30ef0e2097cd0aabb73254d7707662850457450f7cce7c8951f854d2f7a467f3",
+    "original_results/p7a1_smoke_chains.npz": "f0463a55a6d482b15efa370b196f0961c6d3d6ff1e20386c65c8344cf616ca99",
+    "original_results/p7a1_detailed_balance.json": "973214185cbdeb1b87580255745e676a39d273dfefed90ac1bc6b8637492a44b",
+    "original_results/p7a1_kernel_validation.json": "e7c8396ea711498cdb0d64c06e1a4cd7ffa03db931af17455a9d504e54ef36c6",
+    "original_config/p7a1_smoke.json": "35e76f1a42f637d32ba43f367d7ae2c8e3e61ca74b5cf16abc0aad22bf6041bc"
+  },
+  "copies_verified_equal_to_source": true,
+  "historical_verdict_untouched": true,
+  "verdict_paths_checked": [
+    "results/p7a1_smoke.json",
+    "results/p7a1_regression_tests.txt",
+    "docs/P7_A1_decision_report.md",
+    "docs/P7_A1_smoke_test.md"
+  ],
+  "failure_excerpt_file": "legacy/p7a1/u0_failure_output.txt",
+  "identity_file": "legacy/p7a1/FAILED_TEST_IDENTITY.json",
+  "hash_freeze_file": "legacy/p7a1/P7_A1_frozen_hashes.txt",
+  "note": "P7-A1R writes only under legacy/p7a1/ and results/p7a1r_*.json. Nothing the P7-A1 manifest pins is modified by this stage, so the historical FAIL verdict remains the historical FAIL verdict."
+}

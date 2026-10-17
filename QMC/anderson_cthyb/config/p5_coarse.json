@@ -1,0 +1,55 @@
+{
+  "_comment": [
+    "P5 coarse (x, y) scan -- the first pass of spec section 8.",
+    "Spec section 1.2 fixes the scan coordinates: x = -eps_d/U, y = U/Gamma, i.e. eps_d = -x*U",
+    "and Gamma = U/y.  With Gamma = 1 as the energy unit (spec section 1.1) this is eps_d = -x*y,",
+    "U = y.  AGENTS.md forbids constructing eps_d = -x*U at U = 0, so y = 0 is refused outright",
+    "by phase_scan.point_of.",
+    "",
+    "Grid choice: spec section 8 says 'start with a coarse grid'.  Five x values span the three",
+    "axis landmarks of the module docstring (0 = empty/single degeneracy, 1/2 = particle-hole",
+    "symmetric, 1 = single/double degeneracy); five y values straddle the y ~ 1 scale at which",
+    "U and Gamma become comparable and cover the strong-coupling side.",
+    "",
+    "beta = 10/Gamma, not the 20 in config/default.yaml's P0 plan.  The resource rules cap the",
+    "whole P5 scan at 60 minutes, and beta = 20 doubles the cost per sweep.  beta = 10 is enough",
+    "for this grid: at Gamma = 1 the Haldane estimate T_K ~ D sqrt(rho U / 2) exp(-pi U / (8 Gamma))",
+    "gives T_K ~ 4.6 at y = 2 and ~ 1.6 at y = 6, both far above T = 0.1, so every mapped point is",
+    "in the low-temperature regime.  At the P0 plan's y = 12 T_K ~ 0.22 and beta = 20 would be",
+    "required; y = 12 is therefore out of scope for this pass and is listed under limitations.",
+    "",
+    "n_tau = 64 -> h = beta/n_tau = 0.15625, the finest rung of the lattice ladder that the P4",
+    "finite-bath ED benchmark extrapolated from.  The scan runs on the lattice on purpose: the",
+    "continuum Grid/LengthProposal path in src/updates.py (Grid(beta) with TruncatedExponential)",
+    "is referenced nowhere else in the repository, so every detailed-balance and stationarity test",
+    "that P3 and P4 passed applies only to the lattice.  Making the production scan the first ever",
+    "exercise of an unvalidated path is not a defensible way to gain the O(h) improvement."
+  ],
+
+  "x": [0.0, 0.25, 0.5, 0.75, 1.0],
+  "y": [1.0, 2.0, 3.0, 4.0, 6.0],
+
+  "beta": 10.0,
+  "n_tau": 64,
+  "gamma": 1.0,
+  "D": 10.0,
+  "n_bath": 4,
+  "amplitude": 2.0,
+  "p_complement": 1.0,
+
+  "_sweeps_comment": [
+    "Measured cost: one point at h = 0.15625 costs 221 s for 2 chains x (4000 + 20000) sweeps,",
+    "i.e. ~217 sweeps/s.  25 points on one worker would be ~92 min, over the 60-minute budget for",
+    "the whole scan; split across the two workers the rules allow, 2 chains x (3000 + 16000) gives",
+    "a projected ~38 min wall with the slower points still inside the budget.  16000 measurements",
+    "per chain leaves N_eff ~ 88 for chi_loc, the slowest mapped observable (measured tau_int <= 90",
+    "sweeps), which is the statistical reason for the count -- not an attempt to sample away a",
+    "discrepancy.  Any point whose cross-chain chi2/dof is poor is reported as such rather than",
+    "re-run with more sweeps."
+  ],
+
+  "seeds": [101, 102],
+  "n_therm": 3000,
+  "n_meas": 16000,
+  "measure_every": 1
+}
